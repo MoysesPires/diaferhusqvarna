@@ -201,12 +201,15 @@ window.PRODUTOS = [
 /* Outras linhas Husqvarna (Home) */
 window.CATEGORIAS = [
   { id: "robos", nome: "Robôs Automower®", texto: "Cortam a grama sozinhos, 24 h por dia, e voltam para a base para carregar.", img: "assets/img/categorias/robo.webp", link: "tratores-e-giro-zero.html#catalogo-robos" },
-  { id: "rocadeiras", nome: "Roçadeiras", texto: "Da 143RS do dia a dia às profissionais, a gasolina e a bateria.", img: "assets/img/categorias/rocadeira.webp" },
-  { id: "motosserras", nome: "Motosserras", texto: "Para poda, lenha e uso florestal. A gasolina e a bateria.", img: "assets/img/categorias/motosserra.webp" },
-  { id: "cortadores", nome: "Cortadores de grama", texto: "Manuais e autopropelidos, a gasolina e a bateria.", img: "assets/img/categorias/cortador.webp" },
-  { id: "sopradores", nome: "Sopradores", texto: "Portáteis e costais para limpar folhas e calçadas.", img: "assets/img/categorias/soprador.webp" },
-  { id: "podadores", nome: "Podadores de cerca viva", texto: "Acabamento de cerca viva sem esforço.", img: "assets/img/categorias/podador.webp" },
-  { id: "aparadores", nome: "Aparadores e multifuncionais", texto: "Acabamento de bordas e cantos.", img: "assets/img/categorias/aparador.webp" },
-  { id: "motocultivadores", nome: "Motocultivadores", texto: "Preparo do solo para horta e plantio.", img: "assets/img/categorias/motocultivador.webp" },
-  { id: "oleo", nome: "Óleo 2 tempos", texto: "Mistura com o etanol da gasolina e protege o motor.", img: "assets/img/categorias/oleo.webp" }
+  { id: "rocadeiras", nome: "Roçadeiras", texto: "Da 143RS do dia a dia às profissionais e florestais, a gasolina e a bateria.", img: "assets/img/categorias/rocadeira.webp", link: "linha-completa.html#rocadeiras" },
+  { id: "motosserras", nome: "Motosserras", texto: "Para poda, lenha e uso florestal, mais os podadores de galhos.", img: "assets/img/categorias/motosserra.webp", link: "linha-completa.html#motosserras" },
+  { id: "cortadores", nome: "Cortadores de grama", texto: "Manuais e autopropelidos, a gasolina e a bateria.", img: "assets/img/categorias/cortador.webp", link: "linha-completa.html#cortadores" },
+  { id: "sopradores", nome: "Sopradores", texto: "Portáteis e costais para limpar folhas e calçadas.", img: "assets/img/categorias/soprador.webp", link: "linha-completa.html#sopradores" },
+  { id: "podadores", nome: "Podadores de cerca viva", texto: "Acabamento de cerca viva, a gasolina e a bateria.", img: "assets/img/categorias/podador.webp", link: "linha-completa.html#podadores" },
+  { id: "aparadores", nome: "Aparadores e multifuncionais", texto: "Acabamento de bordas e cantos.", img: "assets/img/categorias/aparador.webp", link: "linha-completa.html#aparadores" },
+  { id: "motocultivadores", nome: "Motocultivadores", texto: "Preparo do solo para horta e plantio.", img: "assets/img/categorias/motocultivador.webp", link: "linha-completa.html#motocultivadores" },
+  { id: "agricola", nome: "Agrícola", texto: "Pulverizadores, atomizadores, derriçadeiras de café e perfurador de solo.", img: "assets/img/produtos/321s25.webp", link: "linha-completa.html#agricola" },
+  { id: "forca", nome: "Força e água", texto: "Geradores, motobombas, motores estacionários, lavadora e triturador.", img: "assets/img/produtos/g5500p.webp", link: "linha-completa.html#forca" },
+  { id: "construcao", nome: "Construção", texto: "Cortadores a disco e compactador de solo.", img: "assets/img/produtos/k770.webp", link: "linha-completa.html#construcao" },
+  { id: "oleo", nome: "Óleo 2 tempos", texto: "Mistura com o etanol da gasolina e protege o motor.", img: "assets/img/categorias/oleo.webp", link: "linha-completa.html#oleo", larga: "full" }
 ];

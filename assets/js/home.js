@@ -7,7 +7,7 @@
   const cats = document.querySelector("[data-cats]");
   if (cats) {
     cats.innerHTML = (window.CATEGORIAS || []).map((c, i) => {
-      const larga = i < 2 ? " cat--wide" : "";
+      const larga = c.larga === "full" ? " cat--full" : i < 2 ? " cat--wide" : "";
       const n = String(i + 1).padStart(2, "0");
       const corpo = `<span class="cat__n">${n}</span><span class="cat__go">${seta}</span>
         <span class="cat__img"><img src="${c.img}" alt="" loading="lazy"></span>

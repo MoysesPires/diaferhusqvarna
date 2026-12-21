@@ -7,6 +7,11 @@ Site estático (HTML, CSS e JavaScript). Não precisa de banco de dados nem de P
 - `index.html`: Home com toda a linha Husqvarna, oferta, a DIAFER, vídeo, episódio e lojas.
 - `tratores-e-giro-zero.html`: página principal da campanha, com catálogo de tratores, giro zero e robôs, "Qual é a minha?", vídeo, serviços e dúvidas.
   - Link direto para os robôs: `tratores-e-giro-zero.html#catalogo-robos`.
+- `linha-completa.html`: catálogo do resto da linha Husqvarna (116 modelos), com abas por categoria e busca por modelo.
+  - Link direto para uma categoria: `linha-completa.html#rocadeiras` (também `#motosserras`, `#cortadores`, `#sopradores`, `#podadores`, `#aparadores`, `#motocultivadores`, `#agricola`, `#forca`, `#construcao`, `#oleo`).
+  - Os dados ficam em `assets/js/linha.js` e as fotos em `assets/img/produtos/`. Tudo veio do site oficial da Husqvarna Brasil (dez/2026), sem preços.
+  - Para tirar um modelo que a DIAFER não trabalha, apague o bloco dele em `linha.js` (de `{` até `}`).
+- `assistencia-tecnica.html`: página da DIAFER Peças e Serviços.
 
 ## Como publicar na Hostgator
 
@@ -27,7 +32,7 @@ Tudo fica em **`assets/js/config.js`**. Para editar, abra o arquivo no Gerenciad
 | WhatsApp do atendimento do site | `vendaOnline.whatsapp` |
 | Raio máximo das lojas (hoje 150 km) | `atendimento.raioKm` |
 | Estados atendidos só por loja do mesmo estado (hoje SP) | `atendimento.mesmoEstado` |
-| Divisão Matriz x DIAFER Pro | `divisaoItapeva` |
+| Divisão Matriz x DIAFER Pro (hoje desligada) | `divisaoItapeva` |
 | Vídeo do player e link do episódio | `videoYoutubeId` e `episodioUrl` |
 
 ### Como o contato decide quem atende
@@ -40,12 +45,8 @@ A pessoa digita só a cidade; o estado vem junto (a busca cobre SP e PR). Quem m
 4. **Cidade de SP só é atendida por loja de SP, e cidade do PR só por loja do PR** (`mesmoEstado`).
 5. **Fora de SP e PR**, sempre o atendimento do site.
 6. Só lojas com WhatsApp recebem leads. A DIAFER Peças e Serviços (assistência técnica do Jardim Maringá) aparece no mapa e na lista, mas não recebe leads.
-7. **Matriz x DIAFER Pro** (mesma cidade):
-   - o giro zero profissional (Z460, Z560X, Z560XS) vai para a DIAFER Pro;
-   - os demais modelos vão para a Matriz;
-   - sem um modelo definido, a divisão é por sorteio meio a meio, e o mesmo visitante cai sempre na mesma unidade.
-   - Para usar só o sorteio, troque `modo: "perfil"` por `modo: "sorteio"`.
-8. A mensagem do WhatsApp já vem pronta e cita o modelo quando a pessoa chegou por um modelo (e a área, quando veio do seletor de área). A pessoa pode editar antes de enviar.
+7. **Itapeva:** todos os leads vão para a Matriz. A DIAFER Pro aparece no mapa e na lista com o telefone dela, mas não recebe leads (`whatsapp: ""` e `divisaoItapeva: null`).
+8. A mensagem do WhatsApp já vem pronta e cita o modelo quando a pessoa chegou por um modelo (e a área, quando veio do seletor de área). No site ela só aparece para leitura; a pessoa edita no próprio WhatsApp.
 9. A oferta de 20% / 18x só aparece para tratores e giro zero.
 
 ### Vídeos dos modelos
@@ -58,7 +59,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos três HTML (Home, Tratores e Giro Zero, Assistência Técnica), os arquivos CSS e JS terminam em `?v=23`. Ao mudar qualquer CSS ou JS, troque para `?v=24` (e assim por diante) nos dois HTML, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=24`. Ao mudar qualquer CSS ou JS, troque para `?v=25` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Rastreamento de anúncios
 

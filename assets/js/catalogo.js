@@ -21,27 +21,36 @@
   function montarCatalogo() {
     const grid = $("[data-grid]");
     if (!grid) return;
-    grid.innerHTML = P.map((p) => `
+    const tabs = $("[data-tabs]");
+    // cada página mostra só as categorias que têm aba nela
+    const cats = $$("button[data-tab]", tabs).map((b) => b.dataset.tab).filter((c) => c !== "todos");
+    const lista = P.filter((p) => cats.includes(p.cat));
+    grid.innerHTML = lista.map((p) => `
       <article class="prod" data-cat="${p.cat}">
         <div class="prod__top"><span class="prod__type">${p.tipo}</span>${p.selo ? `<span class="prod__badge">${p.selo}</span>` : TEMOFERTA(p) ? `<span class="prod__badge prod__badge--y">20% à vista</span>` : ""}</div>
         <button type="button" class="prod__img" data-abrir="${p.id}" data-cursor="Ver" aria-label="Ver detalhes do ${p.nome}"><img src="${p.img}" alt="${p.nome}" loading="lazy"></button>
         <h3>${p.nome}</h3>
         <p class="prod__sum">${p.resumo}</p>
-        <div class="prod__chips">${p.chips.map((c) => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("")}</div>
+        ${p.chips && p.chips.length ? `<div class="prod__chips" style="grid-template-columns:repeat(${p.chips.length},1fr)">${p.chips.map((c) => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("")}</div>` : ""}
         <div class="prod__actions">
           <button type="button" class="btn btn-ghost" data-abrir="${p.id}">Ficha técnica</button>
           <button type="button" class="btn btn-primary" data-contato data-produto="${p.nome}">Quero este</button>
         </div>
       </article>`).join("");
 
-    const tabs = $("[data-tabs]");
     const pill = $(".tabs__pill", tabs);
-    const conta = (c) => P.filter((p) => p.cat === c).length;
+    const conta = (c) => lista.filter((p) => p.cat === c).length;
     $$("button", tabs).forEach((b) => { const c = b.dataset.tab; if (c !== "todos") b.insertAdjacentHTML("beforeend", `<sup>${conta(c)}</sup>`); });
 
-    function moverPill(b) { pill.style.left = b.offsetLeft + "px"; pill.style.width = b.offsetWidth + "px"; }
+    function moverPill(b) {
+      pill.style.left = b.offsetLeft + "px"; pill.style.width = b.offsetWidth + "px";
+      pill.style.top = b.offsetTop + "px"; pill.style.height = b.offsetHeight + "px";
+      // abas que rolam de lado (celular): deixa a escolhida à vista
+      if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({ left: b.offsetLeft - 20, behavior: "smooth" });
+    }
     function filtrar(cat, animar) {
       const b = $(`button[data-tab="${cat}"]`, tabs) || $("button", tabs);
+      cat = b.dataset.tab;
       $$("button", tabs).forEach((x) => x.classList.toggle("is-on", x === b));
       moverPill(b);
       const cards = $$(".prod", grid);
@@ -57,11 +66,34 @@
     tabs.addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (b) filtrar(b.dataset.tab, true); });
     window.addEventListener("resize", () => moverPill($("button.is-on", tabs) || $("button", tabs)));
 
-    const hashCat = { "#catalogo-robos": "robos", "#catalogo-tratores": "tratores", "#catalogo-giro-zero": "giro-zero" }[location.hash];
+    const h = location.hash.replace("#catalogo-", "").replace("#", "");
+    const hashCat = cats.includes(h) ? h : null;
     filtrar(hashCat || "todos", false);
     requestAnimationFrame(() => moverPill($("button.is-on", tabs)));
     if (document.fonts) document.fonts.ready.then(() => moverPill($("button.is-on", tabs)));
     window.__filtrarCatalogo = filtrar;
+
+    // busca por modelo (página da linha completa)
+    const busca = $("[data-busca]"), vazio = $("[data-busca-vazio]");
+    if (busca) {
+      const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s®-]+/g, "");
+      const chaves = lista.map((p) => norm(p.nome + " " + p.tipo));
+      let t0;
+      busca.addEventListener("input", () => {
+        clearTimeout(t0);
+        t0 = setTimeout(() => {
+          const q = norm(busca.value);
+          const cards = $$(".prod", grid);
+          if (!q) { tabs.classList.remove("is-off"); vazio.hidden = true; filtrar($("button.is-on", tabs).dataset.tab, false); return; }
+          tabs.classList.add("is-off");
+          let n = 0;
+          cards.forEach((c, i) => { const ok = chaves[i].includes(q); c.classList.toggle("is-hidden", !ok); if (ok) n++; });
+          vazio.hidden = n > 0;
+          if (window.ScrollTrigger) ScrollTrigger.refresh();
+        }, 120);
+      });
+      tabs.addEventListener("click", () => { if (busca.value) { busca.value = ""; tabs.classList.remove("is-off"); vazio.hidden = true; } }, true);
+    }
     if (window.gsap && window.ScrollTrigger) {
       ScrollTrigger.batch($$(".prod", grid), {
         once: true, start: "top 92%",
@@ -134,16 +166,16 @@
         <span class="eyebrow">${p.tipo}${p.selo ? " · " + p.selo : ""}</span>
         <h2 class="display h-md">${p.nome}</h2>
         <p>${p.descricao}</p>
-        ${TEMOFERTA(p) ? `<div class="pm__offer"><b>${of.desconto}%</b><span>de desconto à vista ou em até ${of.parcelas}x sem juros no cartão.*</span></div>` : `<div class="pm__offer pm__offer--soft"><span>Robô Automower®: a loja DIAFER faz a visita técnica e indica o modelo certo para o seu terreno.</span></div>`}
+        ${TEMOFERTA(p) ? `<div class="pm__offer"><b>${of.desconto}%</b><span>de desconto à vista ou em até ${of.parcelas}x sem juros no cartão.*</span></div>` : p.cat === "robos" ? `<div class="pm__offer pm__offer--soft"><span>Robô Automower®: a loja DIAFER faz a visita técnica e indica o modelo certo para o seu terreno.</span></div>` : `<div class="pm__offer pm__offer--soft"><span>Original Husqvarna, com revisão e peças na assistência técnica autorizada DIAFER.</span></div>`}
         <div class="pm__ctas">
           <button type="button" class="btn btn-wa btn-lg" data-contato data-produto="${p.nome}"><svg viewBox="0 0 24 24"><use href="#wa"/></svg> Quero este modelo</button>
         </div>
         ${htmlVideos(p)}
-        <h4>Destaques</h4>
-        <ul class="pm__feat">${p.destaques.map((d) => `<li>${d}</li>`).join("")}</ul>
-        <h4>Ficha técnica</h4>
-        <table class="pm__specs"><tbody>${p.specs.map((s) => `<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join("")}</tbody></table>
-        <p class="pm__src">Dados técnicos: Husqvarna Brasil. Itens de série e disponibilidade podem variar; confirme com a loja.${TEMOFERTA(p) ? " *" + (of.aviso || "") : ""}</p>
+        ${p.destaques && p.destaques.length ? `<h4>${p.destaquesTitulo || "Destaques"}</h4>
+        <ul class="pm__feat">${p.destaques.map((d) => `<li>${d}</li>`).join("")}</ul>` : ""}
+        ${p.specs && p.specs.length ? `<h4>Ficha técnica</h4>
+        <table class="pm__specs"><tbody>${p.specs.map((s) => `<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join("")}</tbody></table>` : ""}
+        <p class="pm__src">Dados técnicos: ${p.fonte ? `<a href="${p.fonte}" target="_blank" rel="noopener">Husqvarna Brasil</a>` : "Husqvarna Brasil"}. Itens de série e disponibilidade podem variar; confirme com a loja.${TEMOFERTA(p) ? " *" + (of.aviso || "") : ""}</p>
       </div>`;
 
     $$(".pm__thumbs button", pm).forEach((b) => b.addEventListener("click", () => {
@@ -290,7 +322,7 @@
   }
 
   function entradaHero() {
-    if (!window.gsap) return;
+    if (!window.gsap || !$(".phero")) return;
     const tl = gsap.timeline();
     tl.from(".phero__word", { yPercent: 30, opacity: 0, duration: 1.4, ease: "expo.out" })
       .from(".phero__machine", { xPercent: 70, opacity: 0, duration: 1.6, ease: "expo.out" }, 0.1)

@@ -29,7 +29,7 @@ window.SITE_CONFIG = {
       telefoneLoja: "(15) 99763-8977",
       lat: -23.9788, lng: -48.8764,     // mesma cidade da Matriz (mesmo raio)
       ajusteMapa: [16, 14],              // só desloca o ponto no desenho para não cobrir a Matriz
-      whatsapp: "5515997638977"        // (15) 99763-8977
+      whatsapp: ""                      // não recebe leads: os de Itapeva vão para a Matriz
     },
     {
       id: "assistencia",
@@ -106,21 +106,10 @@ window.SITE_CONFIG = {
     categoriasLoja: ["tratores", "giro-zero"]
   },
 
-  /* ---------------------------------------------------------------
-     MATRIZ x DIAFER PRO (mesma cidade, mesmo raio)
-     Quando a loja mais próxima for uma das duas, o lead é dividido:
-       modo "perfil":  giro zero profissional (lista abaixo) vai para a
-                       DIAFER Pro; os demais modelos vão para a Matriz;
-                       sem modelo definido, sorteio meio a meio.
-       modo "sorteio": sempre meio a meio entre as duas.
-     --------------------------------------------------------------- */
-  divisaoItapeva: {
-    lojas: ["matriz", "diafer-pro"],
-    modo: "perfil",
-    profissionais: ["z460", "z560x", "z560xs"],
-    paraProfissional: "diafer-pro",
-    paraDemais: "matriz"
-  },
+  /* Matriz x DIAFER Pro: desativado. Os leads de Itapeva vão só para a Matriz.
+     Para voltar a dividir, troque null por { lojas: ["matriz", "diafer-pro"], modo: "sorteio" }. */
+  divisaoItapeva: null,
+
 
   /* ---------------------------------------------------------------
      Vídeos

@@ -12,6 +12,7 @@ Site estático (HTML, CSS e JavaScript). Não precisa de banco de dados nem de P
   - Os dados ficam em `assets/js/linha.js` e as fotos em `assets/img/produtos/`. Tudo veio do site oficial da Husqvarna Brasil (dez/2026), sem preços.
   - Para tirar um modelo que a DIAFER não trabalha, apague o bloco dele em `linha.js` (de `{` até `}`).
 - `assistencia-tecnica.html`: página da DIAFER Peças e Serviços.
+  - Tem a vitrine "O que você pode encontrar" com 97 peças e acessórios Husqvarna de referência (dados em `assets/js/pecas-dados.js`, fotos em `assets/img/pecas/`). O texto avisa que o estoque varia.
 
 ## Como publicar na Hostgator
 
@@ -45,6 +46,8 @@ A pessoa digita só a cidade; o estado vem junto (a busca cobre SP e PR). Quem m
 4. **Cidade de SP só é atendida por loja de SP, e cidade do PR só por loja do PR** (`mesmoEstado`).
 5. **Fora de SP e PR**, sempre o atendimento do site.
 6. Só lojas com WhatsApp recebem leads. A DIAFER Peças e Serviços (assistência técnica do Jardim Maringá) aparece no mapa e na lista, mas não recebe leads.
+6b. **Robôs Automower:** sempre vão para o WhatsApp (15) 99762-5379, seja qual for a cidade ou o estado do cliente (`automower` no `config.js`).
+6c. A pessoa também pode escolher a cidade tocando no nome ou no ícone de uma loja no mapa (no contato e no mapa da Home). Na lista de lojas da Home, tocar numa loja abre o contato já com aquela cidade.
 7. **Itapeva:** todos os leads vão para a Matriz. A DIAFER Pro aparece no mapa e na lista com o telefone dela, mas não recebe leads (`whatsapp: ""` e `divisaoItapeva: null`).
 8. A mensagem do WhatsApp já vem pronta e cita o modelo quando a pessoa chegou por um modelo (e a área, quando veio do seletor de área). No site ela só aparece para leitura; a pessoa edita no próprio WhatsApp.
 9. A oferta de 20% / 18x só aparece para tratores e giro zero.
@@ -59,7 +62,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=24`. Ao mudar qualquer CSS ou JS, troque para `?v=25` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=25`. Ao mudar qualquer CSS ou JS, troque para `?v=26` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Rastreamento de anúncios
 

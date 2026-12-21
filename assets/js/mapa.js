@@ -48,6 +48,7 @@
     let W = 0, H = 0, DPR = 1, visivel = true;
     const cam = { x: toX(-49.3), y: toY(-24.2), s: 60 }; // s = pixels por grau
     let tween = null;
+    let alvos = []; // áreas clicáveis (ícone e nome de cada loja)
     const estado = { uf: null, mun: null, usuario: null, loja: null, rotaP: 0, rotaT0: 0, lojaFoco: null };
 
     // caminhos em coordenadas do "mundo"
@@ -214,11 +215,13 @@
 
       // lojas (a loja em foco vem primeiro para reservar o lugar do rótulo)
       const rotulosUsados = [];
+      alvos = [];
       const emFoco = (l) => estado.lojaFoco === l.id || (estado.loja && estado.loja.id === l.id);
       opts.lojas.map((l, i) => [l, i]).sort((a, b) => emFoco(b[0]) - emFoco(a[0])).forEach(([l, i]) => {
         let [x, y] = tela(l.lat, l.lng);
         if (l.ajusteMapa) { x += l.ajusteMapa[0]; y += l.ajusteMapa[1]; }
         if (x < -60 || y < -60 || x > W + 60 || y > H + 60) return;
+        alvos.push({ l, caixa: [x - 18, y - 18, 36, 36] });
         const foco = estado.lojaFoco === l.id || (estado.loja && estado.loja.id === l.id);
         const pul = (t * 0.8 + i * 0.17) % 1;
         ctx.beginPath(); ctx.arc(x, y, 8 + pul * (foco ? 38 : 22), 0, Math.PI * 2);
@@ -239,7 +242,7 @@
           if (rotulosUsados.some((r) => r[4] === txt)) return;
           const ok = foco ? caixas[0] : caixas.find((c) => !bate(c));
           if (ok) ok[4] = txt;
-          if (ok) { rotulosUsados.push(ok); ctx.fillText(txt, ok[0], cy); }
+          if (ok) { rotulosUsados.push(ok); ctx.fillText(txt, ok[0], cy); alvos.push({ l, caixa: [ok[0] - 6, ok[1] - 8, ok[2] + 12, ok[3] + 16] }); }
         }
       });
 
@@ -274,6 +277,16 @@
 
     tamanho();
     window.addEventListener("resize", tamanho);
+    // cidades e ícones das lojas clicáveis
+    if (opts.aoClicar) {
+      const acha = (e) => {
+        const r = canvas.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+        const a = alvos.find((o) => px >= o.caixa[0] && px <= o.caixa[0] + o.caixa[2] && py >= o.caixa[1] && py <= o.caixa[1] + o.caixa[3]);
+        return a && a.l;
+      };
+      canvas.addEventListener("mousemove", (e) => { canvas.style.cursor = acha(e) ? "pointer" : ""; });
+      canvas.addEventListener("click", (e) => { const l = acha(e); if (l) opts.aoClicar(l); });
+    }
     new IntersectionObserver((en) => { visivel = en[0].isIntersecting; }).observe(canvas);
     requestAnimationFrame(desenhar);
 

@@ -87,6 +87,12 @@ window.SITE_CONFIG = {
     whatsapp: "5515991278746"          // (15) 99127-8746
   },
 
+  // Robôs Automower: sempre este número, seja qual for a cidade do cliente
+  automower: {
+    nome: "Especialista Automower DIAFER",
+    whatsapp: "5515997625379"          // (15) 99762-5379
+  },
+
   /* ---------------------------------------------------------------
      REGRAS DE ATENDIMENTO
      1. Tratores e giro zero: a loja mais próxima atende se a cidade

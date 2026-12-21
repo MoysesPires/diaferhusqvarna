@@ -347,7 +347,7 @@
     let m = null;
     const iniciar = () => {
       if (m) return;
-      m = window.Mapa(cv, { lojas: CFG.lojas, raio100: true });
+      m = window.Mapa(cv, { lojas: CFG.lojas, raio100: true, aoClicar: (l) => window.Contato && window.Contato.abrir({ loja: l.id }) });
       m.visaoBrasil();
       setTimeout(() => m.visaoLojas(2600), 200);
     };
@@ -391,7 +391,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     cabecalho(); magnetico(); tilt(); marquees(); contadores(); manifesto(); videos(); faq(); mapaHome(); oferta(); destaque();
     if (typeof window.paginaProdutos === "function") window.paginaProdutos({ dividir, entrarTexto, lenis, REDUZ, TOQUE });
-    reveals(); horizontal();
+    reveals();
     preloader().then(() => {
       folhas();
       heroEntrada();

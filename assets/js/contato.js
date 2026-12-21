@@ -77,6 +77,7 @@
             <button type="button" class="geo-btn" data-geo>${ICON.pin} Usar minha localização</button>
             <button type="button" class="geo-btn" data-outro>Moro fora de SP e PR</button>
           </div>
+          <p class="c-dica">Ou toque na sua cidade no mapa.</p>
         </div>
 
         <div class="contact__step" data-passo="2">
@@ -140,7 +141,7 @@
     inp.addEventListener("focus", () => sugerir(inp.value));
     document.addEventListener("keydown", (e) => { if (aberto && e.key === "Escape") fechar(); });
 
-    mapa = window.Mapa(el.querySelector("canvas"), { lojas: LOJAS, raio100: false });
+    mapa = window.Mapa(el.querySelector("canvas"), { lojas: LOJAS, raio100: false, aoClicar: escolherCidadeDaLoja });
   }
 
   function abrir(dados) {
@@ -163,9 +164,14 @@
       box.innerHTML = p ? `<img src="${p.img}" alt="">Interesse: <b>Husqvarna ${p.nome}</b>${interesse.area ? " · " + interesse.area + " m²" : ""}` : `Interesse: <b>${interesse.produto || interesse.categoria}</b>`;
     } else box.hidden = true;
     mapa.redimensionar();
-    if (cidadeSel) {
+    const lojaPedida = dados && dados.loja && LOJAS.find((l) => l.id === dados.loja);
+    if (lojaPedida && cidadeDaLoja(lojaPedida)) {
+      mapa.limpar();
+      mapa.visaoLojas(0);
+      setTimeout(() => escolherCidade(cidadeDaLoja(lojaPedida)), 500);
+    } else if (cidadeSel) {
       // já escolheu a cidade antes: refaz o resultado com o novo interesse
-      if (cidadeSel.soEstado) mostrarResultado({ atende: site(), motivo: "estado" });
+      if (cidadeSel.soEstado) { lojaSel = ehRobo() ? automower() : site(); mostrarResultado({ atende: lojaSel, motivo: ehRobo() ? "robo" : "estado" }); }
       else { const r = destino(cidadeSel); lojaSel = r.atende; mostrarResultado(r); }
     } else {
       mapa.limpar();
@@ -246,6 +252,18 @@
     return true;
   }
 
+  // o interesse é de robô Automower? (vai sempre para o especialista em robôs)
+  function ehRobo() {
+    if (!interesse || !CFG.automower) return false;
+    if (interesse.escolha) return interesse.escolha === "robo";
+    const p = acharProduto(interesse.produto);
+    if (p) return p.cat === "robos";
+    return /rob[oô]|automower/i.test(interesse.produto || interesse.categoria || "");
+  }
+  function automower() {
+    return Object.assign({}, CFG.automower, { id: "automower", lat: LOJAS[0].lat, lng: LOJAS[0].lng, cidade: "Itapeva" });
+  }
+
   // Matriz x DIAFER Pro: divide os leads entre as duas
   function dividir(l) {
     const D = CFG.divisaoItapeva;
@@ -270,6 +288,7 @@
   // decide quem atende a cidade escolhida
   function destino(cidade) {
     const A = CFG.atendimento;
+    if (ehRobo()) return { atende: automower(), motivo: "robo" };
     // só lojas com WhatsApp recebem leads; SP fica em SP e PR fica em PR
     const candidatas = LOJAS.filter((l) => l.whatsapp && (!A.mesmoEstado.includes(cidade.uf) || l.uf === cidade.uf));
     const perto = candidatas.map((l) => ({ l, d: window.Mapa.distKm(cidade, l) })).sort((a, b) => a.d - b.d)[0];
@@ -297,17 +316,29 @@
     mostrarResultado(r);
   }
 
+  // clique numa cidade (ou no ícone) do mapa: escolhe aquela cidade
+  function cidadeDaLoja(l) {
+    return (window.GEO_CIDADES || []).find((c) => c[0] === l.cidade && c[1] === l.uf) || null;
+  }
+  function escolherCidadeDaLoja(l) {
+    const c = l && cidadeDaLoja(l);
+    if (!c) return;
+    el.querySelector("[data-campo-uf]").hidden = true;
+    passo(1);
+    escolherCidade(c);
+  }
+
   function escolherOutroEstado(sigla) {
     const u = UFS.find((x) => x[0] === sigla);
     ufSel = sigla; cidadeSel = { nome: u[1], uf: sigla, lat: u[2], lng: u[3], soEstado: true };
-    lojaSel = site();
+    lojaSel = ehRobo() ? automower() : site();
     mapa.limpar();
     mapa.definir({ uf: sigla, usuario: { lat: u[2], lng: u[3], nome: u[1] } });
     status(u[1]);
     mapa.voarUF(sigla, { lat: u[2], lng: u[3] }, 2000).then(async () => {
       await espera(300);
       mapa.enquadrar([{ lat: u[2], lng: u[3] }, LOJAS[0]], 1500);
-      mostrarResultado({ atende: lojaSel, motivo: "estado" });
+      mostrarResultado({ atende: lojaSel, motivo: ehRobo() ? "robo" : "estado" });
     });
   }
 
@@ -317,7 +348,9 @@
     q("[data-r-eyebrow]").textContent = "Tudo pronto";
     q("[data-r-small]").textContent = "Seu atendimento";
     q("[data-r-nome]").textContent = "Especialista DIAFER";
-    q("[data-r-end]").textContent = r.motivo === "loja"
+    q("[data-r-end]").textContent = r.motivo === "robo"
+      ? "Um especialista DIAFER em robôs Automower® vai falar com você pelo WhatsApp e indicar o modelo certo para o seu terreno."
+      : r.motivo === "loja"
       ? "Um especialista DIAFER que atende a sua região vai falar com você pelo WhatsApp."
       : "Um especialista DIAFER vai falar com você pelo WhatsApp e tirar todas as suas dúvidas.";
     const blocos = [];
@@ -406,7 +439,7 @@
     const b = e.target.closest("[data-contato]");
     if (!b) return;
     e.preventDefault();
-    abrir({ produto: b.dataset.produto || null, categoria: b.dataset.categoria || null, area: b.dataset.area || null });
+    abrir({ produto: b.dataset.produto || null, categoria: b.dataset.categoria || null, area: b.dataset.area || null, loja: b.dataset.loja || null });
   });
 
   window.Contato = { abrir, fechar };

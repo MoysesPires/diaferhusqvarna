@@ -274,8 +274,6 @@
     const sec = $(".phero");
     if (!sec || !window.gsap || ctx.REDUZ) { $$(".chip").forEach((c) => (c.style.opacity = 1)); return; }
     const mob = window.innerWidth < 760;
-    // no celular o topo é uma coluna simples, sem prender a rolagem
-    if (mob) return;
     const tl = gsap.timeline({
       scrollTrigger: { trigger: sec, start: "top top", end: "bottom bottom", scrub: 1 }
     });

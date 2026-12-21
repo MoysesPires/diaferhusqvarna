@@ -39,7 +39,7 @@ A pessoa digita só a cidade; o estado vem junto (a busca cobre SP e PR). Quem m
 3. Mais longe que isso, o lead vai para o atendimento do site.
 4. **Cidade de SP só é atendida por loja de SP, e cidade do PR só por loja do PR** (`mesmoEstado`).
 5. **Fora de SP e PR**, sempre o atendimento do site.
-6. Só lojas com WhatsApp recebem leads. A Assistência Técnica do Jardim Maringá aparece no mapa e na lista, mas não recebe leads.
+6. Só lojas com WhatsApp recebem leads. A DIAFER Peças e Serviços (assistência técnica do Jardim Maringá) aparece no mapa e na lista, mas não recebe leads.
 7. **Matriz x DIAFER Pro** (mesma cidade):
    - o giro zero profissional (Z460, Z560X, Z560XS) vai para a DIAFER Pro;
    - os demais modelos vão para a Matriz;
@@ -58,7 +58,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos três HTML (Home, Tratores e Giro Zero, Assistência Técnica), os arquivos CSS e JS terminam em `?v=21`. Ao mudar qualquer CSS ou JS, troque para `?v=22` (e assim por diante) nos dois HTML, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos três HTML (Home, Tratores e Giro Zero, Assistência Técnica), os arquivos CSS e JS terminam em `?v=23`. Ao mudar qualquer CSS ou JS, troque para `?v=24` (e assim por diante) nos dois HTML, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Rastreamento de anúncios
 
@@ -85,4 +85,4 @@ https://moysespires.github.io/diaferhusqvarna/ em 1 ou 2 minutos.
 
 ## Página da Assistência Técnica
 
-`assistencia-tecnica.html` fala da assistência técnica autorizada Husqvarna do Jardim Maringá. Ela não recebe leads do WhatsApp: os botões ligam para (15) 99640-4279 e abrem o Google Maps. As fotos estão em `assets/img/assistencia/` e vieram das fotos publicadas pela DIAFER no Google Maps.
+`assistencia-tecnica.html` fala da DIAFER Peças e Serviços, assistência técnica autorizada Husqvarna no Jardim Maringá. Ela não recebe leads do WhatsApp: os botões ligam para (15) 99640-4279 e abrem o Google Maps. As fotos estão em `assets/img/assistencia/` e vieram das fotos publicadas pela DIAFER no Google Maps.

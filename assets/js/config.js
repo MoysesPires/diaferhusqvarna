@@ -26,15 +26,15 @@ window.SITE_CONFIG = {
       rotulo: "Itapeva · DIAFER Pro",
       cidade: "Itapeva", uf: "SP",
       endereco: "Av. Expedicionários de Itapeva, 233",
-      telefoneLoja: "",
+      telefoneLoja: "(15) 99763-8977",
       lat: -23.9788, lng: -48.8764,     // mesma cidade da Matriz (mesmo raio)
       ajusteMapa: [16, 14],              // só desloca o ponto no desenho para não cobrir a Matriz
       whatsapp: "5515997638977"        // (15) 99763-8977
     },
     {
       id: "assistencia",
-      nome: "DIAFER Assistência Técnica",
-      rotulo: "Itapeva · Assistência Técnica",
+      nome: "DIAFER Peças e Serviços",
+      rotulo: "Itapeva · DIAFER Peças e Serviços",
       destaque: "Assistência técnica autorizada Husqvarna",
       cidade: "Itapeva", uf: "SP",
       endereco: "R. Alexandrino de Morães, 340 – Jardim Maringá",

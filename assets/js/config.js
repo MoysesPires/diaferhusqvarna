@@ -39,8 +39,8 @@ window.SITE_CONFIG = {
       cidade: "Itapeva", uf: "SP",
       endereco: "R. Alexandrino de Morães, 340 – Jardim Maringá",
       telefoneLoja: "(15) 99640-4279",
-      lat: -23.9788, lng: -48.8764,
-      ajusteMapa: [-16, 14],
+      lat: -23.9888, lng: -48.8949,     // posição real (Google Maps)
+      ajusteMapa: [-12, 16],             // só desloca o ponto no desenho para não cobrir a Matriz
       whatsapp: ""                      // não recebe leads: aparece só no mapa e na lista
     },
     {

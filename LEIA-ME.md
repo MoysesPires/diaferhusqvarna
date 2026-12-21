@@ -58,7 +58,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos dois HTML, os arquivos CSS e JS terminam em `?v=15`. Ao mudar qualquer CSS ou JS, troque para `?v=16` (e assim por diante) nos dois HTML, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos três HTML (Home, Tratores e Giro Zero, Assistência Técnica), os arquivos CSS e JS terminam em `?v=21`. Ao mudar qualquer CSS ou JS, troque para `?v=22` (e assim por diante) nos dois HTML, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Rastreamento de anúncios
 
@@ -77,3 +77,12 @@ Cada evento vai com o atendimento escolhido (id da unidade ou `site`), a cidade 
 - Fotos de produto e ficha técnica: site oficial Husqvarna Brasil (husqvarna.com/br), dez/2026, sem preços.
 - Fotos reais: visita Husqvarna à DIAFER (nov/2026).
 - Mapa: malhas do IBGE, desenhado no próprio site (sem Google Maps, sem chave de API).
+
+## Versão de teste no GitHub
+
+A pasta do site está ligada ao repositório `MoysesPires/diaferhusqvarna`. Cada ajuste é enviado para lá e aparece em
+https://moysespires.github.io/diaferhusqvarna/ em 1 ou 2 minutos.
+
+## Página da Assistência Técnica
+
+`assistencia-tecnica.html` fala da assistência técnica autorizada Husqvarna do Jardim Maringá. Ela não recebe leads do WhatsApp: os botões ligam para (15) 99640-4279 e abrem o Google Maps. As fotos estão em `assets/img/assistencia/` e vieram das fotos publicadas pela DIAFER no Google Maps.

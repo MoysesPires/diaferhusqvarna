@@ -90,3 +90,10 @@ https://moysespires.github.io/diaferhusqvarna/ em 1 ou 2 minutos.
 ## Página da Assistência Técnica
 
 `assistencia-tecnica.html` fala da DIAFER Peças e Serviços, assistência técnica autorizada Husqvarna no Jardim Maringá. Ela não recebe leads do WhatsApp: os botões ligam para (15) 99640-4279 e abrem o Google Maps. As fotos estão em `assets/img/assistencia/` e vieram das fotos publicadas pela DIAFER no Google Maps.
+
+## Imagem do link (WhatsApp, Facebook, Instagram)
+
+Quando alguém manda o link do site, a prévia usa `assets/img/og-diafer-husqvarna.jpg` (1200 x 630, logos DIAFER e Husqvarna).
+O WhatsApp só aceita endereço completo, então as tags `og:image` e `og:url` dos quatro HTML apontam hoje para `https://moysespires.github.io/diaferhusqvarna/`.
+**Ao subir na Hostgator, troque esse endereço pelo domínio definitivo nos quatro HTML** (busque por `moysespires.github.io`).
+O WhatsApp guarda a prévia de um link por um tempo: se mudar a imagem, troque também o nome do arquivo.

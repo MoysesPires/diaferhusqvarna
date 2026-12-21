@@ -1,0 +1,212 @@
+/* =====================================================================
+   CATÁLOGO — dados técnicos do site oficial Husqvarna Brasil
+   (husqvarna.com/br), dez/2026. Sem preços, de propósito.
+   ===================================================================== */
+window.PRODUTOS = [
+  /* ----------------------------- TRATORES ----------------------------- */
+  {
+    id: "ts114", cat: "tratores", nome: "TS 114", tipo: "Trator cortador de grama",
+    img: "assets/img/produtos/ts114.webp",
+    galeria: ["ts114", "ts114-2", "ts114-3"],
+    resumo: "Compacto e fácil de pilotar, para gramados grandes com passagens estreitas.",
+    descricao: "O TS 114 foi pensado para quem quer cortar um gramado grande sem esforço. É compacto para passar em corredores estreitos e para guardar, tem transmissão hidrostática com pedais lado a lado e plataforma de corte de 95 cm com rodas antiescalpelamento, que evitam “raspar” o chão em terreno irregular.",
+    destaques: ["Transmissão hidrostática por pedal", "Plataforma de 95 cm com descarga lateral", "Partida com chave, sem afogador", "Faróis duplos e contador de horas", "Gancho de reboque incluso"],
+    chips: [["95 cm", "largura de corte"], ["14,8 hp", "potência"], ["452 cm³", "motor 1 cilindro"]],
+    specs: [["Largura de corte", "95 cm"], ["Motor", "Husqvarna HS 452AE · 452 cm³ · 1 cilindro"], ["Potência", "14,8 hp"], ["Transmissão", "Hidrostática (Hydro-Gear)"], ["Altura de corte", "25 a 100 mm"], ["Velocidade à frente", "até 9 km/h"], ["Velocidade à ré", "até 5 km/h"], ["Pneus", "15x6-6 (diant.) · 18x8.5-8 (tras.)"], ["Recolhedor", "Disponível como acessório"]],
+    area: "Gramados grandes"
+  },
+  {
+    id: "ts217tm", cat: "tratores", nome: "TS 217Tm", tipo: "Trator cortador de grama",
+    img: "assets/img/produtos/ts217tm.webp",
+    galeria: ["ts217tm", "ts217tm-2", "ts217tm-3"],
+    selo: "Apareceu no Sítio do Diafinho",
+    resumo: "Motor bicilíndrico, transmissão hidrostática e conforto para gramados maiores.",
+    descricao: "O TS 217Tm junta condução confortável, corte eficiente e motor de dois cilindros. A plataforma de 108 cm tem ajuste de altura assistido por mola, o eixo dianteiro é de ferro fundido e o para-choque já vem de série. O sistema de corte em marcha à ré só é ativado pela chave, para evitar uso por engano.",
+    destaques: ["Motor de 2 cilindros com filtro de óleo", "Plataforma de 108 cm", "Eixo dianteiro em ferro fundido", "Farol de LED e para-choque de série", "Tampa de combustível externa"],
+    chips: [["108 cm", "largura de corte"], ["21,5 hp", "potência"], ["2 cil.", "635 cm³"]],
+    specs: [["Largura de corte", "108 cm"], ["Motor", "Husqvarna HV 635E · 635 cm³ · 2 cilindros"], ["Potência", "21,5 hp"], ["Transmissão", "Hidrostática (Tuff Torq)"], ["Altura de corte", "25 a 105 mm"], ["Velocidade à frente", "até 10 km/h"], ["Velocidade à ré", "até 6 km/h"], ["Pneus", "15x6-6 (diant.) · 20x10-8 (tras.)"], ["Comprimento", "202,9 cm"]],
+    area: "Gramados grandes"
+  },
+  {
+    id: "ts219tfm", cat: "tratores", nome: "TS 219TFm", tipo: "Trator cortador de grama",
+    img: "assets/img/produtos/ts219tfm.webp",
+    galeria: ["ts219tfm", "ts219tfm-2", "ts219tfm-3"],
+    resumo: "O mais potente da linha: plataforma ClearCut™ de 122 cm e motor de 764 cm³.",
+    descricao: "O TS 219TFm é o trator para quem tem muita grama e terreno irregular. A plataforma ClearCut™ de 122 cm foi feita para um acabamento de corte superior, a transmissão foi reforçada para terreno acidentado e o motor de dois cilindros entrega 26,3 hp. Tem alças laterais, compartimentos de carga e quatro rodas de apoio na plataforma.",
+    destaques: ["Plataforma ClearCut™ de 122 cm", "Motor de 764 cm³ e 2 cilindros", "Transmissão para terreno acidentado", "4 rodas antiescalpelamento", "Farol de LED e para-choque de série"],
+    chips: [["122 cm", "largura de corte"], ["26,3 hp", "potência"], ["764 cm³", "2 cilindros"]],
+    specs: [["Largura de corte", "122 cm (ClearCut™)"], ["Motor", "Husqvarna HV 764E · 764 cm³ · 2 cilindros"], ["Potência", "26,3 hp"], ["Transmissão", "Hidrostática (Tuff Torq)"], ["Altura de corte", "25 a 105 mm"], ["Velocidade à frente", "até 10 km/h"], ["Velocidade à ré", "até 6 km/h"], ["Pneus", "15x6-6 (diant.) · 20x10-8 (tras.)"], ["Largura com defletor", "155 cm"]],
+    area: "Áreas grandes e irregulares"
+  },
+  {
+    id: "r316tx", cat: "tratores", nome: "R 316TX", tipo: "Rider · cortador frontal",
+    img: "assets/img/produtos/r316tx.webp",
+    galeria: ["r316tx"],
+    resumo: "Plataforma na frente e direção articulada: chega onde o trator não chega.",
+    descricao: "No Rider a plataforma de corte fica na frente do operador, o que dá visão total do que está sendo cortado e permite entrar embaixo de arbustos e bancos. A direção articulada faz a máquina girar em um raio muito pequeno, e o motor V-Twin fica atrás do motorista, com menos ruído e calor.",
+    destaques: ["Direção articulada", "Plataforma frontal", "Motor V-Twin Kawasaki atrás do operador", "Tomada 12 V", "Vários acessórios disponíveis"],
+    chips: [["112 cm", "largura de corte"], ["V-Twin", "Kawasaki 603 cm³"], ["Frontal", "direção articulada"]],
+    specs: [["Largura de corte", "112 cm"], ["Motor", "Kawasaki FS V-Twin · 603 cm³"], ["Potência", "9,6 kW a 2.900 rpm"], ["Altura de corte", "25 a 75 mm"], ["Peso", "240 kg (sem plataforma)"], ["Largura da máquina", "88,3 cm"], ["Plataforma", "Vendida separadamente"]],
+    area: "Jardins com obstáculos"
+  },
+
+  /* ---------------------------- GIRO ZERO ----------------------------- */
+  {
+    id: "z248f", cat: "giro-zero", nome: "Z248F", tipo: "Cortador giro zero",
+    img: "assets/img/produtos/z248f.webp",
+    galeria: ["z248f", "z248f-2", "z248f-3"],
+    resumo: "A porta de entrada no giro zero: rápido, estável e com acabamento premium.",
+    descricao: "O Z248F leva o giro zero para quem tem um jardim grande e quer qualidade de corte. Plataforma ClearCut™ de 122 cm, chassi e rodízios em aço, mandris de ferro fundido e motor Kawasaki. O freio de estacionamento é automático e o ajuste de altura fica ao lado do operador.",
+    destaques: ["Plataforma ClearCut™ de 122 cm", "Motor Kawasaki FR 726 cm³", "Freio de estacionamento automático", "Faróis de LED", "Bandeja de pé removível"],
+    chips: [["122 cm", "largura de corte"], ["Kawasaki", "726 cm³"], ["10,5 km/h", "vel. máxima"]],
+    specs: [["Largura de corte", "122 cm"], ["Motor", "Kawasaki FR Series · 726 cm³"], ["Velocidade à frente", "até 10,5 km/h"], ["Altura de corte", "38 a 102 mm"], ["Tanque", "13,25 L"], ["Peso", "270 kg"], ["Plataforma", "Chapas soldadas"], ["Métodos de corte", "Descarga lateral, mulching e recolhimento"]],
+    area: "Jardins grandes"
+  },
+  {
+    id: "mz54", cat: "giro-zero", nome: "MZ54", tipo: "Cortador giro zero",
+    img: "assets/img/produtos/mz54.webp",
+    galeria: ["mz54", "mz54-2", "mz54-3", "mz54-4"],
+    selo: "Estrela do Sítio do Diafinho",
+    resumo: "O brutão que também faz os detalhes: 137 cm de corte e proteção ROPS.",
+    descricao: "O MZ54 leva produtividade e conforto para outro nível. A plataforma ClearCut™ de 137 cm é soldada e aerodinâmica, o assento é premium com apoio de braço e a barra de proteção contra capotamento (ROPS, o “santo antônio”) dobra para passar debaixo de galhos. Gira em volta de árvore sem deixar nada para trás.",
+    destaques: ["Plataforma ClearCut™ de 137 cm", "ROPS dobrável (santo antônio)", "Assento premium com apoio de braço", "Motor Kawasaki FR 726 cm³", "Pontos de manutenção de fácil acesso"],
+    chips: [["137 cm", "largura de corte"], ["13,7 km/h", "vel. máxima"], ["ROPS", "proteção"]],
+    specs: [["Largura de corte", "137 cm"], ["Motor", "Kawasaki FR Series · 726 cm³"], ["Velocidade à frente", "até 13,7 km/h"], ["Altura de corte", "38 a 114 mm"], ["Tanque", "18,9 L"], ["Peso", "349 kg"], ["Assento", "Premium 21\" com apoio de braço"], ["Métodos de corte", "Descarga lateral, mulching e recolhimento"]],
+    area: "Sítios, chácaras e áreas grandes"
+  },
+  {
+    id: "z460", cat: "giro-zero", nome: "Z460", tipo: "Giro zero profissional",
+    img: "assets/img/produtos/z460.webp",
+    galeria: ["z460", "z460-2", "z460-3"],
+    selo: "Profissional",
+    resumo: "Linha profissional para manutenção urbana e industrial, dia após dia.",
+    descricao: "A série Z400 foi feita para operação comercial. Plataforma profissional de 152 cm com ajuste em 13 posições pelo pé, transmissão Parker HTE (suave, silenciosa e com menos aquecimento), mandris com rolamentos cônicos e tanque de 22 litros para jornadas longas.",
+    destaques: ["Plataforma profissional de 152 cm", "Transmissão Parker HTE", "Ajuste de altura em 13 posições", "ROPS dobrável", "Mandris profissionais com rolamento cônico"],
+    chips: [["152 cm", "largura de corte"], ["16 km/h", "vel. máxima"], ["V-Twin", "Kawasaki FS"]],
+    specs: [["Largura de corte", "152 cm"], ["Motor", "Kawasaki FS V-Twin · 726 cm³"], ["Velocidade à frente", "até 16 km/h"], ["Altura de corte", "38 a 114 mm"], ["Tanque", "22 L"], ["Peso", "373 kg"], ["Transmissão", "Parker HTE"], ["Assento", "Profissional"]],
+    area: "Uso profissional"
+  },
+  {
+    id: "z560x", cat: "giro-zero", nome: "Z560X", tipo: "Giro zero profissional",
+    img: "assets/img/produtos/z560x.webp",
+    galeria: ["z560x", "z560x-2", "z560x-3"],
+    selo: "Profissional",
+    resumo: "999 cm³, 19,3 km/h e 45 litros de tanque: um dia inteiro de corte.",
+    descricao: "A série Z500 é o topo da Husqvarna em produtividade, durabilidade e qualidade de corte. Motor Kawasaki FX de 999 cm³, transmissões HydroGear ZT5400, assento premium com suspensão e plataforma reforçada para serviço pesado. O tanque de 45 litros garante o dia inteiro na grama.",
+    destaques: ["Motor Kawasaki FX V-Twin 999 cm³", "Transmissões HydroGear ZT5400", "Assento premium com suspensão", "Tanque de 45 L", "Mostrador de combustível em LED"],
+    chips: [["152 cm", "largura de corte"], ["19,3 km/h", "vel. máxima"], ["999 cm³", "Kawasaki FX"]],
+    specs: [["Largura de corte", "152 cm"], ["Motor", "Kawasaki FX V-Twin · 999 cm³"], ["Velocidade à frente", "até 19,3 km/h"], ["Altura de corte", "25 a 127 mm"], ["Tanque", "45,4 L"], ["Peso", "594 kg"], ["Transmissão", "HydroGear ZT5400"], ["Assento", "Premium com suspensão"]],
+    area: "Grandes áreas profissionais"
+  },
+  {
+    id: "z560xs", cat: "giro-zero", nome: "Z560XS", tipo: "Giro zero profissional",
+    img: "assets/img/produtos/z560xs.webp",
+    galeria: ["z560xs", "z560xs-2", "z560xs-3", "real:dsc02643", "real:dsc02425"],
+    selo: "Testado pela DIAFER",
+    resumo: "O maior da linha: injeção eletrônica e plataforma de 4,76 mm para rodovias e campos.",
+    descricao: "O Z560XS é a versão de maior capacidade de corte da Husqvarna, pensada para grandes áreas como rodovias e campos. Tem injeção eletrônica Kawasaki FX1000 EFI (partida fácil, funcionamento suave e mais economia), plataforma com chapa de 4,76 mm e tudo o que o Z560X oferece. A DIAFER colocou ele para cortar um campo de futebol: as fotos desta página são de lá.",
+    destaques: ["Injeção eletrônica Kawasaki FX1000 EFI", "Plataforma com chapa de 4,76 mm", "Transmissões HydroGear ZT5400", "Assento premium com suspensão", "Tanque de 45 L"],
+    chips: [["152 cm", "largura de corte"], ["EFI", "injeção eletrônica"], ["45 L", "tanque"]],
+    specs: [["Largura de corte", "152,4 cm"], ["Motor", "Kawasaki FX1000 EFI · 999 cm³"], ["Velocidade à frente", "até 19,3 km/h"], ["Altura de corte", "25 a 127 mm"], ["Tanque", "45,4 L"], ["Peso", "594 kg"], ["Transmissão", "HydroGear ZT5400"], ["Plataforma", "Chapa de 4,76 mm"]],
+    area: "Rodovias, campos e grandes áreas"
+  },
+
+  /* ------------------------------ ROBÔS ------------------------------- */
+  {
+    id: "am305", cat: "robos", nome: "Automower® 305", tipo: "Robô cortador de grama",
+    img: "assets/img/produtos/am305.webp", galeria: ["am305"],
+    resumo: "Compacto para jardins pequenos e cheios de detalhes, até 600 m².",
+    descricao: "Ideal para jardins menores e complexos. Corta sozinho, volta para a base para carregar e encara rampas de até 40%. Você controla pelo app Automower® Connect via Bluetooth.",
+    destaques: ["Até 600 m²", "Rampas de até 40%", "App Automower® Connect", "Sensor de geada", "Corte sistemático em passagens estreitas"],
+    chips: [["600 m²", "área"], ["40%", "inclinação"], ["Bluetooth", "app"]],
+    specs: [["Área", "até 600 m²"], ["Inclinação máxima", "40%"], ["Limite", "Fio delimitador"], ["Corte por carga", "60 min"], ["Recarga", "60 min"], ["Altura de corte", "20 a 50 mm (manual)"], ["Conectividade", "Bluetooth®"], ["Peso", "9,4 kg"]],
+    area: "até 600 m²"
+  },
+  {
+    id: "am315", cat: "robos", nome: "Automower® 315 Mark II", tipo: "Robô cortador de grama",
+    img: "assets/img/produtos/am315.webp", galeria: ["am315"],
+    resumo: "Eficiente e fácil de usar para gramados de até 1.500 m².",
+    descricao: "Faz o trabalho por você em gramados de até 1.500 m². O design de quatro rodas enfrenta terrenos inclinados e ele pode trabalhar até 24 horas por dia, ajustando o tempo de corte ao crescimento da grama.",
+    destaques: ["Até 1.500 m²", "Funciona até 24 h por dia", "Rampas de até 40%", "App Automower® Connect", "Ajusta o corte ao crescimento da grama"],
+    chips: [["1.500 m²", "área"], ["24 h", "por dia"], ["40%", "inclinação"]],
+    specs: [["Área", "até 1.500 m²"], ["Inclinação máxima", "40%"], ["Limite", "Fio delimitador"], ["Corte por carga", "60 min"], ["Recarga", "60 min"], ["Altura de corte", "20 a 50 mm (manual)"], ["Conectividade", "Bluetooth®"], ["Peso", "9,4 kg"]],
+    area: "até 1.500 m²"
+  },
+  {
+    id: "am420", cat: "robos", nome: "Automower® 420 iQ", tipo: "Robô cortador de grama",
+    img: "assets/img/produtos/am420.webp", galeria: ["am420"],
+    resumo: "Precisão robótica com ajuste elétrico de altura e conexão por chip, Wi-Fi e Bluetooth.",
+    descricao: "Para áreas de até 2.000 m² (ou 4.000 m² em corte sistemático). Altura de corte de 2,5 a 10 cm com ajuste elétrico, rampas de até 45%, para-choque robusto e rodas maiores para passar por caminhos e obstáculos. Pode ser lavado com mangueira.",
+    destaques: ["Até 2.000 m²", "Altura de 25 a 100 mm, ajuste elétrico", "Rampas de até 45%", "Chip de celular, Wi-Fi e Bluetooth", "Pode ser lavado com mangueira"],
+    chips: [["2.000 m²", "área"], ["45%", "inclinação"], ["Wi-Fi", "+ chip"]],
+    specs: [["Área", "até 2.000 m² (4.000 m² sistemático)"], ["Inclinação máxima", "45%"], ["Limite", "Fio delimitador"], ["Corte por carga", "84 min"], ["Recarga", "54 min"], ["Altura de corte", "25 a 100 mm (elétrico)"], ["Conectividade", "Chip de celular, Wi-Fi, Bluetooth®"], ["Peso", "17,2 kg"]],
+    area: "até 2.000 m²"
+  },
+  {
+    id: "am440", cat: "robos", nome: "Automower® 440 iQ", tipo: "Robô cortador de grama",
+    img: "assets/img/produtos/am440.webp", galeria: ["am440"],
+    resumo: "O dobro de fôlego do 420 iQ: até 4.000 m² com a mesma inteligência.",
+    descricao: "Mesma plataforma do 420 iQ, com bateria para 138 minutos de corte por carga e capacidade para 4.000 m² (8.000 m² em corte sistemático). Ideal para casas grandes, chácaras e áreas de lazer.",
+    destaques: ["Até 4.000 m²", "138 min de corte por carga", "Rampas de até 45%", "Ajuste elétrico de altura", "Chip de celular, Wi-Fi e Bluetooth"],
+    chips: [["4.000 m²", "área"], ["138 min", "por carga"], ["45%", "inclinação"]],
+    specs: [["Área", "até 4.000 m² (8.000 m² sistemático)"], ["Inclinação máxima", "45%"], ["Limite", "Fio delimitador"], ["Corte por carga", "138 min"], ["Recarga", "54 min"], ["Altura de corte", "25 a 100 mm (elétrico)"], ["Conectividade", "Chip de celular, Wi-Fi, Bluetooth®"], ["Peso", "17,7 kg"]],
+    area: "até 4.000 m²"
+  },
+  {
+    id: "am435x", cat: "robos", nome: "Automower® 435X AWD NERA", tipo: "Robô com tração 4x4",
+    img: "assets/img/produtos/am435x.webp", galeria: ["am435x"],
+    selo: "Tração nas 4 rodas",
+    resumo: "Tração nas quatro rodas para morros de até 70% (35°).",
+    descricao: "O robô para terreno difícil. Com tração nas quatro rodas, controla cada roda separadamente e sobe rampas de até 70% (35°) em áreas de até 3.500 m². Tem detecção de objetos por ultrassom para desacelerar antes de encostar.",
+    destaques: ["Tração nas 4 rodas (AWD)", "Rampas de até 70%", "Até 3.500 m²", "145 min de corte por carga", "Chip de celular e Bluetooth"],
+    chips: [["70%", "inclinação"], ["AWD", "4x4"], ["3.500 m²", "área"]],
+    specs: [["Área", "até 3.500 m²"], ["Inclinação máxima", "70% (35°)"], ["Limite", "Fio delimitador"], ["Corte por carga", "145 min"], ["Recarga", "45 min"], ["Altura de corte", "30 a 70 mm (elétrico)"], ["Conectividade", "Chip de celular, Bluetooth®"], ["Peso", "18,1 kg"]],
+    area: "até 3.500 m² com morro"
+  },
+  {
+    id: "am550", cat: "robos", nome: "Automower® 550", tipo: "Robô profissional",
+    img: "assets/img/produtos/am550.webp", galeria: ["am550"],
+    selo: "Profissional",
+    resumo: "Para áreas profissionais de até 5.000 m², com 4h30 de corte por carga.",
+    descricao: "Feito para grandes áreas e uso profissional, com gestão pelo Husqvarna Fleet Services (app ou computador). Detecta objetos por ultrassom e corta até 270 minutos com uma carga.",
+    destaques: ["Até 5.000 m²", "270 min de corte por carga", "Gestão por Fleet Services", "Detecção de objetos por ultrassom", "Rampas de até 45%"],
+    chips: [["5.000 m²", "área"], ["270 min", "por carga"], ["Fleet", "gestão"]],
+    specs: [["Área", "até 5.000 m²"], ["Inclinação máxima", "45%"], ["Limite", "Fio delimitador"], ["Corte por carga", "270 min"], ["Recarga", "60 min"], ["Altura de corte", "20 a 60 mm (elétrico)"], ["Conectividade", "Chip de celular, Bluetooth®"], ["Peso", "13,5 kg"]],
+    area: "até 5.000 m²"
+  },
+  {
+    id: "am540", cat: "robos", nome: "Automower® 540 EPOS®", tipo: "Robô sem fio · satélite",
+    img: "assets/img/produtos/am540.webp", galeria: ["am540"],
+    selo: "Sem fio",
+    resumo: "Sem fio delimitador: guiado por satélite com precisão de centímetros.",
+    descricao: "Com a tecnologia EPOS®, o limite da área é virtual, definido por satélite (RTK-GNSS) com precisão de centímetros. Não precisa enterrar fio. Feito para áreas verdes comerciais e campos esportivos de até 8.000 m².",
+    destaques: ["Limite virtual por satélite (EPOS®)", "Até 8.000 m²", "Compatível com detecção de objetos por IA (Vision)", "Rampas de até 50%", "Ideal para campos esportivos"],
+    chips: [["8.000 m²", "área"], ["EPOS®", "satélite"], ["Sem fio", "limite virtual"]],
+    specs: [["Área", "até 8.000 m² (4.000 m² padrão esporte)"], ["Inclinação máxima", "50%"], ["Limite", "Virtual (EPOS®)"], ["Corte por carga", "85 min"], ["Recarga", "55 min"], ["Altura de corte", "20 a 60 mm (elétrico)"], ["Conectividade", "Chip de celular, Bluetooth®"], ["Peso", "16,7 kg"]],
+    area: "até 8.000 m²"
+  },
+  {
+    id: "am580", cat: "robos", nome: "Automower® 580L EPOS®", tipo: "Robô sem fio · satélite",
+    img: "assets/img/produtos/am580.webp", galeria: ["am580"],
+    selo: "Sem fio",
+    resumo: "O maior robô da linha: até 16.000 m², pensado até para campos de golfe.",
+    descricao: "Alto desempenho para gramados profissionais, especialmente campos de golfe. Limite virtual por satélite (EPOS®), corte de 10 a 50 mm e capacidade de até 16.000 m².",
+    destaques: ["Até 16.000 m²", "Limite virtual por satélite (EPOS®)", "Altura de corte a partir de 10 mm", "Compatível com detecção de objetos por IA (Vision)", "120 min de corte por carga"],
+    chips: [["16.000 m²", "área"], ["EPOS®", "satélite"], ["10 mm", "corte mínimo"]],
+    specs: [["Área", "até 16.000 m² (8.000 m² padrão esporte)"], ["Inclinação máxima", "45%"], ["Limite", "Virtual (EPOS®)"], ["Corte por carga", "120 min"], ["Recarga", "55 min"], ["Altura de corte", "10 a 50 mm (elétrico)"], ["Conectividade", "Chip de celular, Bluetooth®"], ["Peso", "18,4 kg"]],
+    area: "até 16.000 m²"
+  }
+];
+
+/* Outras linhas Husqvarna (Home) */
+window.CATEGORIAS = [
+  { id: "robos", nome: "Robôs Automower®", texto: "Cortam a grama sozinhos, 24 h por dia, e voltam para a base para carregar.", img: "assets/img/categorias/robo.webp", link: "tratores-e-giro-zero.html#catalogo-robos" },
+  { id: "rocadeiras", nome: "Roçadeiras", texto: "Da 143RS do dia a dia às profissionais, a gasolina e a bateria.", img: "assets/img/categorias/rocadeira.webp" },
+  { id: "motosserras", nome: "Motosserras", texto: "Para poda, lenha e uso florestal. A gasolina e a bateria.", img: "assets/img/categorias/motosserra.webp" },
+  { id: "cortadores", nome: "Cortadores de grama", texto: "Manuais e autopropelidos, a gasolina e a bateria.", img: "assets/img/categorias/cortador.webp" },
+  { id: "sopradores", nome: "Sopradores", texto: "Portáteis e costais para limpar folhas e calçadas.", img: "assets/img/categorias/soprador.webp" },
+  { id: "podadores", nome: "Podadores de cerca viva", texto: "Acabamento de cerca viva sem esforço.", img: "assets/img/categorias/podador.webp" },
+  { id: "aparadores", nome: "Aparadores e multifuncionais", texto: "Acabamento de bordas e cantos.", img: "assets/img/categorias/aparador.webp" },
+  { id: "motocultivadores", nome: "Motocultivadores", texto: "Preparo do solo para horta e plantio.", img: "assets/img/categorias/motocultivador.webp" },
+  { id: "oleo", nome: "Óleo 2 tempos", texto: "Mistura com o etanol da gasolina e protege o motor.", img: "assets/img/categorias/oleo.webp" }
+];

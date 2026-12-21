@@ -35,11 +35,12 @@
     seta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>'
   };
 
-  let msgEditada = false, el, mapa, aberto = false, interesse = null, cidadeSel = null, ufSel = null, lojaSel = null, ultimoFoco = null, sugestoes = [], idxSug = -1;
+  let el, mapa, aberto = false, interesse = null, cidadeSel = null, ufSel = null, lojaSel = null, ultimoFoco = null, sugestoes = [], idxSug = -1;
 
   function montar() {
     el = document.createElement("div");
     el.className = "contact";
+    el.setAttribute("data-lenis-prevent", "");
     el.setAttribute("role", "dialog");
     el.setAttribute("aria-modal", "true");
     el.setAttribute("aria-label", "Fale com a DIAFER");
@@ -90,9 +91,9 @@
             <label for="c-nome">Seu nome (opcional)</label>
             <input id="c-nome" type="text" autocomplete="given-name" placeholder="Como podemos te chamar?">
           </div>
-          <div class="field">
-            <label for="c-msg">Sua mensagem (pode editar)</label>
-            <textarea id="c-msg" rows="4"></textarea>
+          <div class="msg-preview">
+            <small>Mensagem que vai pronta no WhatsApp</small>
+            <p data-msg></p>
           </div>
           <a class="btn btn-wa btn-lg" data-wa href="#" target="_blank" rel="noopener">${ICON.wa}<span>Chamar no WhatsApp</span></a>
           <p class="contact__note">Você fala direto com um especialista DIAFER pelo WhatsApp. Oferta: ${CFG.oferta.desconto}% à vista ou ${CFG.oferta.parcelas}x sem juros em ${CFG.oferta.linhas}.</p>
@@ -133,8 +134,9 @@
       }
     });
     el.querySelector("#c-uf").addEventListener("change", (e) => e.target.value && escolherOutroEstado(e.target.value));
-    el.querySelector("#c-nome").addEventListener("input", () => { if (!msgEditada) el.querySelector("#c-msg").value = mensagem(); atualizarLink(); });
-    el.querySelector("#c-msg").addEventListener("input", () => { msgEditada = true; atualizarLink(); });
+    el.querySelector("#c-nome").addEventListener("input", atualizarLink);
+    // botão "voltar" do celular fecha o contato em vez de sair do site
+    window.addEventListener("popstate", () => { if (aberto) fechar(true); });
     inp.addEventListener("focus", () => sugerir(inp.value));
     document.addEventListener("keydown", (e) => { if (aberto && e.key === "Escape") fechar(); });
 
@@ -146,7 +148,9 @@
     interesse = dados || null;
     ultimoFoco = document.activeElement;
     aberto = true;
+    try { history.pushState({ contato: 1 }, ""); } catch (e) {}
     el.classList.add("is-open");
+    el.scrollTop = 0;
     document.documentElement.style.overflow = "hidden";
     if (window.__lenis) window.__lenis.stop();
     const box = el.querySelector(".interest");
@@ -161,7 +165,6 @@
     mapa.redimensionar();
     if (cidadeSel) {
       // já escolheu a cidade antes: refaz o resultado com o novo interesse
-      msgEditada = false;
       if (cidadeSel.soEstado) mostrarResultado({ atende: site(), motivo: "estado" });
       else { const r = destino(cidadeSel); lojaSel = r.atende; mostrarResultado(r); }
     } else {
@@ -176,12 +179,14 @@
     setTimeout(() => el.querySelector(".contact__close").focus(), 50);
   }
 
-  function fechar() {
+  function fechar(peloVoltar) {
+    if (!aberto) return;
+    aberto = false;
+    if (peloVoltar !== true && history.state && history.state.contato) { try { history.back(); } catch (e) {} }
     const fim = () => {
       el.classList.remove("is-open");
       document.documentElement.style.overflow = "";
       if (window.__lenis) window.__lenis.start();
-      aberto = false;
       if (ultimoFoco) ultimoFoco.focus();
     };
     if (window.gsap) gsap.to(el, { clipPath: "circle(0% at 50% 50%)", duration: 0.7, ease: "power3.inOut", onComplete: () => { fim(); gsap.set(el, { clearProps: "clipPath" }); } });
@@ -190,6 +195,11 @@
 
   function passo(n) {
     el.querySelectorAll(".contact__step").forEach((s) => s.classList.toggle("is-on", s.dataset.passo == n));
+    // no celular, rola até o resultado e o botão do WhatsApp
+    if (window.innerWidth <= 900 && n == 2) {
+      const side = el.querySelector(".contact__side");
+      el.scrollTo({ top: side.offsetTop - 10, behavior: "smooth" });
+    }
     if (window.gsap) gsap.from(el.querySelectorAll(`.contact__step[data-passo="${n}"] > *`), { y: 26, opacity: 0, duration: 0.7, stagger: 0.06, ease: "power3.out" });
   }
 
@@ -270,6 +280,7 @@
 
   async function escolherCidade(c) {
     if (!c) return;
+    if (document.activeElement) document.activeElement.blur();
     el.querySelector(".suggest").classList.remove("is-on");
     const inp = el.querySelector("#c-cidade");
     inp.value = c[0]; inp.blur();
@@ -322,7 +333,6 @@
     }
     q("[data-r-dist]").innerHTML = blocos.join("");
     q(".contact__note").textContent = "Você fala direto com um especialista DIAFER pelo WhatsApp." + (oferta ? ` Oferta: ${CFG.oferta.desconto}% à vista ou ${CFG.oferta.parcelas}x sem juros em ${CFG.oferta.linhas}.` : "");
-    if (!msgEditada) q("#c-msg").value = mensagem();
     atualizarLink();
     setTimeout(() => passo(2), 200);
   }
@@ -351,7 +361,8 @@
 
   function atualizarLink() {
     if (!lojaSel || !cidadeSel) return;
-    const msg = el.querySelector("#c-msg").value.trim() || mensagem();
+    const msg = mensagem();
+    el.querySelector("[data-msg]").textContent = msg;
     el.querySelector("[data-wa]").href = `https://wa.me/${lojaSel.whatsapp}?text=${encodeURIComponent(msg)}`;
   }
 
@@ -364,7 +375,7 @@
   }
 
   function voltar() {
-    cidadeSel = null; lojaSel = null; ufSel = null; msgEditada = false;
+    cidadeSel = null; lojaSel = null; ufSel = null;
     passo(1);
     mapa.limpar();
     el.querySelector("[data-campo-uf]").hidden = true;

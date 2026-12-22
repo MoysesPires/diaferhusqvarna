@@ -94,6 +94,6 @@ https://moysespires.github.io/diaferhusqvarna/ em 1 ou 2 minutos.
 ## Imagem do link (WhatsApp, Facebook, Instagram)
 
 Quando alguém manda o link do site, a prévia usa `assets/img/og-diafer-husqvarna.jpg` (1200 x 630, logos DIAFER e Husqvarna).
-O WhatsApp só aceita endereço completo, então as tags `og:image` e `og:url` dos quatro HTML apontam hoje para `https://moysespires.github.io/diaferhusqvarna/`.
-**Ao subir na Hostgator, troque esse endereço pelo domínio definitivo nos quatro HTML** (busque por `moysespires.github.io`).
+O WhatsApp só aceita endereço completo, então as tags `og:image` e `og:url` dos quatro HTML apontam para o endereço oficial, `https://husqvarna.diafer.com.br/`.
+Se o domínio mudar, troque esse endereço nos quatro HTML (busque por `husqvarna.diafer.com.br`).
 O WhatsApp guarda a prévia de um link por um tempo: se mudar a imagem, troque também o nome do arquivo.

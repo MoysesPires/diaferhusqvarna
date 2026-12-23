@@ -8,6 +8,8 @@
    ===================================================================== */
 (function () {
   "use strict";
+  // "Minha lista": vários modelos num pedido só
+  const listaDe = (i) => (i && i.lista && i.lista.length ? i.lista : null);
   // aceita o id ("z560xs") ou o nome ("Z560XS"); texto livre volta null
   function acharProduto(v) {
     if (!v) return null;
@@ -155,13 +157,13 @@
     document.documentElement.style.overflow = "hidden";
     if (window.__lenis) window.__lenis.stop();
     const box = el.querySelector(".interest");
-    const temInteresse = !!(interesse && (interesse.produto || interesse.categoria));
+    const temInteresse = !!(interesse && (interesse.produto || interesse.categoria || listaDe(interesse)));
     el.querySelector("[data-int-pick]").hidden = temInteresse;
     el.querySelectorAll("[data-int]").forEach((b) => b.classList.remove("is-on"));
     if (temInteresse) {
-      const p = acharProduto(interesse.produto);
+      const p = acharProduto(interesse.produto), li = listaDe(interesse);
       box.hidden = false;
-      box.innerHTML = p ? `<img src="${p.img}" alt="">Interesse: <b>Husqvarna ${p.nome}</b>${interesse.area ? " · " + interesse.area + " m²" : ""}` : `Interesse: <b>${interesse.produto || interesse.categoria}</b>`;
+      box.innerHTML = li ? `<img src="${li[0].img}" alt="">Sua lista: <b>${li.length} ${li.length === 1 ? "modelo" : "modelos"}</b>` : p ? `<img src="${p.img}" alt="">Interesse: <b>Husqvarna ${p.nome}</b>${interesse.area ? " · " + interesse.area + " m²" : ""}` : `Interesse: <b>${interesse.produto || interesse.categoria}</b>`;
     } else box.hidden = true;
     mapa.redimensionar();
     const lojaPedida = dados && dados.loja && LOJAS.find((l) => l.id === dados.loja);
@@ -244,6 +246,7 @@
   function ehLinhaLoja() {
     const A = CFG.atendimento;
     if (!interesse) return true;
+    if (listaDe(interesse)) return interesse.lista.some((i) => A.categoriasLoja.includes(i.cat));
     if (interesse.escolha) return interesse.escolha === "maquina";
     const p = acharProduto(interesse.produto);
     if (p) return A.categoriasLoja.includes(p.cat);
@@ -255,6 +258,7 @@
   // o interesse é de robô Automower? (vai sempre para o especialista em robôs)
   function ehRobo() {
     if (!interesse || !CFG.automower) return false;
+    if (listaDe(interesse)) return interesse.lista.every((i) => i.cat === "robos");
     if (interesse.escolha) return interesse.escolha === "robo";
     const p = acharProduto(interesse.produto);
     if (p) return p.cat === "robos";
@@ -378,7 +382,10 @@
     const p = acharProduto(interesse && interesse.produto);
     const ESC = { maquina: "tratores e cortadores giro zero Husqvarna", robo: "robôs cortadores de grama Husqvarna", outra: "máquinas Husqvarna" };
     let txt = `Olá!${nome ? " Meu nome é " + nome + "." : ""} `;
-    if (p) {
+    const li = listaDe(interesse);
+    if (li) {
+      txt += `Montei uma lista no site da DIAFER e quero um orçamento:\n${li.map((i) => `• ${i.qtd}x Husqvarna ${i.nome} (${i.tipo.toLowerCase()})`).join("\n")}\n`;
+    } else if (p) {
       txt += `Vi o Husqvarna ${p.nome} (${p.tipo.toLowerCase()}) no site da DIAFER e quero saber mais sobre ele.`;
       if (interesse.area) txt += ` É para uma área de ${interesse.area} m².`;
     } else {
@@ -387,8 +394,9 @@
         : ESC[(interesse && interesse.escolha) || "maquina"];
       txt += `Vim pelo site da DIAFER e tenho interesse em ${item}.`;
     }
-    txt += ` Sou ${onde}.`;
-    if (ehLinhaLoja()) txt += ` Quero saber da condição de ${CFG.oferta.desconto}% à vista ou ${CFG.oferta.parcelas}x sem juros.`;
+    txt += `${li ? "" : " "}Sou ${onde}.`;
+    if (li && ehLinhaLoja() && !li.every((i) => CFG.atendimento.categoriasLoja.includes(i.cat))) txt += ` Quero saber da condição de ${CFG.oferta.desconto}% à vista ou ${CFG.oferta.parcelas}x sem juros em ${CFG.oferta.linhas}.`;
+    else if (ehLinhaLoja()) txt += ` Quero saber da condição de ${CFG.oferta.desconto}% à vista ou ${CFG.oferta.parcelas}x sem juros.`;
     return txt;
   }
 
@@ -400,7 +408,7 @@
   }
 
   function rastrear() {
-    const dados = { atendimento: lojaSel && lojaSel.id, cidade: cidadeSel && cidadeSel.nome, uf: cidadeSel && cidadeSel.uf, produto: interesse && (interesse.produto || interesse.categoria) };
+    const dados = { atendimento: lojaSel && lojaSel.id, cidade: cidadeSel && cidadeSel.nome, uf: cidadeSel && cidadeSel.uf, produto: interesse && (listaDe(interesse) ? interesse.lista.map((i) => i.nome).join(", ") : interesse.produto || interesse.categoria) };
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(Object.assign({ event: "lead_whatsapp" }, dados));
     if (typeof window.fbq === "function") window.fbq("track", "Contact", dados);

@@ -18,7 +18,7 @@ Site estático (HTML, CSS e JavaScript). Não precisa de banco de dados nem de P
 
 1. Entre no cPanel da Hostgator e abra o **Gerenciador de Arquivos**.
 2. Abra a pasta `public_html`, ou a pasta do subdomínio, se for usar um (ex.: `husqvarna.diafer.com.br`).
-3. Envie **todo o conteúdo** da pasta `site` mantendo as pastas: `index.html`, `tratores-e-giro-zero.html`, `.htaccess` e a pasta `assets`.
+3. Envie **todo o conteúdo** da pasta `site` mantendo as pastas: os quatro `.html`, `.htaccess`, a pasta `assets` e a pasta `m`.
    - Dica: compacte a pasta `site` em .zip, envie o .zip e use "Extrair" no próprio Gerenciador.
    - O `.htaccess` começa com ponto e pode ficar oculto. Ative "Mostrar arquivos ocultos" nas configurações do Gerenciador.
 4. Ative o SSL gratuito (AutoSSL) no cPanel. Depois, no `.htaccess`, apague o `#` das 3 linhas de "Força HTTPS".
@@ -62,7 +62,17 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=25`. Ao mudar qualquer CSS ou JS, troque para `?v=26` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=26`. Ao mudar qualquer CSS ou JS, troque para `?v=27` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+
+## Funções do catálogo (`assets/js/ferramentas.js`)
+
+- **Compartilhar:** cada modelo tem um link próprio, `m/<modelo>.html` (ex.: `https://husqvarna.diafer.com.br/m/z560xs.html`). A prévia mostra a foto da máquina e o link abre direto na ficha.
+- **Baixar PDF:** a ficha técnica sai em uma página, com a marca DIAFER, sem preço e sem a oferta (o arquivo continua circulando depois que a oferta acaba).
+- **Minha lista:** junta vários modelos com quantidade e manda tudo em uma mensagem, pelas mesmas regras de atendimento. Lista com algum trator ou giro zero usa o raio de 150 km. Robôs vão em uma conversa separada, para o especialista Automower. A lista fica guardada só no aparelho da pessoa.
+- **Busca geral:** lupa do topo, ou tecla `/`, em todas as páginas.
+- **Fotos ou Lista:** troca o catálogo para uma visão compacta.
+
+**Incluiu, tirou ou renomeou um modelo?** Rode `node ferramentas/gerar-links.mjs` para refazer a pasta `m/`. A pasta `ferramentas/` não precisa ir para a Hostgator; a pasta `m/` precisa.
 
 ## Rastreamento de anúncios
 

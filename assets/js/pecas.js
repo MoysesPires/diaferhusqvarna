@@ -31,7 +31,12 @@
   }
   tabs.addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (b) filtrar(b.dataset.tab, true); });
   window.addEventListener("resize", () => moverPill(tabs.querySelector("button.is-on")));
-  filtrar(G[0].id, false);
+  // link direto para um grupo: assistencia-tecnica.html#pecas-rocadeiras
+  const doLink = () => { const h = location.hash.replace("#pecas-", ""); return G.some((g) => g.id === h) ? h : null; };
+  const inicial = doLink();
+  filtrar(inicial || G[0].id, false);
+  const rolar = () => { const y = document.getElementById("pecas").getBoundingClientRect().top + window.scrollY - 70; if (window.__lenis) window.__lenis.scrollTo(y, { immediate: true, force: true }); else window.scrollTo(0, y); };
+  if (inicial) window.addEventListener("load", () => setTimeout(rolar, 300));
   requestAnimationFrame(() => moverPill(tabs.querySelector("button.is-on")));
   if (document.fonts) document.fonts.ready.then(() => moverPill(tabs.querySelector("button.is-on")));
 })();

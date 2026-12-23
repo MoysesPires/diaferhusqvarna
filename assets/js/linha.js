@@ -63,10 +63,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Bullhorn",
-"T45X+Multi 330-2, 1\""
-],
-[
 "Largura de corte",
 "45 cm"
 ],
@@ -85,14 +81,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Vegetable grease",
-"T45X+Multi 330-2, 1\""
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rs/"
@@ -169,10 +157,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rst/"
@@ -231,10 +215,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T35 M10"
 ],
 [
-"Standard",
-"T35+Multi 255-3 (1\")"
-],
-[
 "Largura de corte",
 "450 mm"
 ],
@@ -249,10 +229,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Lubrificante mineral",
-"T35+Multi 255-3 (1\")"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226r/"
@@ -311,10 +287,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "255-80"
 ],
 [
-"J handle",
-"T35 + Multi255-3 (1\"), Latin America"
-],
-[
 "Largura de corte",
 "25,5 cm"
 ],
@@ -325,10 +297,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Lubrificante mineral",
-"T35 + Multi255-3 (1\"), Latin America"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226rj/"
@@ -455,24 +423,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Ergonómico",
-"T35+Multi 330-2, 1\""
-],
-[
 "Largura de corte",
 "45 cm"
 ],
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Vegetable grease",
-"T35+Multi 330-2, 1\""
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-236rs/"
@@ -525,10 +481,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T25 M10"
 ],
 [
-"Loop",
-"T25, BR;PY"
-],
-[
 "Largura de corte",
 "38 cm"
 ],
@@ -547,14 +499,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Lubrificante mineral",
-"T25, BR;PY"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321c/"
@@ -608,10 +552,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T25 M10"
 ],
 [
-"Punho de bicicleta",
-"T25, BR;PY"
-],
-[
 "Largura de corte",
 "43 cm"
 ],
@@ -630,14 +570,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Lubrificante mineral",
-"T25, BR;PY"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321r/"
@@ -678,10 +610,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Cabeçote com fio de náilon",
 "T35 M10"
-],
-[
-"Bullhorn",
-"All ex US50, Can"
 ],
 [
 "Voltagem da bateria",
@@ -773,10 +701,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-331r/"
@@ -912,10 +836,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-costal-husqvarna-541rb/"
@@ -1077,10 +997,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Bullhorn",
-"T45X, Multi 300-3, Scarlett 200-22, ROW"
-],
-[
 "Largura de corte",
 "49 cm"
 ],
@@ -1099,10 +1015,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
-],
-[
-"Lubrificante mineral",
-"T45X, Multi 300-3, Scarlett 200-22, ROW"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-florestal-husqvarna-545fr/"
@@ -1307,10 +1219,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "7,5 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-585/"
@@ -1454,10 +1362,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (excluindo bateria e equip. de corte).",
 "2,9 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-t542i-xp/"
@@ -1533,10 +1437,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "4,9 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-450ii/"
@@ -1737,10 +1637,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "6,4 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-365/"
@@ -2013,10 +1909,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "6,3 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-372xp/"
@@ -2085,10 +1977,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (excluindo bateria e equip. de corte).",
 "3,5 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-a-bateria-husqvarna-242i/"
@@ -2162,10 +2050,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "4,4 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-120/"
@@ -2241,10 +2125,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso (sem equipamento de corte)",
 "4,6 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-125/"
@@ -2454,7 +2334,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "400 cm"
 ],
 [
-"Longitude, modo de transporte - métrica",
+"Comprimento para transporte",
 "260 cm"
 ]
 ],
@@ -2525,10 +2405,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H00"
 ],
 [
-"Cinturão simples",
-"All ex US50/Can"
-],
-[
 "Peso (sem equipamento de corte)",
 "7,1 kg"
 ],
@@ -2539,10 +2415,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento, fechada, com equipamento de corte",
 "402 cm"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-525pt5s-mark-ii/"
@@ -2619,10 +2491,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Vibrações do guidão",
 "1,9 m/s²"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ],
 [
 "Altura de corte",
@@ -3021,14 +2889,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "166 cm³"
 ],
 [
-"Ar",
-"LC 353 AWD LAWN MOWER LatAm"
-],
-[
-"Plastic",
-"LC 353 AWD LAWN MOWER LatAm"
-],
-[
 "Largura de corte",
 "53 cm"
 ],
@@ -3107,14 +2967,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Deslocamento do cilindro",
 "166 cm³"
-],
-[
-"Ar",
-"LC 356V LAWN MOWER LatAm"
-],
-[
-"Plastic",
-"LC 356V LAWN MOWER LatAm"
 ],
 [
 "Largura de corte",
@@ -3229,10 +3081,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "63,5 cm"
 ],
 [
-"Temas",
-"Exibindo 0 de 0"
-],
-[
 "Altura de corte",
 "38,1 a 114,3 mm"
 ]
@@ -3277,14 +3125,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "160 cm³"
 ],
 [
-"Ar",
-"GX 560"
-],
-[
-"ABS plástico",
-"GX 560"
-],
-[
 "Largura de corte",
 "50,5 cm"
 ],
@@ -3299,10 +3139,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Vibrações do guidão",
 "3,3 m/s²"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ],
 [
 "Altura de corte",
@@ -3355,10 +3191,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensões, CxLxA",
 "171,7 cm"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/aparadores-de-grama/aparador-de-grama-a-bateria-husqvarna-320il/"
@@ -3399,14 +3231,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensões, CxLxA",
 "101 cm"
-],
-[
-"BLDC (brushless)",
-"40V Bare Powerhead"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-a-bateria-husqvarna-330ik/"
@@ -3505,10 +3329,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "36 V"
 ],
 [
-"BLDC (brushless)",
-"kit incl QC80 & Bli10"
-],
-[
 "Comprimento da faca",
 "45 cm"
 ],
@@ -3531,10 +3351,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso sem bateria",
 "3,2 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-a-bateria-115i-hd45/"
@@ -3599,10 +3415,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "4,9 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-122hd60/"
@@ -3647,10 +3459,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso sem bateria",
 "3,6 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/podador-de-cerca-viva-a-bateria-husqvarna-320ihd60/"
@@ -3713,16 +3521,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "257,9 cm"
 ],
 [
-"Longitude, modo de transporte - métrica",
+"Comprimento para transporte",
 "192 cm"
 ],
 [
 "Peso",
 "6,3 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-525he4/"
@@ -3833,10 +3637,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "4,26 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125b/"
@@ -3893,10 +3693,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "4,35 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125bvx/"
@@ -3956,10 +3752,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "9,96 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-costal-husqvarna-345bt/"
@@ -4008,10 +3800,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso sem bateria",
 "2,7 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-a-bateria-husqvarna-350ib/"
@@ -4116,10 +3904,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso sem bateria",
 "6,3 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-costal-a-bateria-husqvarna-550ibtx/"
@@ -4176,10 +3960,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "11,2 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-570bts/"
@@ -4236,10 +4016,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Peso",
 "10,8 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-582btf/"
@@ -4284,10 +4060,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Potência",
 "0,75 kW"
-],
-[
-"Gasolina",
-"321S15 SPRAYER LA"
 ],
 [
 "Capacidade do recipiente",
@@ -4350,10 +4122,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "0,76 kW"
 ],
 [
-"Gasolina",
-"321S25 SPRAYER LA"
-],
-[
 "Capacidade do recipiente",
 "25 l"
 ],
@@ -4412,10 +4180,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Potência",
 "0,75 kW"
-],
-[
-"Gasolina",
-"321SP SPRAYER"
 ],
 [
 "Descarga: líquido",
@@ -4526,10 +4290,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ]
 ],
 "specs": [
-[
-"Bateria",
-"318iS20 Sprayer 100-240V / 50-60Hz / Plug C"
-],
 [
 "Nome do modelo do carregador de bateria",
 "318iS20, 100-240V"
@@ -4707,24 +4467,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "16 cm"
 ],
 [
-"Diametro do dente",
+"Diâmetro do dente",
 "320 mm"
 ],
 [
-"Rotational speed (min)",
+"Rotação mínima",
 "240 rpm"
 ],
 [
-"Rotational speed (max)",
+"Rotação máxima",
 "240 rpm"
-],
-[
-"Rear-tine",
-"TR 262 PETROL TILLER Rear tine tiller"
-],
-[
-"Níveis de transmissão adiante",
-"TR 262 PETROL TILLER Rear tine tiller"
 ],
 [
 "Peso",
@@ -4771,10 +4523,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "196 cm³"
 ],
 [
-"Not available",
-"TF 230 TILLER"
-],
-[
 "Raio de trabalho",
 "75 cm"
 ],
@@ -4783,32 +4531,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "30 cm"
 ],
 [
-"Diametro do dente",
+"Diâmetro do dente",
 "320 mm"
 ],
 [
-"Rotational speed (min)",
+"Rotação mínima",
 "53 rpm"
 ],
 [
-"Rotational speed (max)",
+"Rotação máxima",
 "97 rpm"
-],
-[
-"Front-tine",
-"TF 230 TILLER"
-],
-[
-"Níveis de transmissão adiante",
-"TF 230 TILLER"
 ],
 [
 "Peso",
 "67 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf230/"
@@ -4851,10 +4587,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "212 cm³"
 ],
 [
-"Not available",
-"TF 338 TILLER"
-],
-[
 "Raio de trabalho",
 "95 cm"
 ],
@@ -4863,32 +4595,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "30 cm"
 ],
 [
-"Diametro do dente",
+"Diâmetro do dente",
 "360 mm"
 ],
 [
-"Rotational speed (min)",
+"Rotação mínima",
 "53 rpm"
 ],
 [
-"Rotational speed (max)",
+"Rotação máxima",
 "97 rpm"
-],
-[
-"Front-tine",
-"TF 338 TILLER"
-],
-[
-"Níveis de transmissão adiante",
-"TF 338 TILLER"
 ],
 [
 "Peso",
 "81 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf338/"
@@ -4931,10 +4651,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "212 cm³"
 ],
 [
-"Not available",
-"TF 440 TILLER"
-],
-[
 "Raio de trabalho",
 "105 cm"
 ],
@@ -4943,32 +4659,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "30 cm"
 ],
 [
-"Diametro do dente",
+"Diâmetro do dente",
 "360 mm"
 ],
 [
-"Rotational speed (min)",
+"Rotação mínima",
 "29 rpm"
 ],
 [
-"Rotational speed (max)",
+"Rotação máxima",
 "133 rpm"
-],
-[
-"Front-tine",
-"TF 440 TILLER"
-],
-[
-"Níveis de transmissão adiante",
-"TF 440 TILLER"
 ],
 [
 "Peso",
 "92 kg"
-],
-[
-"Temas",
-"Exibindo 0 de 0"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf440/"
@@ -5031,7 +4735,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "30 cm"
 ],
 [
-"Diametro do dente",
+"Diâmetro do dente",
 "360 mm"
 ],
 [
@@ -5039,20 +4743,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "10"
 ],
 [
-"Rotational speed (min)",
+"Rotação mínima",
 "62 rpm"
 ],
 [
-"Rotational speed (max)",
+"Rotação máxima",
 "145 rpm"
-],
-[
-"Front-tine",
-"TF545DE TILLER"
-],
-[
-"Níveis de transmissão adiante",
-"TF545DE TILLER"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf545de/"
@@ -5169,10 +4865,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Certificado CE",
 "Não"
-],
-[
-"Roçadeiras",
-"Husqvarna 226K"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/derricador-de-cafe/derricador-husqvarna-ks12/"
@@ -5207,7 +4899,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "207 bar"
 ],
 [
-"Water flow",
+"Vazão de água",
 "540 l/h"
 ],
 [
@@ -5231,7 +4923,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "0,6 m"
 ],
 [
-"Vibration (ah) Vibration max ah",
+"Vibração máxima",
 "5,4 m/s²"
 ]
 ],
@@ -5507,7 +5199,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "12.000 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "15 m"
 ],
 [
@@ -5523,7 +5215,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "40 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "40 mm"
 ],
 [
@@ -5579,7 +5271,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "32.000 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "28 m"
 ],
 [
@@ -5595,7 +5287,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "50 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "50 mm"
 ],
 [
@@ -5651,7 +5343,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "54.000 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "28 m"
 ],
 [
@@ -5667,7 +5359,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "80 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "80 mm"
 ],
 [
@@ -5723,7 +5415,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "92.000 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "25 m"
 ],
 [
@@ -5739,7 +5431,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "100 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "100 mm"
 ],
 [
@@ -5757,10 +5449,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Volume do tanque de combustível",
 "5,5 l"
-],
-[
-"Husqvarna",
-"WATER PUMP W100D"
 ],
 [
 "Peso",
@@ -5799,7 +5487,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "8.500 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "32 m"
 ],
 [
@@ -5815,7 +5503,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "25 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "25 mm"
 ],
 [
@@ -5837,10 +5525,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Potência nominal",
 "750 W"
-],
-[
-"Husqvarna",
-"WATER PUMP W25P"
 ],
 [
 "Peso",
@@ -5879,7 +5563,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "35.000 l/h"
 ],
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "55 m"
 ],
 [
@@ -5895,7 +5579,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "63,5 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "50 mm"
 ],
 [
@@ -5917,10 +5601,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Potência nominal",
 "4.400 W"
-],
-[
-"Husqvarna",
-"WATER PUMP W65P"
 ],
 [
 "Peso",
@@ -5955,7 +5635,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Altura manométrica máxima head",
+"Altura manométrica máxima",
 "80 m"
 ],
 [
@@ -5971,7 +5651,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "80 mm"
 ],
 [
-"Discharge Port Diameter",
+"Diâmetro da saída",
 "80 mm"
 ],
 [
@@ -5989,10 +5669,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Potência nominal",
 "8.000 W"
-],
-[
-"Husqvarna",
-"Water pump W80DE"
 ],
 [
 "Peso",
@@ -7639,10 +7315,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Petrol",
-"Woodchipper GC5100PE"
-],
-[
 "Diâmetro máximo de ramo recomendado",
 "100 mm"
 ],
@@ -7691,15 +7363,11 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "GXR 120"
 ],
 [
-"Petrol",
-"RAMMER LT 6005 | 11\" | Honda | 280 mm"
-],
-[
 "Velocidade",
 "16,5 m/min"
 ],
 [
-"Comprimento da Placa (mm)",
+"Comprimento da placa",
 "330 mm"
 ],
 [

@@ -76,7 +76,8 @@
   function preloader() {
     const p = $(".preloader");
     return new Promise((ok) => {
-      if (!p || !temGSAP || REDUZ) { if (p) p.remove(); document.body.classList.remove("is-loading"); ok(); return; }
+      // link direto de um modelo (?m=...) vai direto para a ficha, sem a abertura animada
+      if (!p || !temGSAP || REDUZ || new URLSearchParams(location.search).has("m")) { if (p) p.remove(); document.body.classList.remove("is-loading"); ok(); return; }
       const rapido = sessionStorage.getItem("dh_visto") === "1";
       sessionStorage.setItem("dh_visto", "1");
       const num = $(".preloader__count", p), obj = { v: 0 };

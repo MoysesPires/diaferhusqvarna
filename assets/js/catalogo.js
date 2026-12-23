@@ -7,7 +7,9 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const P = window.PRODUTOS || [];
-  const porId = (id) => P.find((p) => p.id === id);
+  // a busca geral pode carregar o resto da linha depois: procura na lista atual
+  const porId = (id) => (window.PRODUTOS || P).find((p) => p.id === id);
+  const F = window.Ferramentas;
   const CFG = window.SITE_CONFIG || {};
   const seta = '<svg viewBox="0 0 24 24"><use href="#seta"/></svg>';
   const fecharSvg = '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
@@ -29,7 +31,8 @@
       <article class="prod" data-cat="${p.cat}">
         <div class="prod__top"><span class="prod__type">${p.tipo}</span>${p.selo ? `<span class="prod__badge">${p.selo}</span>` : TEMOFERTA(p) ? `<span class="prod__badge prod__badge--y">20% à vista</span>` : ""}</div>
         <button type="button" class="prod__img" data-abrir="${p.id}" data-cursor="Ver" aria-label="Ver detalhes do ${p.nome}"><img src="${p.img}" alt="${p.nome}" loading="lazy"></button>
-        <h3>${p.nome}</h3>
+        ${F.htmlCard(p)}
+        <h3 data-abrir="${p.id}">${p.nome}</h3>
         <p class="prod__sum">${p.resumo}</p>
         ${p.chips && p.chips.length ? `<div class="prod__chips" style="grid-template-columns:repeat(${p.chips.length},1fr)">${p.chips.map((c) => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("")}</div>` : ""}
         <div class="prod__actions">
@@ -37,6 +40,9 @@
           <button type="button" class="btn btn-primary" data-contato data-produto="${p.nome}">Quero este</button>
         </div>
       </article>`).join("");
+
+    F.pintar();
+    modoLista(grid);
 
     const pill = $(".tabs__pill", tabs);
     const conta = (c) => lista.filter((p) => p.cat === c).length;
@@ -102,6 +108,23 @@
     }
   }
 
+  /* fotos grandes ou lista compacta: a escolha fica guardada no aparelho */
+  function modoLista(grid) {
+    const b = document.createElement("div");
+    b.className = "modo";
+    b.innerHTML = '<button type="button" data-modo="fotos">Fotos</button><button type="button" data-modo="lista">Lista</button>';
+    b.setAttribute("role", "group"); b.setAttribute("aria-label", "Como mostrar os modelos");
+    grid.before(b);
+    const por = (m) => {
+      grid.classList.toggle("is-lista", m === "lista");
+      $$("button", b).forEach((x) => { const on = x.dataset.modo === m; x.classList.toggle("is-on", on); x.setAttribute("aria-pressed", on); });
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    };
+    let m = "fotos"; try { m = localStorage.getItem("dh_modo") || m; } catch (e) {}
+    por(m === "lista" ? "lista" : "fotos");
+    b.addEventListener("click", (e) => { const x = e.target.closest("button"); if (!x) return; por(x.dataset.modo); try { localStorage.setItem("dh_modo", x.dataset.modo); } catch (er) {} });
+  }
+
   /* ----------------------- vídeos de cada modelo ----------------------- */
   // yt: ID do YouTube · insta: link do post. Os primeiros são da DIAFER.
   const EPISODIO = { yt: "EMqtdHee-iY", titulo: "Sítio do Diafinho: trator x giro zero" };
@@ -133,6 +156,18 @@
       : `<button type="button" class="pm__vid" data-yt="${v.yt}" aria-label="${v.titulo}"><img src="https://i.ytimg.com/vi/${v.yt}/hqdefault.jpg" alt="" loading="lazy">${play}<small>${v.titulo}</small></button>`).join("")}</div>`;
   }
 
+  // peças da mesma família, na vitrine da página da assistência
+  const PECAS_DE = { motosserras: ["motosserras", "motosserras"], podadores: ["motosserras", "podadores"], rocadeiras: ["rocadeiras", "roçadeiras"], aparadores: ["rocadeiras", "aparadores"], tratores: ["tratores", "tratores"], "giro-zero": ["tratores", "giro zero"], robos: ["outros", "robôs"] };
+  function htmlRelacionados(p) {
+    const todos = window.PRODUTOS || P;
+    const fam = todos.filter((x) => x.cat === p.cat), i = fam.indexOf(p);
+    // os vizinhos no catálogo são os modelos mais próximos em porte
+    const viz = fam.filter((x) => x !== p).sort((a, b) => (a.tipo === p.tipo ? 0 : 1) - (b.tipo === p.tipo ? 0 : 1) || Math.abs(fam.indexOf(a) - i) - Math.abs(fam.indexOf(b) - i)).slice(0, 4);
+    const pc = PECAS_DE[p.cat];
+    return (viz.length ? `<h4>Veja também</h4><div class="pm__rel">${viz.map((x) => `<button type="button" data-abrir="${x.id}"><img src="${x.img}" alt="" loading="lazy"><b>${x.nome}</b><small>${x.chips && x.chips[0] ? x.chips[0].join(" · ") : x.tipo}</small></button>`).join("")}</div>` : "")
+      + (pc ? `<a class="pm__pecas" href="assistencia-tecnica.html#pecas-${pc[0]}"><span><b>Peças e acessórios para ${pc[1]}</b><small>Veja exemplos do que a assistência DIAFER pode ter</small></span>${seta}</a>` : "");
+  }
+
   /* ------------------------------ modal ------------------------------ */
   let modal, aberto = false, lenis;
   function montarModal() {
@@ -142,24 +177,38 @@
     modal.setAttribute("aria-modal", "true");
     modal.innerHTML = `<div class="modal__veil"></div><div class="modal__panel" data-lenis-prevent><button class="modal__close" aria-label="Fechar">${fecharSvg}</button><div class="pm"></div></div>`;
     document.body.appendChild(modal);
-    $(".modal__veil", modal).addEventListener("click", fechar);
-    $(".modal__close", modal).addEventListener("click", fechar);
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && aberto) fechar(); });
+    $(".modal__veil", modal).addEventListener("click", () => fechar());
+    $(".modal__close", modal).addEventListener("click", () => fechar());
+    window.addEventListener("popstate", () => { if (aberto && !(history.state && (history.state.ficha || history.state.contato))) fechar(true); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && aberto && !$(".contact.is-open")) fechar(); });
     document.addEventListener("click", (e) => {
       const b = e.target.closest("[data-abrir]");
       if (b) { e.preventDefault(); abrir(b.dataset.abrir); }
     });
   }
 
+  // endereço da página com (ou sem) o modelo aberto
+  function endereco(id) {
+    const u = new URL(location.href);
+    if (id) u.searchParams.set("m", id); else u.searchParams.delete("m");
+    return u.pathname + u.search + u.hash;
+  }
+
   function abrir(id) {
     const p = porId(id);
     if (!p) return;
+    // o "voltar" do celular fecha a ficha em vez de sair do site
+    try {
+      if (aberto) history.replaceState(history.state, "", endereco(p.id));
+      else if (new URL(location.href).searchParams.get("m") === p.id) history.replaceState({ ficha: 1 }, "");
+      else history.pushState({ ficha: 1, empilhada: 1 }, "", endereco(p.id));
+    } catch (e) {}
     const pm = $(".pm", modal);
     const gal = p.galeria && p.galeria.length ? p.galeria : [p.img];
     const of = CFG.oferta || { desconto: 20, parcelas: 18 };
     pm.innerHTML = `
       <div class="pm__gal">
-        <div class="pm__main"><img src="${src(gal[0])}" alt="${p.nome}" class="${ehFoto(gal[0]) ? "is-photo" : ""}"></div>
+        <div class="pm__main"><img src="${src(gal[0])}" alt="${p.nome}" class="${ehFoto(gal[0]) ? "is-photo" : ""}"><button type="button" class="pm__zoom" aria-label="Ampliar a foto">${F.icones.zoom}<span>Ampliar</span></button></div>
         ${gal.length > 1 ? `<div class="pm__thumbs">${gal.map((g, i) => `<button type="button" class="${i ? "" : "is-on"}" data-g="${g}" aria-label="Imagem ${i + 1}"><img src="${src(g)}" alt="" class="${ehFoto(g) ? "is-photo" : ""}"></button>`).join("")}</div>` : ""}
       </div>
       <div class="pm__info">
@@ -170,14 +219,18 @@
         <div class="pm__ctas">
           <button type="button" class="btn btn-wa btn-lg" data-contato data-produto="${p.nome}"><svg viewBox="0 0 24 24"><use href="#wa"/></svg> Quero este modelo</button>
         </div>
+        ${F.htmlFicha(p)}
         ${htmlVideos(p)}
         ${p.destaques && p.destaques.length ? `<h4>${p.destaquesTitulo || "Destaques"}</h4>
         <ul class="pm__feat">${p.destaques.map((d) => `<li>${d}</li>`).join("")}</ul>` : ""}
         ${p.specs && p.specs.length ? `<h4>Ficha técnica</h4>
         <table class="pm__specs"><tbody>${p.specs.map((s) => `<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join("")}</tbody></table>` : ""}
         <p class="pm__src">Dados técnicos: ${p.fonte ? `<a href="${p.fonte}" target="_blank" rel="noopener">Husqvarna Brasil</a>` : "Husqvarna Brasil"}. Itens de série e disponibilidade podem variar; confirme com a loja.${TEMOFERTA(p) ? " *" + (of.aviso || "") : ""}</p>
+        ${htmlRelacionados(p)}
       </div>`;
 
+    F.pintar();
+    $(".pm__main", pm).addEventListener("click", () => { const i = $(".pm__main img", pm); F.ampliar(i.src, p.nome); });
     $$(".pm__thumbs button", pm).forEach((b) => b.addEventListener("click", () => {
       $$(".pm__thumbs button", pm).forEach((x) => x.classList.toggle("is-on", x === b));
       const img = $(".pm__main img", pm);
@@ -203,9 +256,15 @@
     if (window.dataLayer) window.dataLayer.push({ event: "ver_produto", produto: p.nome });
   }
 
-  function fechar() {
+  function fechar(peloVoltar) {
     if (!aberto) return;
     aberto = false;
+    if (peloVoltar !== true) {
+      try {
+        if (history.state && history.state.empilhada) history.back();
+        else history.replaceState(null, "", endereco(null));
+      } catch (e) {}
+    }
     const fim = () => { modal.classList.remove("is-open"); document.documentElement.classList.remove("no-scroll"); if (lenis) lenis.start(); };
     if (window.gsap) {
       gsap.to($(".modal__veil", modal), { opacity: 0, duration: 0.5 });
@@ -322,6 +381,9 @@
   }
 
   function entradaHero() {
+    // link direto de um modelo: ...html?m=z560xs
+    const m = new URL(location.href).searchParams.get("m");
+    if (m) abrir(m);
     if (!window.gsap || !$(".phero")) return;
     const tl = gsap.timeline();
     tl.from(".phero__word", { yPercent: 30, opacity: 0, duration: 1.4, ease: "expo.out" })

@@ -99,7 +99,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rs/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rs/",
+"acess": 14
 },
 {
 "id": "143rst",
@@ -191,7 +192,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rst/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rst/",
+"acess": 14
 },
 {
 "id": "226r",
@@ -275,7 +277,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "7.500 rpm"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226r/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226r/",
+"acess": 16
 },
 {
 "id": "226rj",
@@ -355,7 +358,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "7.500 rpm"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226rj/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226rj/",
+"acess": 11
 },
 {
 "id": "226k",
@@ -435,7 +439,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/husqvarna-226k/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/husqvarna-226k/",
+"acess": 8
 },
 {
 "id": "236rs",
@@ -511,7 +516,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-236rs/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-236rs/",
+"acess": 8
 },
 {
 "id": "321c",
@@ -597,7 +603,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321c/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321c/",
+"acess": 7
 },
 {
 "id": "321r",
@@ -684,7 +691,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321r/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321r/",
+"acess": 7
 },
 {
 "id": "325ir",
@@ -756,7 +764,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-a-bateria-husqvarna-325ir/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-a-bateria-husqvarna-325ir/",
+"acess": 7
 },
 {
 "id": "331r",
@@ -843,7 +852,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-331r/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-331r/",
+"acess": 9
 },
 {
 "id": "535irx",
@@ -919,7 +929,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-a-bateria-535i-rx/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-a-bateria-535i-rx/",
+"acess": 11
 },
 {
 "id": "541rb",
@@ -1006,7 +1017,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-costal-husqvarna-541rb/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-costal-husqvarna-541rb/",
+"acess": 7
 },
 {
 "id": "545rx",
@@ -1114,7 +1126,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-545rx/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-545rx/",
+"acess": 12
 },
 {
 "id": "545fr",
@@ -1216,7 +1229,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-florestal-husqvarna-545fr/"
+"fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-florestal-husqvarna-545fr/",
+"acess": 15
 },
 {
 "id": "540ixp",
@@ -1292,7 +1306,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-540i-xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-540i-xp/",
+"acess": 5
 },
 {
 "id": "542ixp",
@@ -1460,7 +1475,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-585/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-585/",
+"acess": 31
 },
 {
 "id": "t435",
@@ -1546,7 +1562,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-t435/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-t435/",
+"acess": 7
 },
 {
 "id": "t542ixp",
@@ -1622,7 +1639,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-t542i-xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-t542i-xp/",
+"acess": 1
 },
 {
 "id": "450ii",
@@ -1716,7 +1734,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-450ii/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-450ii/",
+"acess": 1
 },
 {
 "id": "353",
@@ -1808,7 +1827,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-353/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-353/",
+"acess": 16
 },
 {
 "id": "61",
@@ -1896,7 +1916,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "8.300 rpm"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-61/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-61/",
+"acess": 41
 },
 {
 "id": "365",
@@ -1984,7 +2005,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-365/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-365/",
+"acess": 37
 },
 {
 "id": "272xp",
@@ -2076,7 +2098,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-272xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-272xp/",
+"acess": 31
 },
 {
 "id": "281xp",
@@ -2168,7 +2191,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-281xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-281xp/",
+"acess": 34
 },
 {
 "id": "288xp",
@@ -2260,7 +2284,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-288xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-288xp/",
+"acess": 34
 },
 {
 "id": "372xp",
@@ -2352,7 +2377,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-372xp/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-372xp/",
+"acess": 33
 },
 {
 "id": "242i",
@@ -2521,7 +2547,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-120/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-120/",
+"acess": 6
 },
 {
 "id": "125",
@@ -2615,7 +2642,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-125/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-125/",
+"acess": 6
 },
 {
 "id": "135markii",
@@ -2689,7 +2717,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "S93G"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-135-mark-ii/"
+"fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-135-mark-ii/",
+"acess": 1
 },
 {
 "id": "530ip4",
@@ -2849,7 +2878,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-a-bateria-530i-pt5/"
+"fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-a-bateria-530i-pt5/",
+"acess": 7
 },
 {
 "id": "525pt5smarkii",
@@ -2938,7 +2968,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-525pt5s-mark-ii/"
+"fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-525pt5s-mark-ii/",
+"acess": 9
 },
 {
 "id": "lc137i",
@@ -3150,7 +3181,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "3.000 rpm"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc140p/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc140p/",
+"acess": 2
 },
 {
 "id": "lc151",
@@ -3266,7 +3298,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "2.800 rpm"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151/",
+"acess": 3
 },
 {
 "id": "lc151s",
@@ -3386,7 +3419,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "3,6 km/h"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151s/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151s/",
+"acess": 3
 },
 {
 "id": "lb256sp",
@@ -3510,7 +3544,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lb256sp/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lb256sp/",
+"acess": 2
 },
 {
 "id": "lc353awd",
@@ -3750,7 +3785,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc356v/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc356v/",
+"acess": 3
 },
 {
 "id": "le322r",
@@ -3930,7 +3966,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-gx560/"
+"fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-gx560/",
+"acess": 1
 },
 {
 "id": "320il",
@@ -3990,7 +4027,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/aparador-de-grama-a-bateria-husqvarna-320il/"
+"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/aparador-de-grama-a-bateria-husqvarna-320il/",
+"acess": 1
 },
 {
 "id": "330ik",
@@ -4042,7 +4080,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-a-bateria-husqvarna-330ik/"
+"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-a-bateria-husqvarna-330ik/",
+"acess": 1
 },
 {
 "id": "525lkmarkii",
@@ -4118,7 +4157,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-husqvarna-525lk-mark-ii/"
+"fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-husqvarna-525lk-mark-ii/",
+"acess": 15
 },
 {
 "id": "115ihd45",
@@ -4270,7 +4310,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-122hd60/"
+"fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-122hd60/",
+"acess": 1
 },
 {
 "id": "320ihd60",
@@ -4548,7 +4589,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125b/"
+"fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125b/",
+"acess": 2
 },
 {
 "id": "125bvx",
@@ -4620,7 +4662,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Ocasional (casa e quintal)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125bvx/"
+"fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125bvx/",
+"acess": 4
 },
 {
 "id": "345bt",
@@ -5524,7 +5567,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/atomizadores/atomizador-husqvarna-362d28/"
+"fonte": "https://www.husqvarna.com/br/atomizadores/atomizador-husqvarna-362d28/",
+"acess": 1
 },
 {
 "id": "tr262",
@@ -5616,7 +5660,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tr262/"
+"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tr262/",
+"acess": 2
 },
 {
 "id": "tf230",
@@ -5696,7 +5741,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf230/"
+"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf230/",
+"acess": 5
 },
 {
 "id": "tf338",
@@ -5776,7 +5822,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf338/"
+"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf338/",
+"acess": 5
 },
 {
 "id": "tf440",
@@ -5856,7 +5903,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf440/"
+"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf440/",
+"acess": 10
 },
 {
 "id": "tf545de",
@@ -5948,7 +5996,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf545de/"
+"fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf545de/",
+"acess": 10
 },
 {
 "id": "541ea",
@@ -6004,7 +6053,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Profissional"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/perfurador-de-solo/perfurador-de-solo-husqvarna-541ea/"
+"fonte": "https://www.husqvarna.com/br/perfurador-de-solo/perfurador-de-solo-husqvarna-541ea/",
+"acess": 10
 },
 {
 "id": "226ks12",
@@ -6184,7 +6234,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Frequente (comercial)"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/lavadoras-de-alta-pressao/lavadora-de-alta-pressao-husqvarna-hp3000/"
+"fonte": "https://www.husqvarna.com/br/lavadoras-de-alta-pressao/lavadora-de-alta-pressao-husqvarna-hp3000/",
+"acess": 8
 },
 {
 "id": "g1300p",
@@ -7660,7 +7711,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "2,3 m/s²"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-a-disco/k770/"
+"fonte": "https://www.husqvarna.com/br/cortadores-a-disco/k770/",
+"acess": 1
 },
 {
 "id": "k770rescue",
@@ -8476,7 +8528,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "2,8 m/s²"
 ]
 ],
-"fonte": "https://www.husqvarna.com/br/cortadores-a-disco/k760-cut-n-break/"
+"fonte": "https://www.husqvarna.com/br/cortadores-a-disco/k760-cut-n-break/",
+"acess": 1
 },
 {
 "id": "k970chain",

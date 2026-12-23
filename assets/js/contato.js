@@ -163,7 +163,7 @@
     if (temInteresse) {
       const p = acharProduto(interesse.produto), li = listaDe(interesse);
       box.hidden = false;
-      box.innerHTML = li ? `<img src="${li[0].img}" alt="">Sua lista: <b>${li.length} ${li.length === 1 ? "modelo" : "modelos"}</b>` : p ? `<img src="${p.img}" alt="">Interesse: <b>Husqvarna ${p.nome}</b>${interesse.area ? " · " + interesse.area + " m²" : ""}` : `Interesse: <b>${interesse.produto || interesse.categoria}</b>`;
+      box.innerHTML = li ? `<img src="${li[0].img}" alt="">Sua lista: <b>${li.length} ${li.length === 1 ? "item" : "itens"}</b>` : p ? `<img src="${p.img}" alt="">Interesse: <b>Husqvarna ${p.nome}</b>${interesse.area ? " · " + interesse.area + " m²" : ""}` : `Interesse: <b>${interesse.produto || interesse.categoria}</b>`;
     } else box.hidden = true;
     mapa.redimensionar();
     const lojaPedida = dados && dados.loja && LOJAS.find((l) => l.id === dados.loja);
@@ -384,7 +384,7 @@
     let txt = `Olá!${nome ? " Meu nome é " + nome + "." : ""} `;
     const li = listaDe(interesse);
     if (li) {
-      txt += `Montei uma lista no site da DIAFER e quero um orçamento:\n${li.map((i) => `• ${i.qtd}x Husqvarna ${i.nome} (${i.tipo.toLowerCase()})`).join("\n")}\n`;
+      txt += `Montei uma lista no site da DIAFER e quero um orçamento:\n${li.map((i) => `• ${i.qtd}x ${/husqvarna/i.test(i.nome) ? "" : "Husqvarna "}${i.nome} (${i.tipo.toLowerCase()}${i.cod ? ", cód. " + i.cod : ""})`).join("\n")}\n`;
     } else if (p) {
       txt += `Vi o Husqvarna ${p.nome} (${p.tipo.toLowerCase()}) no site da DIAFER e quero saber mais sobre ele.`;
       if (interesse.area) txt += ` É para uma área de ${interesse.area} m².`;

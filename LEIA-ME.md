@@ -12,7 +12,10 @@ Site estático (HTML, CSS e JavaScript). Não precisa de banco de dados nem de P
   - Os dados ficam em `assets/js/linha.js` e as fotos em `assets/img/produtos/`. Tudo veio do site oficial da Husqvarna Brasil (dez/2026), sem preços.
   - Para tirar um modelo que a DIAFER não trabalha, apague o bloco dele em `linha.js` (de `{` até `}`).
 - `assistencia-tecnica.html`: página da DIAFER Peças e Serviços.
-  - Tem a vitrine "O que você pode encontrar" com 97 peças e acessórios Husqvarna de referência (dados em `assets/js/pecas-dados.js`, fotos em `assets/img/pecas/`). O texto avisa que o estoque varia.
+  - Tem o catálogo "O que você pode encontrar", com 641 acessórios, lubrificantes e ferramentas Husqvarna, sem preço (dados em `assets/js/pecas-dados.js`, fotos em `assets/img/pecas/`). O texto avisa que o estoque varia.
+  - Cada item é uma linha: `c` código, `n` nome, `g` grupo, `t` tipo, `a` em que máquinas serve, `i` foto (sem `i` aparece um desenho), `m` modelos do site. Para tirar um item, apague a linha dele.
+  - Links prontos para divulgar: `assistencia-tecnica.html#pecas-rocadeiras` (abre um grupo), `?q=fio#pecas` (já busca) e `?para=143rs#pecas` (o que serve naquele modelo).
+  - O número `acess` de cada modelo em `linha.js` e `produtos.js` é quantos itens servem nele. É ele que faz aparecer o botão "Acessórios para o..." na ficha.
 
 ## Como publicar na Hostgator
 
@@ -62,7 +65,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=27`. Ao mudar qualquer CSS ou JS, troque para `?v=28` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=28`. Ao mudar qualquer CSS ou JS, troque para `?v=29` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Funções do catálogo (`assets/js/ferramentas.js`)
 

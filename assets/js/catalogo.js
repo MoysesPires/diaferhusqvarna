@@ -157,7 +157,7 @@
   }
 
   // peças da mesma família, na vitrine da página da assistência
-  const PECAS_DE = { motosserras: ["motosserras", "motosserras"], podadores: ["motosserras", "podadores"], rocadeiras: ["rocadeiras", "roçadeiras"], aparadores: ["rocadeiras", "aparadores"], tratores: ["tratores", "tratores"], "giro-zero": ["tratores", "giro zero"], robos: ["outros", "robôs"] };
+  const PECAS_DE = { motosserras: ["motosserras", "motosserras"], podadores: ["motosserras", "podadores"], rocadeiras: ["rocadeiras", "roçadeiras"], aparadores: ["rocadeiras", "aparadores"], tratores: ["tratores", "tratores"], "giro-zero": ["tratores", "giro zero"], robos: ["robos", "robôs"] };
   function htmlRelacionados(p) {
     const todos = window.PRODUTOS || P;
     const fam = todos.filter((x) => x.cat === p.cat), i = fam.indexOf(p);
@@ -165,7 +165,8 @@
     const viz = fam.filter((x) => x !== p).sort((a, b) => (a.tipo === p.tipo ? 0 : 1) - (b.tipo === p.tipo ? 0 : 1) || Math.abs(fam.indexOf(a) - i) - Math.abs(fam.indexOf(b) - i)).slice(0, 4);
     const pc = PECAS_DE[p.cat];
     return (viz.length ? `<h4>Veja também</h4><div class="pm__rel">${viz.map((x) => `<button type="button" data-abrir="${x.id}"><img src="${x.img}" alt="" loading="lazy"><b>${x.nome}</b><small>${x.chips && x.chips[0] ? x.chips[0].join(" · ") : x.tipo}</small></button>`).join("")}</div>` : "")
-      + (pc ? `<a class="pm__pecas" href="assistencia-tecnica.html#pecas-${pc[0]}"><span><b>Peças e acessórios para ${pc[1]}</b><small>Veja exemplos do que a assistência DIAFER pode ter</small></span>${seta}</a>` : "");
+      + (p.acess ? `<a class="pm__pecas" href="assistencia-tecnica.html?para=${p.id}#pecas"><span><b>Acessórios para o ${p.nome}</b><small>${p.acess} ${p.acess === 1 ? "item serve" : "itens servem"} neste modelo</small></span>${seta}</a>`
+        : pc ? `<a class="pm__pecas" href="assistencia-tecnica.html#pecas-${pc[0]}"><span><b>Acessórios para ${pc[1]}</b><small>Veja o que a DIAFER pode ter ou consultar para você</small></span>${seta}</a>` : "");
   }
 
   /* ------------------------------ modal ------------------------------ */

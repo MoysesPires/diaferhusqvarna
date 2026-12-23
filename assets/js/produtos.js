@@ -5,7 +5,7 @@
 window.PRODUTOS = [
   /* ----------------------------- TRATORES ----------------------------- */
   {
-    id: "ts114", cat: "tratores", nome: "TS 114", tipo: "Trator cortador de grama",
+    id: "ts114", acess: 9, cat: "tratores", nome: "TS 114", tipo: "Trator cortador de grama",
     img: "assets/img/produtos/ts114.webp",
     galeria: ["ts114", "ts114-2", "ts114-3"],
     resumo: "Compacto e fácil de pilotar, para gramados grandes com passagens estreitas.",
@@ -17,7 +17,7 @@ window.PRODUTOS = [
     area: "Gramados grandes"
   },
   {
-    id: "ts217tm", cat: "tratores", nome: "TS 217Tm", tipo: "Trator cortador de grama",
+    id: "ts217tm", acess: 8, cat: "tratores", nome: "TS 217Tm", tipo: "Trator cortador de grama",
     img: "assets/img/produtos/ts217tm.webp",
     galeria: ["ts217tm", "ts217tm-2", "ts217tm-3"],
     selo: "Apareceu no Sítio do Diafinho",
@@ -30,7 +30,7 @@ window.PRODUTOS = [
     area: "Gramados grandes"
   },
   {
-    id: "ts219tfm", cat: "tratores", nome: "TS 219TFm", tipo: "Trator cortador de grama",
+    id: "ts219tfm", acess: 5, cat: "tratores", nome: "TS 219TFm", tipo: "Trator cortador de grama",
     img: "assets/img/produtos/ts219tfm.webp",
     galeria: ["ts219tfm", "ts219tfm-2", "ts219tfm-3"],
     resumo: "O mais potente da linha: plataforma ClearCut™ de 122 cm e motor de 764 cm³.",
@@ -42,7 +42,7 @@ window.PRODUTOS = [
     area: "Áreas grandes e irregulares"
   },
   {
-    id: "r316tx", cat: "tratores", nome: "R 316TX", tipo: "Rider · cortador frontal",
+    id: "r316tx", acess: 15, cat: "tratores", nome: "R 316TX", tipo: "Rider · cortador frontal",
     img: "assets/img/produtos/r316tx.webp",
     galeria: ["r316tx"],
     resumo: "Plataforma na frente e direção articulada: chega onde o trator não chega.",
@@ -56,7 +56,7 @@ window.PRODUTOS = [
 
   /* ---------------------------- GIRO ZERO ----------------------------- */
   {
-    id: "z248f", cat: "giro-zero", nome: "Z248F", tipo: "Cortador giro zero",
+    id: "z248f", acess: 5, cat: "giro-zero", nome: "Z248F", tipo: "Cortador giro zero",
     img: "assets/img/produtos/z248f.webp",
     galeria: ["z248f", "z248f-2", "z248f-3"],
     resumo: "A porta de entrada no giro zero: rápido, estável e com acabamento premium.",
@@ -68,7 +68,7 @@ window.PRODUTOS = [
     area: "Jardins grandes"
   },
   {
-    id: "mz54", cat: "giro-zero", nome: "MZ54", tipo: "Cortador giro zero",
+    id: "mz54", acess: 6, cat: "giro-zero", nome: "MZ54", tipo: "Cortador giro zero",
     img: "assets/img/produtos/mz54.webp",
     galeria: ["mz54", "mz54-2", "mz54-3", "mz54-4"],
     selo: "Estrela do Sítio do Diafinho",
@@ -81,7 +81,7 @@ window.PRODUTOS = [
     area: "Sítios, chácaras e áreas grandes"
   },
   {
-    id: "z460", cat: "giro-zero", nome: "Z460", tipo: "Giro zero profissional",
+    id: "z460", acess: 5, cat: "giro-zero", nome: "Z460", tipo: "Giro zero profissional",
     img: "assets/img/produtos/z460.webp",
     galeria: ["z460", "z460-2", "z460-3"],
     selo: "Profissional",
@@ -94,7 +94,7 @@ window.PRODUTOS = [
     area: "Uso profissional"
   },
   {
-    id: "z560x", cat: "giro-zero", nome: "Z560X", tipo: "Giro zero profissional",
+    id: "z560x", acess: 7, cat: "giro-zero", nome: "Z560X", tipo: "Giro zero profissional",
     img: "assets/img/produtos/z560x.webp",
     galeria: ["z560x", "z560x-2", "z560x-3"],
     selo: "Profissional",
@@ -107,7 +107,7 @@ window.PRODUTOS = [
     area: "Grandes áreas profissionais"
   },
   {
-    id: "z560xs", cat: "giro-zero", nome: "Z560XS", tipo: "Giro zero profissional",
+    id: "z560xs", acess: 6, cat: "giro-zero", nome: "Z560XS", tipo: "Giro zero profissional",
     img: "assets/img/produtos/z560xs.webp",
     galeria: ["z560xs", "z560xs-2", "z560xs-3", "real:dsc02643", "real:dsc02425"],
     selo: "Testado pela DIAFER",
@@ -122,7 +122,7 @@ window.PRODUTOS = [
 
   /* ------------------------------ ROBÔS ------------------------------- */
   {
-    id: "am305", cat: "robos", nome: "Automower® 305", tipo: "Robô cortador de grama",
+    id: "am305", acess: 16, cat: "robos", nome: "Automower® 305", tipo: "Robô cortador de grama",
     img: "assets/img/produtos/am305.webp", galeria: ["am305"],
     resumo: "Compacto para jardins pequenos e cheios de detalhes, até 600 m².",
     descricao: "Ideal para jardins menores e complexos. Corta sozinho, volta para a base para carregar e encara rampas de até 40%. Você controla pelo app Automower® Connect via Bluetooth.",
@@ -133,7 +133,7 @@ window.PRODUTOS = [
     area: "até 600 m²"
   },
   {
-    id: "am315", cat: "robos", nome: "Automower® 315 Mark II", tipo: "Robô cortador de grama",
+    id: "am315", acess: 15, cat: "robos", nome: "Automower® 315 Mark II", tipo: "Robô cortador de grama",
     img: "assets/img/produtos/am315.webp", galeria: ["am315"],
     resumo: "Eficiente e fácil de usar para gramados de até 1.500 m².",
     descricao: "Faz o trabalho por você em gramados de até 1.500 m². O design de quatro rodas enfrenta terrenos inclinados e ele pode trabalhar até 24 horas por dia, ajustando o tempo de corte ao crescimento da grama.",
@@ -144,7 +144,7 @@ window.PRODUTOS = [
     area: "até 1.500 m²"
   },
   {
-    id: "am420", cat: "robos", nome: "Automower® 420 iQ", tipo: "Robô cortador de grama",
+    id: "am420", acess: 12, cat: "robos", nome: "Automower® 420 iQ", tipo: "Robô cortador de grama",
     img: "assets/img/produtos/am420.webp", galeria: ["am420"],
     resumo: "Precisão robótica com ajuste elétrico de altura e conexão por chip, Wi-Fi e Bluetooth.",
     descricao: "Para áreas de até 2.000 m² (ou 4.000 m² em corte sistemático). Altura de corte de 2,5 a 10 cm com ajuste elétrico, rampas de até 45%, para-choque robusto e rodas maiores para passar por caminhos e obstáculos. Pode ser lavado com mangueira.",
@@ -155,7 +155,7 @@ window.PRODUTOS = [
     area: "até 2.000 m²"
   },
   {
-    id: "am440", cat: "robos", nome: "Automower® 440 iQ", tipo: "Robô cortador de grama",
+    id: "am440", acess: 13, cat: "robos", nome: "Automower® 440 iQ", tipo: "Robô cortador de grama",
     img: "assets/img/produtos/am440.webp", galeria: ["am440"],
     resumo: "O dobro de fôlego do 420 iQ: até 4.000 m² com a mesma inteligência.",
     descricao: "Mesma plataforma do 420 iQ, com bateria para 138 minutos de corte por carga e capacidade para 4.000 m² (8.000 m² em corte sistemático). Ideal para casas grandes, chácaras e áreas de lazer.",
@@ -166,7 +166,7 @@ window.PRODUTOS = [
     area: "até 4.000 m²"
   },
   {
-    id: "am435x", cat: "robos", nome: "Automower® 435X AWD NERA", tipo: "Robô com tração 4x4",
+    id: "am435x", acess: 14, cat: "robos", nome: "Automower® 435X AWD NERA", tipo: "Robô com tração 4x4",
     img: "assets/img/produtos/am435x.webp", galeria: ["am435x"],
     selo: "Tração nas 4 rodas",
     resumo: "Tração nas quatro rodas para morros de até 70% (35°).",
@@ -178,7 +178,7 @@ window.PRODUTOS = [
     area: "até 3.500 m² com morro"
   },
   {
-    id: "am550", cat: "robos", nome: "Automower® 550", tipo: "Robô profissional",
+    id: "am550", acess: 18, cat: "robos", nome: "Automower® 550", tipo: "Robô profissional",
     img: "assets/img/produtos/am550.webp", galeria: ["am550"],
     selo: "Profissional",
     resumo: "Para áreas profissionais de até 5.000 m², com 4h30 de corte por carga.",
@@ -190,7 +190,7 @@ window.PRODUTOS = [
     area: "até 5.000 m²"
   },
   {
-    id: "am540", cat: "robos", nome: "Automower® 540 EPOS®", tipo: "Robô sem fio · satélite",
+    id: "am540", acess: 9, cat: "robos", nome: "Automower® 540 EPOS®", tipo: "Robô sem fio · satélite",
     img: "assets/img/produtos/am540.webp", galeria: ["am540"],
     selo: "Sem fio",
     resumo: "Sem fio delimitador: guiado por satélite com precisão de centímetros.",
@@ -202,7 +202,7 @@ window.PRODUTOS = [
     area: "até 8.000 m²"
   },
   {
-    id: "am580", cat: "robos", nome: "Automower® 580L EPOS®", tipo: "Robô sem fio · satélite",
+    id: "am580", acess: 9, cat: "robos", nome: "Automower® 580L EPOS®", tipo: "Robô sem fio · satélite",
     img: "assets/img/produtos/am580.webp", galeria: ["am580"],
     selo: "Sem fio",
     resumo: "O maior robô da linha: até 16.000 m², pensado até para campos de golfe.",

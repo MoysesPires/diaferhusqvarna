@@ -36,12 +36,53 @@
   const simples = (t) => norm(t).replace(/([a-z])\1+/g, "$1");
   const colado = (t) => simples(t).replace(/[^a-z0-9]+/g, "");
   const produtos = () => window.PRODUTOS || [];
-  const achar = (id) => produtos().find((p) => p.id === id) || null;
+  const achar = (id) => produtos().find((p) => p.id === id) || pecas().find((p) => p.id === id) || null;
+
+  /* acessórios, lubrificantes e ferramentas (pecas-dados.js). Os de robô seguem o
+     atendimento do especialista Automower; os outros, a regra das lojas. */
+  let listaPecas = null;
+  function pecas() {
+    if (listaPecas) return listaPecas;
+    if (!window.PECAS) return [];
+    listaPecas = window.PECAS.map((p, i) => Object.assign({}, p, {
+      id: "x-" + (p.c || simples(p.n).replace(/[^a-z0-9]+/g, "-")), nome: p.n, tipo: p.t, cod: p.c,
+      cat: p.g === "robos" && !/40-B|BLi|Cinto/.test(p.n) ? "robos" : "acessorios", // baterias 40-B e BLi são de máquinas de mão
+      img: p.i ? "assets/img/pecas/" + p.i + ".webp" : "assets/img/pecas/sem-foto.webp"
+    }));
+    return listaPecas;
+  }
+  const ehPeca = (p) => /^x-/.test(p.id);
+  let pecasP = null;
+  function carregarPecas() {
+    if (window.PECAS) return Promise.resolve();
+    if (!pecasP) pecasP = carregarScript("assets/js/pecas-dados.js" + (VERSAO ? "?" + VERSAO : "")).catch((e) => { pecasP = null; throw e; });
+    return pecasP;
+  }
+  // todas as palavras precisam aparecer; número só casa inteiro ("3 mm" não acha "3,3 mm")
+  const NOME_GRUPO = { rocadeiras: "roçadeira", motosserras: "motosserra", tratores: "trator giro zero rider cortador de grama", robos: "robô", florestal: "florestal", solo: "", oleos: "", oficina: "oficina" };
+  function procurarPecas(q, base) {
+    const lim = (t) => " " + norm(t).replace(/(\d)[.](\d)/g, "$1,$2").replace(/(\d),0(?!\d)/g, "$1").replace(/(\d)\s*(mm|cm|kg|ml|m|l)\b/g, "$1$2").replace(/([cflmnprst])\1+(?=[a-z])/g, "$1").replace(/\b(nylon|nilon|nylom|naylon)\b/g, "nailon").replace(/\b(facao|faca)(s?)\b/g, "lamina$2").replace(/\bcarr?etel\b/g, "cabecote").replace(/[^a-z0-9,/"]+/g, " ").replace(/\//g, " ") + " ";
+    const partes = lim(q).trim().split(/\s+/).filter(Boolean).map((t) => (t.length > 4 && /[a-z]s$/.test(t) ? t.slice(0, -1) : t)).filter((t) => !/^(de|do|da|para|com|e)$/.test(t));
+    if (!partes.length) return [];
+    return (base || pecas()).map((p) => {
+      if (!p._b) p._b = lim([p.n, p.t, p.a || "", p.c, NOME_GRUPO[p.g] || ""].join(" "));
+      if (!p._n) p._n = lim(p.n);
+      const tem = (txt, t) => txt.includes(/^\d/.test(t) ? " " + t : t);
+      if (!partes.every((t) => tem(p._b, t))) return null;
+      return { p, n: partes.filter((t) => tem(p._n, t)).length };
+    }).filter(Boolean).sort((a, b) => b.n - a.n).map((x) => x.p);
+  }
+  const DESENHO = {
+    rocadeiras: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v5.5M12 14.5V20"/>', motosserras: '<path d="M3 9h12.5a3 3 0 0 1 0 6H3z"/><path d="M6 9V7M10 9V7M14 9V7M6 15v2M10 15v2M14 15v2"/>',
+    tratores: '<path d="M3 10c5-2.5 13 6.5 18 4-5-2.5-13-6.5-18-4z"/><circle cx="12" cy="12" r="1.2"/>', robos: '<rect x="4" y="8" width="14" height="9" rx="2"/><path d="M20.5 11v3M11.5 10l-2 3h3l-2 3"/>',
+    oleos: '<path d="M12 3.5s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>', florestal: '<path d="M12 3l6 8h-3l4 6H5l4-6H6zM12 17v4"/>', solo: '<path d="M12 3v18M8 6l8 3M8 11l8 3M9 16l6 2.5"/>', oficina: '<path d="M14.5 6.5a4 4 0 0 1 5-1.5l-2.5 2.5 1.5 1.5L21 6.5a4 4 0 0 1-5.5 5L8 19a2 2 0 0 1-3-3l7.5-7.5a4 4 0 0 1 2-2z"/>'
+  };
+  const iconePeca = (g) => svg(DESENHO[g] || DESENHO.oficina);
   const marcar = (evento, dados) => { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: evento }, dados)); };
 
   /* página do site onde a ficha abre e link curto para compartilhar */
-  const paginaDe = (p) => (CATS_TRATORES.includes(p.cat) ? "tratores-e-giro-zero.html" : "linha-completa.html") + "?m=" + p.id;
-  const linkDe = (p) => new URL("m/" + p.id + ".html", location.href.split(/[?#]/)[0]).href;
+  const paginaDe = (p) => ehPeca(p) ? "assistencia-tecnica.html?q=" + encodeURIComponent(p.cod || p.nome) + "#pecas" : (CATS_TRATORES.includes(p.cat) ? "tratores-e-giro-zero.html" : "linha-completa.html") + "?m=" + p.id;
+  const linkDe = (p) => new URL(ehPeca(p) ? paginaDe(p) : "m/" + p.id + ".html", location.href.split(/[?#]/)[0]).href;
 
   function carregarScript(src) {
     return new Promise((ok, erro) => {
@@ -295,7 +336,7 @@
     const [d, fotos] = await Promise.all([novoPdf(), Promise.all(itens.map((i) => imagem(i.img, 420, "JPEG")))]);
     const doc = d.doc;
     d.y = 24;
-    d.fonte(28, PRETO, "bold", true); doc.text("Lista de máquinas Husqvarna", M, d.y);
+    d.fonte(28, PRETO, "bold", true); doc.text("Minha lista Husqvarna", M, d.y);
     d.y += 7;
     d.fonte(10, CINZA); doc.text(contagem(itens) + ". Não é um orçamento: consulte preço e estoque na loja.", M, d.y);
     d.y += 9;
@@ -305,8 +346,8 @@
       const f = fotos[n], y = d.y;
       if (f) { const k = Math.min(38 / f.w, 25 / f.h); doc.addImage(f.dado, "JPEG", M + (38 - f.w * k) / 2, y + (25 - f.h * k) / 2, f.w * k, f.h * k, undefined, "FAST"); }
       d.fonte(16, PRETO, "bold", true); doc.text(d.caber(i.nome, 95)[0], M + 44, y + 8);
-      d.fonte(9.5, CINZA); doc.text(d.caber(i.tipo, 95)[0], M + 44, y + 13.5);
-      d.fonte(9.5, VERMELHO, "bold"); doc.textWithLink("Ver fotos e ficha técnica", M + 44, y + 20, { url: linkDe(i) });
+      d.fonte(9.5, CINZA); doc.text(d.caber(i.tipo + (i.cod ? " · cód. " + i.cod : ""), 95)[0], M + 44, y + 13.5);
+      d.fonte(9.5, VERMELHO, "bold"); doc.textWithLink(ehPeca(i) ? "Ver no site" : "Ver fotos e ficha técnica", M + 44, y + 20, { url: linkDe(i) });
       d.fonte(9, CINZA); doc.text("Quantidade", L - M, y + 7, { align: "right" });
       d.fonte(18, PRETO, "bold", true); doc.text(String(i.qtd), L - M, y + 15, { align: "right" });
       doc.setDrawColor(...LINHA); doc.setLineWidth(0.3); doc.line(M, y + h - 2, L - M, y + h - 2);
@@ -399,10 +440,10 @@
   window.addEventListener("storage", (e) => { if (e.key === CHAVE) { memoria = null; pintar(); } });
   const naLista = (id) => ler().some((i) => i.id === id);
   const total = (l) => l.reduce((s, i) => s + i.qtd, 0);
-  const contagem = (l) => `${l.length} ${l.length === 1 ? "modelo" : "modelos"} · ${total(l)} ${total(l) === 1 ? "unidade" : "unidades"}`;
+  const contagem = (l) => `${l.length} ${l.length === 1 ? "item" : "itens"} · ${total(l)} ${total(l) === 1 ? "unidade" : "unidades"}`;
   function alternar(p) {
     if (naLista(p.id)) { gravar(ler().filter((i) => i.id !== p.id)); aviso(`${p.nome} saiu da lista.`); return; }
-    gravar(ler().concat({ id: p.id, nome: p.nome, tipo: p.tipo, cat: p.cat, img: p.img, qtd: 1 }));
+    gravar(ler().concat(Object.assign({ id: p.id, nome: p.nome, tipo: p.tipo, cat: p.cat, img: p.img, qtd: 1 }, p.cod ? { cod: p.cod } : {})));
     marcar("lista_adicionar", { produto: p.nome });
     aviso(`${p.nome} entrou na lista.`, { rotulo: "Ver lista", fazer: abrirLista });
   }
@@ -446,16 +487,16 @@
     $("[data-l-itens]", cLista.el).innerHTML = l.length ? l.map((i) => `
       <div class="fz-item">
         <button type="button" class="fz-item__img" data-l="ver" data-id="${esc(i.id)}" aria-label="Ver a ficha de ${esc(i.nome)}"><img src="${esc(i.img)}" alt=""></button>
-        <div class="fz-item__txt"><b>${esc(i.nome)}</b><small>${esc(i.tipo)}</small>
+        <div class="fz-item__txt"><b>${esc(i.nome)}</b><small>${esc(i.tipo)}${i.cod ? " · cód. " + esc(i.cod) : ""}</small>
           <div class="fz-qtd"><button type="button" data-l="menos" data-id="${esc(i.id)}" aria-label="Diminuir"${i.qtd < 2 ? " disabled" : ""}>−</button><span>${i.qtd}</span><button type="button" data-l="mais" data-id="${esc(i.id)}" aria-label="Aumentar">+</button></div>
         </div>
         <button type="button" class="fz-item__x" data-l="tirar" data-id="${esc(i.id)}" aria-label="Tirar ${esc(i.nome)} da lista">${IC.lixo}</button>
-      </div>`).join("") : `<div class="fz-vazio">${IC.lista}<p><b>Sua lista está vazia.</b><br>Toque no <b>+</b> dos modelos para juntar tudo e pedir de uma vez só.</p></div>`;
+      </div>`).join("") : `<div class="fz-vazio">${IC.lista}<p><b>Sua lista está vazia.</b><br>Toque no <b>+</b> das máquinas e dos acessórios para juntar tudo e pedir de uma vez só.</p></div>`;
     const enviar = (g, t) => `<button type="button" class="btn btn-wa" data-l="enviar" data-grupo="${g}">${IC.wa} ${t}</button>`;
     $("[data-l-pe]", cLista.el).innerHTML = l.length ? `
       ${robos.length && outras.length ? `<p>Os robôs têm um especialista próprio, por isso são duas conversas.</p>` : ""}
-      ${outras.length ? enviar("outras", robos.length ? "Pedir as máquinas" : "Pedir no WhatsApp") : ""}
-      ${robos.length ? enviar("robos", outras.length ? "Pedir os robôs" : "Pedir no WhatsApp") : ""}
+      ${outras.length ? enviar("outras", robos.length ? "Pedir máquinas e acessórios" : "Pedir no WhatsApp") : ""}
+      ${robos.length ? enviar("robos", outras.length ? "Pedir itens de robô" : "Pedir no WhatsApp") : ""}
       <div class="fz-lista__sec"><button type="button" class="btn btn-ghost" data-l="pdf">${IC.pdf} Lista em PDF</button><button type="button" class="fz-limpar" data-l="limpar">Limpar</button></div>` : "";
     if (alvo && cLista.aberta) { const n = $(alvo, cLista.el); (n && !n.disabled ? n : $(".fz-x", cLista.el)).focus({ preventScroll: true }); }
   }
@@ -476,7 +517,7 @@
   }
 
   function abrirFicha(p) {
-    if (window.ModalProduto && achar(p.id)) window.ModalProduto.abrir(p.id);
+    if (window.ModalProduto && !ehPeca(p) && achar(p.id)) window.ModalProduto.abrir(p.id);
     else location.href = paginaDe(p);
   }
 
@@ -497,20 +538,20 @@
       if (i.nome === c) n = 100; else if (i.nome.startsWith(c)) n = 80; else if (i.nome.includes(c)) n = 60;
       else if (i.junto.includes(c)) n = 40; else if (partes.length && partes.every((t) => tem(i, t))) n = 20;
       return { p: i.p, n };
-    }).filter((x) => x.n).sort((a, b) => b.n - a.n).slice(0, 24).map((x) => x.p);
+    }).filter((x) => x.n).sort((a, b) => b.n - a.n).slice(0, 24).map((x) => x.p).concat(procurarPecas(q).slice(0, 12));
   }
   function abrirBusca() {
     if (!cBusca) {
-      cBusca = camada("fz-busca", "Buscar modelo", `
+      cBusca = camada("fz-busca", "Buscar no site", `
         <div class="fz-busca__box" data-lenis-prevent>
-          <div class="fz-busca__campo">${IC.busca}<input type="search" placeholder="Modelo ou tipo, ex.: 143, gerador" aria-label="Buscar em toda a linha" autocomplete="off" enterkeyhint="search"><button type="button" class="fz-x" data-fz-fechar aria-label="Fechar">${IC.x}</button></div>
+          <div class="fz-busca__campo">${IC.busca}<input type="search" placeholder="Máquina ou acessório, ex.: 143, fio 3 mm" aria-label="Buscar em toda a linha" autocomplete="off" enterkeyhint="search"><button type="button" class="fz-x" data-fz-fechar aria-label="Fechar">${IC.x}</button></div>
           <div class="fz-busca__res" aria-live="polite"></div>
         </div>`);
       const inp = $("input", cBusca.el), res = $(".fz-busca__res", cBusca.el);
-      const SUG = ["Giro zero", "Trator", "Roçadeira", "Motosserra", "Soprador", "Gerador", "Robô"];
+      const SUG = ["Giro zero", "Trator", "Roçadeira", "Motosserra", "Soprador", "Gerador", "Robô", "Fio de náilon", "Corrente"];
       const desenhar = () => {
         const q = inp.value.trim();
-        if (!q) { achados = []; res.innerHTML = `<p class="fz-busca__dica">Procure entre os ${indice.length} modelos do site:</p><div class="fz-sug">${SUG.map((s) => `<button type="button" data-sug-b="${s}">${s}</button>`).join("")}</div>`; return; }
+        if (!q) { achados = []; res.innerHTML = `<p class="fz-busca__dica">Procure entre ${indice.length} máquinas e ${pecas().length} acessórios:</p><div class="fz-sug">${SUG.map((s) => `<button type="button" data-sug-b="${s}">${s}</button>`).join("")}</div>`; return; }
         achados = procurar(q); sel = 0;
         res.innerHTML = achados.length ? achados.map((p, i) => `<button type="button" class="fz-res${i ? "" : " is-sel"}" data-res="${i}"><img src="${p.img}" alt="" loading="lazy"><span><b>${esc(p.nome)}</b><small>${esc(p.tipo)}</small></span>${p.chips && p.chips[0] ? `<em>${esc(p.chips[0][0])}</em>` : ""}</button>`).join("")
           : `<p class="fz-busca__dica">Não achamos “${esc(q)}”. Confira o modelo ou <a href="#" data-contato>pergunte para a loja</a>.</p>`;
@@ -538,8 +579,8 @@
     $("input", cBusca.el).select();
     if (indice) { cBusca.desenhar(); return; }
     const res = $(".fz-busca__res", cBusca.el);
-    res.innerHTML = '<p class="fz-busca__dica">Carregando os modelos…</p>';
-    carregarLinha().then(() => { indexar(); cBusca.desenhar(); }).catch(() => { res.innerHTML = '<p class="fz-busca__dica">Sem conexão. Feche e tente de novo.</p>'; });
+    res.innerHTML = '<p class="fz-busca__dica">Carregando…</p>';
+    Promise.all([carregarLinha(), carregarPecas()]).then(() => { indexar(); cBusca.desenhar(); }).catch(() => { res.innerHTML = '<p class="fz-busca__dica">Sem conexão. Feche e tente de novo.</p>'; });
   }
   document.addEventListener("keydown", (e) => {
     if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -595,11 +636,11 @@
   if (cab) {
     const h = document.createElement("div");
     h.className = "htools";
-    h.innerHTML = `<button type="button" data-abrir-busca aria-label="Buscar modelo" title="Buscar modelo (tecla /)">${IC.busca}</button><button type="button" data-abrir-lista aria-label="Minha lista" title="Minha lista">${IC.lista}<i data-lista-conta hidden>0</i></button>`;
+    h.innerHTML = `<button type="button" data-abrir-busca aria-label="Buscar" title="Buscar (tecla /)">${IC.busca}</button><button type="button" data-abrir-lista aria-label="Minha lista" title="Minha lista">${IC.lista}<i data-lista-conta hidden>0</i></button>`;
     cab.insertBefore(h, $(".btn-desk", cab) || $(".burger", cab));
     h.addEventListener("click", () => { if (document.body.classList.contains("menu-open")) $(".burger").click(); }, true);
   }
   pintar();
 
-  window.Ferramentas = { htmlCard, htmlFicha, compartilhar, baixarFicha, abrirLista, abrirBusca, ampliar, pintar, paginaDe, linkDe, carregarLinha, icones: IC, _pdf: { ficha: pdfFicha, lista: pdfLista } };
+  window.Ferramentas = { htmlCard, htmlFicha, compartilhar, baixarFicha, abrirLista, abrirBusca, ampliar, pintar, paginaDe, linkDe, carregarLinha, pecas, procurarPecas, iconePeca, esc, icones: IC, _pdf: { ficha: pdfFicha, lista: pdfLista } };
 })();

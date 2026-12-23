@@ -39,16 +39,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"45 cm"
+],
+[
+"Potência",
+"1,6 kW (2,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "41,5 cm³"
 ],
 [
-"Potência",
-"1,6 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,3 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,94 l"
+],
+[
+"Consumo de combustível",
+"612 g/kWh"
 ],
 [
 "Lâmina",
@@ -63,16 +79,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Largura de corte",
-"45 cm"
-],
-[
 "Diâmetro do tubo",
 "28 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"7,3 kg"
 ],
 [
 "Comprimento do tubo",
@@ -81,6 +89,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rs/"
@@ -115,16 +131,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"45 cm"
+],
+[
+"Potência",
+"1,6 kW (2,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "41,5 cm³"
 ],
 [
-"Potência",
-"1,6 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,5 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,94 l"
+],
+[
+"Consumo de combustível",
+"612 g/kWh"
 ],
 [
 "Lâmina",
@@ -139,16 +171,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Largura de corte",
-"45 cm"
-],
-[
 "Diâmetro do tubo",
 "28 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"7,5 kg"
 ],
 [
 "Comprimento do tubo",
@@ -157,6 +181,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-143rst/"
@@ -195,16 +227,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"450 mm"
+],
+[
+"Potência",
+"0,81 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"0,81 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"5,2 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,75 l"
+],
+[
+"Consumo de combustível",
+"0,75 L/h"
 ],
 [
 "Lâmina",
@@ -215,20 +263,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T35 M10"
 ],
 [
-"Largura de corte",
-"450 mm"
-],
-[
 "Diâmetro do tubo",
 "24 mm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"5,2 kg"
-],
-[
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.500 rpm"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226r/"
@@ -267,16 +311,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"25,5 cm"
+],
+[
+"Potência",
+"0,81 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"0,81 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,6 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,75 l"
+],
+[
+"Consumo de combustível",
+"720 g/kWh"
 ],
 [
 "Lâmina",
@@ -287,16 +347,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "255-80"
 ],
 [
-"Largura de corte",
-"25,5 cm"
-],
-[
-"Peso (sem equipamento de corte)",
-"4,6 kg"
-],
-[
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.500 rpm"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-226rj/"
@@ -331,32 +387,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"450 mm"
+],
+[
+"Potência",
+"0,81 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"0,81 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,3 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,75 l"
 ],
 [
+"Consumo de combustível",
+"0,79 L/h"
+],
+[
 "Tipo de punho",
 "1 posição"
 ],
 [
-"Largura de corte",
-"450 mm"
-],
-[
 "Diâmetro do tubo",
 "24 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"4,3 kg"
 ],
 [
 "Comprimento do tubo",
@@ -365,6 +429,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/husqvarna-226k/"
@@ -399,16 +467,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"45 cm"
+],
+[
+"Potência",
+"1,2 kW (1,6 hp)"
+],
+[
 "Deslocamento do cilindro",
 "33,6 cm³"
 ],
 [
-"Potência",
-"1,2 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
 ],
 [
 "Volume do tanque de combustível",
 "0,74 l"
+],
+[
+"Consumo de combustível",
+"639 g/kWh"
 ],
 [
 "Lâmina",
@@ -423,12 +503,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Largura de corte",
-"45 cm"
-],
-[
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-236rs/"
@@ -465,32 +545,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"38 cm"
+],
+[
+"Potência",
+"0,75 kW (1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"0,75 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"5,1 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,6 l"
 ],
 [
+"Consumo de combustível",
+"604 g/kWh"
+],
+[
 "Cabeçote com fio de náilon",
 "T25 M10"
 ],
 [
-"Largura de corte",
-"38 cm"
-],
-[
 "Diâmetro do tubo",
 "26 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"5,1 kg"
 ],
 [
 "Comprimento do tubo",
@@ -499,6 +587,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321c/"
@@ -536,32 +632,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"43 cm"
+],
+[
+"Potência",
+"0,75 kW (1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"0,75 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"6,2 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,6 l"
 ],
 [
+"Consumo de combustível",
+"604 g/kWh"
+],
+[
 "Cabeçote com fio de náilon",
 "T25 M10"
 ],
 [
-"Largura de corte",
-"43 cm"
-],
-[
 "Diâmetro do tubo",
 "260 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"6,2 kg"
 ],
 [
 "Comprimento do tubo",
@@ -570,6 +674,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-321r/"
@@ -604,6 +716,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"42 cm"
+],
+[
+"Potência",
+"0,8 kW (1,1 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
 "Cinturão",
 "Balance 35"
 ],
@@ -616,10 +740,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "36 V"
 ],
 [
-"Largura de corte",
-"42 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "3,5 kg"
 ],
@@ -630,6 +750,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento do tubo",
 "1.436 mm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-a-bateria-husqvarna-325ir/"
@@ -667,32 +791,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"43 cm"
+],
+[
+"Potência",
+"1 kW (1,3 hp)"
+],
+[
 "Deslocamento do cilindro",
 "32,6 cm³"
 ],
 [
-"Potência",
-"1 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,2 kg"
 ],
 [
 "Volume do tanque de combustível",
 "1,1 l"
 ],
 [
+"Consumo de combustível",
+"650 g/kWh"
+],
+[
 "Lâmina",
 "Multi 330-2"
 ],
 [
-"Largura de corte",
-"43 cm"
-],
-[
 "Diâmetro do tubo",
 "28 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"7,2 kg"
 ],
 [
 "Comprimento do tubo",
@@ -701,6 +833,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-331r/"
@@ -735,6 +875,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"45 cm"
+],
+[
+"Potência",
+"1,5 kW (2 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
 "Lâmina",
 "Multi 300-3"
 ],
@@ -751,10 +903,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "36 V"
 ],
 [
-"Largura de corte",
-"45 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "4,9 kg"
 ],
@@ -765,6 +913,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento do tubo",
 "1.380 mm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-a-bateria-535i-rx/"
@@ -802,32 +954,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"33 cm"
+],
+[
+"Potência",
+"1,47 kW (2 hp)"
+],
+[
 "Deslocamento do cilindro",
 "41,5 cm³"
 ],
 [
-"Potência",
-"1,47 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"9 kg"
 ],
 [
 "Volume do tanque de combustível",
 "1,3 l"
 ],
 [
+"Consumo de combustível",
+"612 g/kWh"
+],
+[
 "Lâmina",
 "Multi 330-2"
 ],
 [
-"Largura de corte",
-"33 cm"
-],
-[
 "Diâmetro do tubo",
 "26 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"9 kg"
 ],
 [
 "Comprimento do tubo",
@@ -836,6 +996,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"7.500 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-costal-husqvarna-541rb/"
@@ -874,16 +1042,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"49 cm"
+],
+[
+"Potência",
+"2,1 kW (2,8 hp)"
+],
+[
 "Deslocamento do cilindro",
 "45,7 cm³"
 ],
 [
-"Potência",
-"2,1 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"8,9 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,9 l"
+],
+[
+"Consumo de combustível",
+"1,0 kg/h"
 ],
 [
 "Lâmina",
@@ -898,16 +1082,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Largura de corte",
-"49 cm"
-],
-[
 "Diâmetro do tubo",
 "32 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"8,9 kg"
 ],
 [
 "Comprimento do tubo",
@@ -928,6 +1104,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Emissões de gases de escape (média de CO)",
 "269,16 g/kWh"
+],
+[
+"Rotação do motor",
+"9.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-husqvarna-545rx/"
@@ -949,7 +1133,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Cinturão: Balance X2",
 "Serra circular OEM: Scarlett 200-22",
 "Cabeçote com fio de náilon: T45X M12",
-"Roçadeira florestal bem equipada para várias tarefas em condições adversas: A Husqvarna 545FR é uma roçadeira florestal completa com lâmina de 3 pontas, lâmina circular Scarlet e, fio de náilon, para trabalhar nas mais difíceis condições. Essa flexibilidade a torna uma solução ideal para pessoas que precisam dos benefícios em um único produto. O motor X-Torq® fornece potência e excelente economia de combustível. O sistema de amortecimento de vibrações LowVib® maximiza o conforto e o controle do usuário. Ideal para condução de rebrota do eucalipto.",
 "Recursos: Guidão ajustável"
 ],
 "destaquesTitulo": "Itens inclusos",
@@ -969,16 +1152,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Largura de corte",
+"49 cm"
+],
+[
+"Potência",
+"2,1 kW (2,8 hp)"
+],
+[
 "Deslocamento do cilindro",
 "45,7 cm³"
 ],
 [
-"Potência",
-"2,1 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"8,7 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,9 l"
+],
+[
+"Consumo de combustível",
+"450 g/kWh"
 ],
 [
 "Lâmina",
@@ -997,16 +1196,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "T45X M12"
 ],
 [
-"Largura de corte",
-"49 cm"
-],
-[
 "Diâmetro do tubo",
 "32 mm"
-],
-[
-"Peso (sem equipamento de corte)",
-"8,7 kg"
 ],
 [
 "Comprimento do tubo",
@@ -1015,6 +1206,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de lubrificante",
 "Husqvarna 2 tempos ou equivalente em 50:1"
+],
+[
+"Rotação do motor",
+"9.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/rocadeiras/rocadeira-florestal-husqvarna-545fr/"
@@ -1050,7 +1249,15 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,8 kW"
+"1,8 kW (2,4 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Comprimento da barra",
+"40 cm"
 ],
 [
 "Voltagem da bateria",
@@ -1077,12 +1284,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "SP21G"
 ],
 [
-"Comprimento da barra",
-"40 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "2,9 kg"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-540i-xp/"
@@ -1118,7 +1325,15 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,8 kW"
+"1,8 kW (2,4 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Comprimento da barra",
+"40 cm"
 ],
 [
 "Voltagem da bateria",
@@ -1145,12 +1360,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "SP21G"
 ],
 [
-"Comprimento da barra",
-"40 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "3,1 kg"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-542i-xp/"
@@ -1186,11 +1401,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"5,1 kW"
+"5,1 kW (6,9 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "86 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"24\", 28\", 30\""
+],
+[
+"Comprimento da barra",
+"60 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,5 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,86 l"
+],
+[
+"Consumo de combustível",
+"2,27 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1213,12 +1452,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "C85"
 ],
 [
-"Comprimento da barra",
-"60 cm"
+"Rotação do motor",
+"9.600 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"7,5 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-585/"
@@ -1239,8 +1478,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Tipo de sabre (longo): Sprocket nose",
 "Spikes: Mounted",
 "Tipo de corrente: S93G",
-"Comprimento do sabre: 12 em",
-"Motosserra punho sup. 35 cc, média, trabalhos diversificados poda/desbaste: Pequena, potente e fácil de usar, a motosserra T435 foi desenvolvida especialmente para poda, serviços leves domésticos e poda de galhos em altura, sendo muito usada por arboristas profissionais. Também é ideal para serviços ocasionais em chácaras e sítios, corte de lenha, uso na fruticultura e poda em áreas de difícil acesso.",
+"Comprimento do sabre: 12\"",
 "Recursos: Motor X-Torq® consome menos combustível e tem menores emissões de poluentes"
 ],
 "destaquesTitulo": "Itens inclusos",
@@ -1261,11 +1499,27 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,5 kW"
+"1,5 kW (2 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "35,2 cm³"
+],
+[
+"Comprimento da barra",
+"30 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"3,4 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,26 l"
+],
+[
+"Consumo de combustível",
+"0,61 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1288,12 +1542,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "S93G"
 ],
 [
-"Comprimento da barra",
-"30 cm"
-],
-[
-"Peso (sem equipamento de corte)",
-"3,4 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-t435/"
@@ -1329,7 +1579,15 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,8 kW"
+"1,8 kW (2,4 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Comprimento da barra",
+"30 cm"
 ],
 [
 "Voltagem da bateria",
@@ -1356,12 +1614,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "SP21G"
 ],
 [
-"Comprimento da barra",
-"30 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "2,9 kg"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-a-bateria-t542i-xp/"
@@ -1382,8 +1640,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Tipo de sabre (longo): Sprocket nose",
 "Spikes: Mounted",
 "Tipo de corrente: S35G",
-"Comprimento do sabre: 18 em",
-"Motosserra de 50cc leve e de elevado desempenho: Para pessoas que valorizam qualidades em uma serra. O motor X-Torq® significa menor consumo de combustível e níveis de emissões reduzidos. Botão de parada com retorno automático e nível de combustível visível faz a motosserra mais fácil de manusear. Equipado com o Smart Start®.",
+"Comprimento do sabre: 18\"",
 "Recursos: Botão de parada com retorno automático"
 ],
 "destaquesTitulo": "Itens inclusos",
@@ -1404,11 +1661,31 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"2,4 kW"
+"2,4 kW (3,2 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "50,2 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Comprimento da barra",
+"45 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,9 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,45 l"
+],
+[
+"Consumo de combustível",
+"1,15 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1431,12 +1708,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "S35G"
 ],
 [
-"Comprimento da barra",
-"45 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"4,9 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-450ii/"
@@ -1472,11 +1749,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"2,4 kW"
+"2,4 kW (3,2 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "51,7 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"15\", 18\""
+],
+[
+"Comprimento da barra",
+"38 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"5 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,5 l"
+],
+[
+"Consumo de combustível",
+"1,26 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1499,12 +1800,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "C85"
 ],
 [
-"Comprimento da barra",
-"38 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"5 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-353/"
@@ -1540,11 +1841,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"2,9 kW"
+"2,9 kW (3,9 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "61,5 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"13\", 15\", 18\""
+],
+[
+"Comprimento da barra",
+"33 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"6,2 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,75 l"
+],
+[
+"Consumo de combustível",
+"1,5 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1567,12 +1892,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H42"
 ],
 [
-"Comprimento da barra",
-"33 cm"
-],
-[
-"Peso (sem equipamento de corte)",
-"6,2 kg"
+"Rotação do motor",
+"8.300 rpm"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-61/"
@@ -1608,7 +1929,31 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"3,4 kW"
+"3,4 kW (4,6 hp)"
+],
+[
+"Deslocamento do cilindro",
+"65,1 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"13\", 15\", 18\", 20\""
+],
+[
+"Comprimento da barra",
+"33 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"6,4 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,77 l"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1631,12 +1976,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "C85"
 ],
 [
-"Comprimento da barra",
-"33 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"6,4 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-365/"
@@ -1672,11 +2017,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"3,6 kW"
+"3,6 kW (4,8 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "72,2 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"13\", 15\", 18\", 20\""
+],
+[
+"Comprimento da barra",
+"33 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"6,3 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,75 l"
+],
+[
+"Consumo de combustível",
+"1,6 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1699,12 +2068,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H42"
 ],
 [
-"Comprimento da barra",
-"33 cm"
+"Rotação do motor",
+"9.300 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"6,3 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-272xp/"
@@ -1740,11 +2109,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"4,2 kW"
+"4,2 kW (5,7 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "80,7 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"20\", 24\", 28\""
+],
+[
+"Comprimento da barra",
+"50 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,6 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,9 l"
+],
+[
+"Consumo de combustível",
+"2,54 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1767,12 +2160,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H42"
 ],
 [
-"Comprimento da barra",
-"50 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"7,6 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-281xp/"
@@ -1808,11 +2201,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"4,5 kW"
+"4,5 kW (6 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "87 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"24\", 28\""
+],
+[
+"Comprimento da barra",
+"70 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,6 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,9 l"
+],
+[
+"Consumo de combustível",
+"460 g/kWh"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1835,12 +2252,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H42"
 ],
 [
-"Comprimento da barra",
-"70 cm"
+"Rotação do motor",
+"9.300 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"7,6 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-288xp/"
@@ -1876,11 +2293,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"3,9 kW"
+"3,9 kW (5,2 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "70,7 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Versões de sabre",
+"18\", 20\""
+],
+[
+"Comprimento da barra",
+"45 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"6,3 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,77 l"
+],
+[
+"Consumo de combustível",
+"2,2 kg/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -1903,12 +2344,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "C85"
 ],
 [
-"Comprimento da barra",
-"45 cm"
+"Rotação do motor",
+"9.600 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"6,3 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-372xp/"
@@ -1944,7 +2385,15 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,4 kW"
+"1,4 kW (1,9 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Comprimento da barra",
+"35,6 cm"
 ],
 [
 "Voltagem da bateria",
@@ -1971,12 +2420,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "S93G"
 ],
 [
-"Comprimento da barra",
-"35,6 cm"
-],
-[
 "Peso (excluindo bateria e equip. de corte).",
 "3,5 kg"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-a-bateria-husqvarna-242i/"
@@ -1997,7 +2446,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Tipo de sabre (longo): Sprocket nose",
 "Spikes: Enclosed",
 "Tipo de corrente: H37",
-"Comprimento do sabre: 14 em"
+"Comprimento do sabre: 14\""
 ],
 "destaquesTitulo": "Itens inclusos",
 "chips": [
@@ -2017,11 +2466,31 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,44 kW"
+"1,44 kW (1,9 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "35 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Comprimento da barra",
+"35 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,4 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,25 l"
+],
+[
+"Consumo de combustível",
+"0,75 L/h"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -2044,12 +2513,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H37"
 ],
 [
-"Comprimento da barra",
-"35 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"4,4 kg"
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-120/"
@@ -2070,8 +2539,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Tipo de sabre (longo): Sprocket nose",
 "Spikes: Enclosed",
 "Tipo de corrente: H37",
-"Comprimento do sabre: 16 em",
-"Facilidade e eficiência para uso ocasional: Fácil de ligar e utilizar, a motosserra Husqvarna 125 é ideal para tarefas ocasionais como corte de lenha e poda. Sua bomba injetora reduz o esforço na hora de dar partida na motosserra, enquanto o tamanho compacto e a baixa vibração tornam o trabalho confortável. O fácil acesso ao filtro de ar reduz o tempo de manutenção e aumenta a produtividade.",
+"Comprimento do sabre: 16\"",
 "Recursos: Bomba de combustível"
 ],
 "destaquesTitulo": "Itens inclusos",
@@ -2092,11 +2560,31 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,52 kW"
+"1,52 kW (2 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "40 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Comprimento da barra",
+"40 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,6 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,25 l"
+],
+[
+"Consumo de combustível",
+"526 g/kWh"
 ],
 [
 "Velocidade da corrente com potência máxima",
@@ -2119,12 +2607,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H37"
 ],
 [
-"Comprimento da barra",
-"40 cm"
+"Rotação do motor",
+"9.000 rpm"
 ],
 [
-"Peso (sem equipamento de corte)",
-"4,6 kg"
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motosserra-husqvarna-125/"
@@ -2145,8 +2633,7 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "Tipo de sabre (longo): Sprocket nose",
 "Spikes: Mounted",
 "Tipo de corrente: S93G",
-"Comprimento do sabre: 16 em",
-"Desempenho confiável com praticidade: Motosserra robusta, confiável e fácil de usar com amplo desempenho de corte. Perfeita para tarefas de corte ocasionais, como cortar lenha e derrubar árvores menores. Arranque rápido e fácil manuseio. O tensor de corrente montado lateralmente torna o tensionamento da corrente é rápido e fácil.",
+"Comprimento do sabre: 16\"",
 "Recursos: Motor X-Torq® consome menos combustível e tem menores emissões de poluentes"
 ],
 "destaquesTitulo": "Itens inclusos",
@@ -2174,6 +2661,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "38 cm³"
 ],
 [
+"Comprimento da barra",
+"40 cm"
+],
+[
+"Peso (sem equipamento de corte)",
+"4,7 kg"
+],
+[
 "Velocidade da corrente com potência máxima",
 "16,8 m/s"
 ],
@@ -2192,14 +2687,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Tipo de corrente",
 "S93G"
-],
-[
-"Comprimento da barra",
-"40 cm"
-],
-[
-"Peso (sem equipamento de corte)",
-"4,7 kg"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motosserras/motossera-husqvarna-135-mark-ii/"
@@ -2229,6 +2716,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ]
 ],
 "specs": [
+[
+"Potência",
+"1,1 kW (1,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
 [
 "Volume do tanque de óleo",
 "0,15 l"
@@ -2264,6 +2759,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento total, incluindo o equipamento de corte",
 "240 cm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-a-bateria-530ip4/"
@@ -2293,6 +2792,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ]
 ],
 "specs": [
+[
+"Potência",
+"1,1 kW (1,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
 [
 "Volume do tanque de óleo",
 "0,15 l"
@@ -2336,6 +2843,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento para transporte",
 "260 cm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-a-bateria-530i-pt5/"
@@ -2353,12 +2864,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "resumo": "O Husqvarna 525PT5S Mark II é um podador de galhos profissional a gasolina desenvolvido para trabalhos frequentes de poda em altura.",
 "descricao": "O Husqvarna 525PT5S Mark II é um podador de galhos profissional a gasolina desenvolvido para trabalhos frequentes de poda em altura. Seu tubo telescópico amplia o alcance e permite ajustar facilmente a altura de corte, enquanto o design robusto e equilibrado favorece uma operação confortável e precisa. O motor X-Torq® proporciona aceleração rápida e alto torque, e o tanque de combustível ampliado aumenta o tempo de trabalho entre reabastecimentos. Com controles intuitivos e partida facilitada, o 525PT5S Mark II combina alcance, autonomia e produtividade para o uso profissional.",
 "destaques": [
-"Comprimento do sabre: 10 em",
+"Comprimento do sabre: 10\"",
 "Tipo de sabre (longo): Sprocket nose",
 "Tipo de corrente: H00",
-"Cinturão: Cinturão simples",
-"Podador potente e bem equilibrado com tubo telescópico para maior alcance: O Husqvarna 525PT5S Mark II é um podador de galhos profissional a gasolina desenvolvido para trabalhos frequentes de poda em altura. Seu tubo telescópico amplia o alcance e permite ajustar facilmente a altura de corte, enquanto o design robusto e equilibrado favorece uma operação confortável e precisa.",
-"O motor X-Torq® proporciona aceleração rápida e alto torque, e o tanque de combustível ampliado aumenta o tempo de trabalho entre reabastecimentos. Com controles intuitivos e partida facilitada, o 525PT5S Mark II combina alcance, autonomia e produtividade para o uso profissional.: Recursos"
+"Cinturão: Cinturão simples"
 ],
 "destaquesTitulo": "Itens inclusos",
 "chips": [
@@ -2377,12 +2886,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1 kW (1,4 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"1 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso (sem equipamento de corte)",
+"7,1 kg"
 ],
 [
 "Volume do tanque de combustível",
@@ -2405,16 +2922,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "H00"
 ],
 [
-"Peso (sem equipamento de corte)",
-"7,1 kg"
-],
-[
 "Comprimento total, incluindo o equipamento de corte",
 "396 cm"
 ],
 [
 "Comprimento, fechada, com equipamento de corte",
 "402 cm"
+],
+[
+"Rotação do motor",
+"8.500 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-galhos/podador-de-galhos-husqvarna-525pt5s-mark-ii/"
@@ -2449,12 +2970,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Voltagem da bateria",
-"36 V"
+"Área indicada",
+"até 500 m²"
 ],
 [
 "Largura de corte",
 "37,5 cm"
+],
+[
+"Potência",
+"0,5 kW (0,7 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso",
+"15 kg"
+],
+[
+"Voltagem da bateria",
+"36 V"
 ],
 [
 "Volume do coletor",
@@ -2481,10 +3018,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "178 mm × 203 mm"
 ],
 [
-"Peso",
-"15 kg"
-],
-[
 "Base da roda",
 "54 cm"
 ],
@@ -2495,6 +3028,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura de corte",
 "25 a 75 mm"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-a-bateria-lc137i/"
@@ -2529,16 +3066,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 123A"
+"Área indicada",
+"até 500 m²"
+],
+[
+"Largura de corte",
+"40 cm"
+],
+[
+"Potência",
+"2,15 kW (2,9 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "123 cm³"
 ],
 [
-"Largura de corte",
-"40 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Sem tração (de empurrar)"
+],
+[
+"Peso",
+"25,2 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,9 l"
+],
+[
+"Consumo de combustível",
+"1,14 L/h"
+],
+[
+"Modelo do motor",
+"HS 123A"
 ],
 [
 "Posições de altura de corte",
@@ -2581,8 +3146,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "152 mm × 203 mm"
 ],
 [
-"Peso",
-"25,2 kg"
+"Rotação do motor",
+"3.000 rpm"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc140p/"
@@ -2617,16 +3182,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 166A"
+"Área indicada",
+"até 1.000 m²"
+],
+[
+"Largura de corte",
+"51 cm"
+],
+[
+"Potência",
+"2,7 kW (3,6 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "166 cm³"
 ],
 [
-"Largura de corte",
-"51 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Sem tração (de empurrar)"
+],
+[
+"Peso",
+"31,1 kg"
+],
+[
+"Volume do tanque de combustível",
+"1 l"
+],
+[
+"Consumo de combustível",
+"1,398 L/h"
+],
+[
+"Modelo do motor",
+"HS 166A"
 ],
 [
 "Volume do coletor",
@@ -2665,12 +3258,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "203 mm × 279 mm"
 ],
 [
-"Peso",
-"31,1 kg"
-],
-[
 "Base da roda",
 "68,7 cm"
+],
+[
+"Rotação do motor",
+"2.800 rpm"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151/"
@@ -2705,16 +3298,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 166A"
+"Área indicada",
+"até 1.000 m²"
+],
+[
+"Largura de corte",
+"51 cm"
+],
+[
+"Potência",
+"2,95 kW (4 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "166 cm³"
 ],
 [
-"Largura de corte",
-"51 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Autopropelido"
+],
+[
+"Peso",
+"32,6 kg"
+],
+[
+"Volume do tanque de combustível",
+"1 l"
+],
+[
+"Consumo de combustível",
+"1,398 L/h"
+],
+[
+"Modelo do motor",
+"HS 166A"
 ],
 [
 "Volume do coletor",
@@ -2753,12 +3374,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "203 mm × 279 mm"
 ],
 [
-"Peso",
-"32,6 kg"
-],
-[
 "Base da roda",
 "68,7 cm"
+],
+[
+"Rotação do motor",
+"2.800 rpm"
+],
+[
+"Velocidade da tração",
+"3,6 km/h"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc151s/"
@@ -2793,16 +3418,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 166A"
+"Área indicada",
+"até 1.000 m²"
+],
+[
+"Largura de corte",
+"56 cm"
+],
+[
+"Potência",
+"2,95 kW (4 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "166 cm³"
 ],
 [
-"Largura de corte",
-"56 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Autopropelido"
+],
+[
+"Peso",
+"33,1 kg"
+],
+[
+"Volume do tanque de combustível",
+"1 l"
+],
+[
+"Consumo de combustível",
+"1,398 L/h"
+],
+[
+"Modelo do motor",
+"HS 166A"
 ],
 [
 "Ajuste da altura de corte",
@@ -2837,16 +3490,24 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "203 mm"
 ],
 [
-"Peso",
-"33,1 kg"
-],
-[
 "Base da roda",
 "71 cm"
 ],
 [
 "Vibrações do guidão",
 "7,5 m/s²"
+],
+[
+"Rotação do motor",
+"2.800 rpm"
+],
+[
+"Velocidade da tração",
+"3,6 km/h"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lb256sp/"
@@ -2881,16 +3542,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 166AP"
+"Área indicada",
+"até 1.000 m²"
+],
+[
+"Largura de corte",
+"53 cm"
+],
+[
+"Potência",
+"3,6 kW (4,8 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "166 cm³"
 ],
 [
-"Largura de corte",
-"53 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Autopropelido"
+],
+[
+"Peso",
+"41,7 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,9 l"
+],
+[
+"Consumo de combustível",
+"1,16 L/h"
+],
+[
+"Modelo do motor",
+"HS 166AP"
 ],
 [
 "Volume do coletor",
@@ -2927,6 +3616,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensão dos pneus, dianteiros/traseiros",
 "203 mm × 279 mm"
+],
+[
+"Rotação do motor",
+"2.900 rpm"
+],
+[
+"Velocidade da tração",
+"4,8 km/h"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc353awd/"
@@ -2961,16 +3662,44 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"HS 166AP"
+"Área indicada",
+"até 1.000 m²"
+],
+[
+"Largura de corte",
+"56 cm"
+],
+[
+"Potência",
+"2,95 kW (4 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "166 cm³"
 ],
 [
-"Largura de corte",
-"56 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Tração",
+"Autopropelido, traseira"
+],
+[
+"Peso",
+"35 kg"
+],
+[
+"Volume do tanque de combustível",
+"1,5 l"
+],
+[
+"Consumo de combustível",
+"1,25 L/h"
+],
+[
+"Modelo do motor",
+"HS 166AP"
 ],
 [
 "Volume do coletor",
@@ -3007,6 +3736,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensão dos pneus, dianteiros/traseiros",
 "203 mm"
+],
+[
+"Rotação do motor",
+"2.650 rpm"
+],
+[
+"Velocidade da tração",
+"4,5 km/h"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-lc356v/"
@@ -3041,12 +3782,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Voltagem da bateria",
-"36 V"
-],
-[
 "Largura de corte",
 "53,34 cm"
+],
+[
+"Potência",
+"2,7 kW (3,6 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Tração",
+"Autopropelido"
+],
+[
+"Peso",
+"32,66 kg"
+],
+[
+"Voltagem da bateria",
+"36 V"
 ],
 [
 "Volume do coletor",
@@ -3073,16 +3830,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "190,5 mm × 254 mm"
 ],
 [
-"Peso",
-"32,66 kg"
-],
-[
 "Base da roda",
 "63,5 cm"
 ],
 [
 "Altura de corte",
 "38,1 a 114,3 mm"
+],
+[
+"Velocidade da tração",
+"6,1 km/h"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-a-bateria-husqvarna-le322r/"
@@ -3117,24 +3878,40 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Modelo do motor",
-"GCV 160"
+"Largura de corte",
+"50,5 cm"
 ],
 [
 "Deslocamento do cilindro",
 "160 cm³"
 ],
 [
-"Largura de corte",
-"50,5 cm"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
-"Embreagem do freio da lâmina (BBC)",
-"Não"
+"Tração",
+"Sem tração (de empurrar)"
 ],
 [
 "Peso",
 "16 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,9 l"
+],
+[
+"Consumo de combustível",
+"1,2 L/h"
+],
+[
+"Modelo do motor",
+"GCV 160"
+],
+[
+"Embreagem do freio da lâmina (BBC)",
+"Não"
 ],
 [
 "Vibrações do guidão",
@@ -3143,6 +3920,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura de corte",
 "10 a 30 mm"
+],
+[
+"Rotação do motor",
+"3.150 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/cortadores-de-grama/cortador-de-grama-husqvarna-gx560/"
@@ -3177,11 +3962,19 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "40,64 cm"
 ],
 [
-"Peso (excluindo bateria e equip. de corte).",
-"3,36 kg"
+"Potência",
+"0,5 kW (0,7 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
 ],
 [
 "Peso sem bateria",
+"3,36 kg"
+],
+[
+"Peso (excluindo bateria e equip. de corte).",
 "3,36 kg"
 ],
 [
@@ -3191,6 +3984,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensões, CxLxA",
 "171,7 cm"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/aparadores-de-grama/aparador-de-grama-a-bateria-husqvarna-320il/"
@@ -3217,11 +4014,19 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Peso (excluindo bateria e equip. de corte).",
-"2,63 kg"
+"Potência",
+"1,3 kW (1,7 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
 ],
 [
 "Peso sem bateria",
+"2,63 kg"
+],
+[
+"Peso (excluindo bateria e equip. de corte).",
 "2,63 kg"
 ],
 [
@@ -3231,6 +4036,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensões, CxLxA",
 "101 cm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-a-bateria-husqvarna-330ik/"
@@ -3269,8 +4078,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "46,6 cm"
 ],
 [
+"Potência",
+"1 kW (1,3 hp)"
+],
+[
+"Deslocamento do cilindro",
+"25,4 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
 "Peso (sem equipamento de corte)",
 "4,2 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,65 l"
+],
+[
+"Consumo de combustível",
+"600 g/kWh"
 ],
 [
 "Diâmetro do tubo",
@@ -3281,16 +4110,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "174,6 cm"
 ],
 [
-"Potência",
-"1 kW"
+"Rotação do motor",
+"8.500 rpm"
 ],
 [
-"Deslocamento do cilindro",
-"25,4 cm³"
-],
-[
-"Volume do tanque de combustível",
-"21,98 onça fluida (EUA)"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/aparadores-de-grama/multifuncional-husqvarna-525lk-mark-ii/"
@@ -3321,6 +4146,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,4 kW (0,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"3,2 kg"
+],
+[
 "Velocidade de corte",
 "3.000 corte/min"
 ],
@@ -3349,8 +4186,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "101,5 cm"
 ],
 [
-"Peso sem bateria",
-"3,2 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-a-bateria-115i-hd45/"
@@ -3385,20 +4222,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Velocidade de corte",
-"4.050 corte/min"
+"Potência",
+"0,6 kW (0,8 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "21,7 cm³"
 ],
 [
-"Potência",
-"0,6 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"4,9 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,3 l"
+],
+[
+"Consumo de combustível",
+"0,73 L/h"
+],
+[
+"Velocidade de corte",
+"4.050 corte/min"
 ],
 [
 "Comprimento da faca",
@@ -3413,8 +4262,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "116 cm"
 ],
 [
-"Peso",
-"4,9 kg"
+"Rotação do motor",
+"7.800 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-122hd60/"
@@ -3441,6 +4294,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,35 kW (0,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"3,6 kg"
+],
+[
 "Velocidade de corte",
 "3.800 corte/min"
 ],
@@ -3457,8 +4322,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "119 cm"
 ],
 [
-"Peso sem bateria",
-"3,6 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/podador-de-cerca-viva-a-bateria-husqvarna-320ihd60/"
@@ -3493,20 +4358,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Velocidade de corte",
-"4.400 corte/min"
+"Potência",
+"1 kW (1,3 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "25,4 cm³"
 ],
 [
-"Potência",
-"1 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"6,3 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,5 l"
+],
+[
+"Consumo de combustível",
+"0,6 L/h"
+],
+[
+"Velocidade de corte",
+"4.400 corte/min"
 ],
 [
 "Comprimento da faca",
@@ -3525,8 +4402,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "192 cm"
 ],
 [
-"Peso",
-"6,3 kg"
+"Rotação do motor",
+"8.500 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/podadores-de-cerca-viva/aparador-de-cerca-viva-husqvarna-525he4/"
@@ -3561,6 +4442,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,4 kW (0,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"2 kg"
+],
+[
 "Voltagem da bateria",
 "36 V"
 ],
@@ -3577,8 +4470,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "46 m/s"
 ],
 [
-"Peso sem bateria",
-"2 kg"
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-a-bateria-120ib/"
@@ -3615,16 +4508,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,8 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "28 cm³"
 ],
 [
-"Potência",
-"0,8 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"4,26 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,5 l"
+],
+[
+"Consumo de combustível",
+"575 g/kWh"
 ],
 [
 "Fluxo de ar máximo no bico (redondo)",
@@ -3635,8 +4540,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "58,12 m/s"
 ],
 [
-"Peso",
-"4,26 kg"
+"Rotação do motor",
+"8.000 rpm"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125b/"
@@ -3671,16 +4580,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,8 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "28 cm³"
 ],
 [
-"Potência",
-"0,8 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"4,35 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,5 l"
+],
+[
+"Consumo de combustível",
+"575 g/kWh"
 ],
 [
 "Fluxo de ar máximo no bico (redondo)",
@@ -3691,8 +4612,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "58,12 m/s"
 ],
 [
-"Peso",
-"4,35 kg"
+"Rotação do motor",
+"8.000 rpm"
+],
+[
+"Uso indicado",
+"Ocasional (casa e quintal)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-125bvx/"
@@ -3730,12 +4655,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1,6 kW (2,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "51,7 cm³"
 ],
 [
-"Potência",
-"1,6 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"9,96 kg"
 ],
 [
 "Volume do tanque de combustível",
@@ -3750,8 +4683,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "120,7 m/s"
 ],
 [
-"Peso",
-"9,96 kg"
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-costal-husqvarna-345bt/"
@@ -3786,6 +4723,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1,3 kW (1,7 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"2,7 kg"
+],
+[
 "Modo de impulsão",
 "Sim"
 ],
@@ -3798,8 +4747,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "89,408 m/s"
 ],
 [
-"Peso sem bateria",
-"2,7 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-a-bateria-husqvarna-350ib/"
@@ -3834,6 +4783,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1,1 kW (1,5 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"2,7 kg"
+],
+[
 "Voltagem da bateria",
 "36 V"
 ],
@@ -3848,10 +4809,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Velocidade do ar máxima (bico redondo)",
 "67,8 m/s"
-],
-[
-"Peso sem bateria",
-"2,7 kg"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-de-folhas-a-bateria-husqvarna-530ib/"
@@ -3886,6 +4843,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1,19 kW (1,6 hp)"
+],
+[
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
+"Peso sem bateria",
+"6,3 kg"
+],
+[
 "Voltagem da bateria",
 "36 V"
 ],
@@ -3902,8 +4871,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "66 m/s"
 ],
 [
-"Peso sem bateria",
-"6,3 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-costal-a-bateria-husqvarna-550ibtx/"
@@ -3938,12 +4907,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"2,9 kW (4 hp)"
+],
+[
 "Deslocamento do cilindro",
 "65,6 cm³"
 ],
 [
-"Potência",
-"2,9 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"11,2 kg"
 ],
 [
 "Volume do tanque de combustível",
@@ -3958,8 +4935,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "106 m/s"
 ],
 [
-"Peso",
-"11,2 kg"
+"Rotação do motor",
+"8.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-570bts/"
@@ -3994,16 +4975,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"3,14 kW (4,2 hp)"
+],
+[
 "Deslocamento do cilindro",
 "75,6 cm³"
 ],
 [
-"Potência",
-"3,14 kW"
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"10,8 kg"
 ],
 [
 "Volume do tanque de combustível",
 "2,3 l"
+],
+[
+"Consumo de combustível",
+"410 g/kWh"
 ],
 [
 "Fluxo de ar máximo no bico (redondo)",
@@ -4014,8 +5007,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "100 m/s"
 ],
 [
-"Peso",
-"10,8 kg"
+"Rotação do motor",
+"7.200 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/sopradores-de-folhas/soprador-husqvarna-582btf/"
@@ -4050,16 +5047,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,75 kW (1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"9,2 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,6 l"
 ],
 [
-"Potência",
-"0,75 kW"
+"Consumo de combustível",
+"870 g/kWh"
 ],
 [
 "Capacidade do recipiente",
@@ -4074,8 +5083,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "55,6 cm × 39,5 cm × 37 cm"
 ],
 [
-"Peso",
-"9,2 kg"
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-321s15/"
@@ -4110,16 +5123,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,76 kW (1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"10 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,6 l"
 ],
 [
-"Potência",
-"0,76 kW"
+"Consumo de combustível",
+"875 g/kWh"
 ],
 [
 "Capacidade do recipiente",
@@ -4134,8 +5159,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "63,2 cm × 40 cm × 37 cm"
 ],
 [
-"Peso",
-"10 kg"
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-321s25/"
@@ -4170,16 +5199,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,75 kW (1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"9,44 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,6 l"
 ],
 [
-"Potência",
-"0,75 kW"
+"Consumo de combustível",
+"870 g/kWh"
 ],
 [
 "Descarga: líquido",
@@ -4190,8 +5231,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "33,5 cm × 33,2 cm × 33 cm"
 ],
 [
-"Peso",
-"9,44 kg"
+"Rotação do motor",
+"7.000 rpm"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-estacionario-husqvarna-2t321sp/"
@@ -4213,8 +5258,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "chips": [],
 "specs": [
 [
+"Peso",
+"0,53 kg"
+],
+[
 "Dimensões, CxLxA",
 "29,3 cm × 26,6 cm × 13,2 cm"
+],
+[
+"Capacidade do recipiente",
+"1,5 l"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-301sm1-5l/"
@@ -4236,8 +5293,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "chips": [],
 "specs": [
 [
+"Peso",
+"2,1 kg"
+],
+[
 "Dimensões, CxLxA",
 "58 cm × 21,4 cm × 20,4 cm"
+],
+[
+"Capacidade do recipiente",
+"8 l"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-308sm8l/"
@@ -4259,8 +5328,20 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "chips": [],
 "specs": [
 [
+"Peso",
+"3,5 kg"
+],
+[
 "Dimensões, CxLxA",
 "59 cm × 42,5 cm × 19,5 cm"
+],
+[
+"Capacidade do recipiente",
+"20 l"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-320sm20l/"
@@ -4291,6 +5372,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Tipo de motor",
+"Elétrico sem escovas, a bateria"
+],
+[
 "Nome do modelo do carregador de bateria",
 "318iS20, 100-240V"
 ],
@@ -4305,6 +5390,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Dimensões, CxLxA",
 "55,4 cm × 38,5 cm × 25,1 cm"
+],
+[
+"Capacidade da bateria",
+"4 Ah"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/pulverizadores/pulverizador-husqvarna-a-bateria-318is20/"
@@ -4339,24 +5432,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Peso",
-"12 kg"
-],
-[
-"Descarga: líquido",
-"4 l/min"
+"Potência",
+"2,8 kW (3,8 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "62 cm³"
 ],
 [
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"12 kg"
+],
+[
 "Volume do tanque de combustível",
 "1,8 l"
 ],
 [
-"Potência",
-"2,8 kW"
+"Consumo de combustível",
+"722 g/kWh"
+],
+[
+"Descarga: líquido",
+"4 l/min"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/atomizadores/pulverizador-husqvarna-362m18/"
@@ -4391,20 +5496,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Peso",
-"12 kg"
+"Potência",
+"2,8 kW (3,8 hp)"
 ],
 [
 "Deslocamento do cilindro",
 "62 cm³"
 ],
 [
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"12 kg"
+],
+[
 "Volume do tanque de combustível",
 "1,8 l"
 ],
 [
-"Potência",
-"2,8 kW"
+"Consumo de combustível",
+"695 g/kWh"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/atomizadores/atomizador-husqvarna-362d28/"
@@ -4435,16 +5552,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"4,5 kW"
+"Potência",
+"4,5 kW (6 hp)"
+],
+[
+"Deslocamento do cilindro",
+"212 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Peso",
+"104 kg"
 ],
 [
 "Volume do tanque de combustível",
 "3,6 l"
 ],
 [
-"Deslocamento do cilindro",
-"212 cm³"
+"Consumo de combustível",
+"395 g/kWh"
 ],
 [
 "Guiador dobrável",
@@ -4479,8 +5608,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "240 rpm"
 ],
 [
-"Peso",
-"104 kg"
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tr262/"
@@ -4511,16 +5644,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"3,45 kW"
+"Potência",
+"3,45 kW (4,7 hp)"
+],
+[
+"Deslocamento do cilindro",
+"196 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Peso",
+"67 kg"
 ],
 [
 "Volume do tanque de combustível",
 "3,6 l"
 ],
 [
-"Deslocamento do cilindro",
-"196 cm³"
+"Consumo de combustível",
+"395 g/kWh"
 ],
 [
 "Raio de trabalho",
@@ -4543,8 +5688,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "97 rpm"
 ],
 [
-"Peso",
-"67 kg"
+"Rotação do motor",
+"3.100 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf230/"
@@ -4575,16 +5724,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"4,4 kW"
+"Potência",
+"4,4 kW (5,9 hp)"
+],
+[
+"Deslocamento do cilindro",
+"212 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Peso",
+"81 kg"
 ],
 [
 "Volume do tanque de combustível",
 "4,2 l"
 ],
 [
-"Deslocamento do cilindro",
-"212 cm³"
+"Consumo de combustível",
+"415 g/kWh"
 ],
 [
 "Raio de trabalho",
@@ -4607,8 +5768,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "97 rpm"
 ],
 [
-"Peso",
-"81 kg"
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf338/"
@@ -4639,16 +5804,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"4,4 kW"
+"Potência",
+"4,4 kW (5,9 hp)"
+],
+[
+"Deslocamento do cilindro",
+"212 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Peso",
+"92 kg"
 ],
 [
 "Volume do tanque de combustível",
 "4,2 l"
 ],
 [
-"Deslocamento do cilindro",
-"212 cm³"
+"Consumo de combustível",
+"420 g/kWh"
 ],
 [
 "Raio de trabalho",
@@ -4671,8 +5848,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "133 rpm"
 ],
 [
-"Peso",
-"92 kg"
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf440/"
@@ -4703,16 +5884,24 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"6,3 kW"
+"Potência",
+"6,3 kW (8,4 hp)"
+],
+[
+"Deslocamento do cilindro",
+"418 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a diesel"
 ],
 [
 "Volume do tanque de combustível",
 "4,6 l"
 ],
 [
-"Deslocamento do cilindro",
-"418 cm³"
+"Consumo de combustível",
+"290 g/kWh"
 ],
 [
 "Guiador dobrável",
@@ -4749,6 +5938,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Rotação máxima",
 "145 rpm"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motocultivadores/motocultivador-husqvarna-tf545de/"
@@ -4776,7 +5973,35 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "specs": [
 [
 "Potência",
-"1,47 kW"
+"1,47 kW (2 hp)"
+],
+[
+"Deslocamento do cilindro",
+"41,5 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"9,7 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,95 l"
+],
+[
+"Consumo de combustível",
+"1,2 L/h"
+],
+[
+"Rotação do motor",
+"7.500 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/perfurador-de-solo/perfurador-de-solo-husqvarna-541ea/"
@@ -4811,20 +6036,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,81 kW (1,1 hp)"
+],
+[
 "Deslocamento do cilindro",
 "25,4 cm³"
+],
+[
+"Tipo de motor",
+"2 tempos, a gasolina"
+],
+[
+"Peso",
+"6,08 kg"
 ],
 [
 "Volume do tanque de combustível",
 "0,75 l"
 ],
 [
-"Potência",
-"0,81 kW"
-],
-[
-"Peso",
-"6,08 kg"
+"Consumo de combustível",
+"0,79 L/h"
 ],
 [
 "Dimensões, CxLxA",
@@ -4833,6 +6066,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Certificado CE",
 "Não"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/derricador-de-cafe/derricadeira-husqvarna-226ks12/"
@@ -4891,8 +6128,24 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"5,5 hp"
+],
+[
 "Deslocamento do cilindro",
 "196 cm³"
+],
+[
+"Tipo de motor",
+"4 tempos, a gasolina"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
 ],
 [
 "Pressão máx.",
@@ -4905,10 +6158,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Comprimento da Mangueira",
 "10 m"
-],
-[
-"Volume do tanque de combustível",
-"3,6 l"
 ],
 [
 "Pressão de água recomendada",
@@ -4925,6 +6174,14 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Vibração máxima",
 "5,4 m/s²"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/lavadoras-de-alta-pressao/lavadora-de-alta-pressao-husqvarna-hp3000/"
@@ -4967,12 +6224,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "98,5 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"6 l"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "28 kg"
+],
+[
+"Volume do tanque de combustível",
+"6 l"
+],
+[
+"Consumo de combustível",
+"616 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Saída",
+"110 V AC e 12 V DC (8,3 A)"
+],
+[
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/geradores/gerador-husqvarna-g1300p/"
@@ -5015,12 +6292,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "196 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"14 l"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "49 kg"
+],
+[
+"Volume do tanque de combustível",
+"14 l"
+],
+[
+"Consumo de combustível",
+"546 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Saída",
+"110/220 V"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/geradores/gerador-husqvarna-g2500p/"
@@ -5063,12 +6360,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "212 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"14 l"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "49 kg"
+],
+[
+"Volume do tanque de combustível",
+"14 l"
+],
+[
+"Consumo de combustível",
+"436 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Saída",
+"110/220 V"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/geradores/gerador-husqvarna-g3200p/"
@@ -5111,12 +6428,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "390 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"27 l"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "88 kg"
+],
+[
+"Volume do tanque de combustível",
+"27 l"
+],
+[
+"Consumo de combustível",
+"425 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Saída",
+"127/220 V AC e 12 V DC"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/geradores/gerador-husqvarna-g5500p/"
@@ -5159,12 +6496,28 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "459 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"27 l"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "88 kg"
+],
+[
+"Volume do tanque de combustível",
+"27 l"
+],
+[
+"Consumo de combustível",
+"447 g/kWh"
+],
+[
+"Saída",
+"127/220 V AC e 12 V DC"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/geradores/gerador-husqvarna-g8500p/"
@@ -5195,6 +6548,26 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"1,2 kW (1,6 hp)"
+],
+[
+"Deslocamento do cilindro",
+"97 cm³"
+],
+[
+"Peso",
+"13 kg"
+],
+[
+"Volume do tanque de combustível",
+"1,4 l"
+],
+[
+"Consumo de combustível",
+"450 g/kWh"
+],
+[
 "Débito máximo",
 "12.000 l/h"
 ],
@@ -5219,24 +6592,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "40 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"1,2 kW"
-],
-[
 "Modelo do motor",
-"4-stroke air-cooled"
+"4 tempos, refrigerado a ar"
 ],
 [
-"Deslocamento do cilindro",
-"97 cm³"
+"Rotação do motor",
+"3.600 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"1,4 l"
-],
-[
-"Peso",
-"13 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w40p/"
@@ -5267,6 +6632,26 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"3,7 kW (5 hp)"
+],
+[
+"Deslocamento do cilindro",
+"196 cm³"
+],
+[
+"Peso",
+"25 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
 "Débito máximo",
 "32.000 l/h"
 ],
@@ -5291,24 +6676,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "50 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"3,7 kW"
-],
-[
 "Modelo do motor",
-"4-stroke air-cooled"
+"4 tempos, refrigerado a ar"
 ],
 [
-"Deslocamento do cilindro",
-"196 cm³"
+"Rotação do motor",
+"3.600 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"3,6 l"
-],
-[
-"Peso",
-"25 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w50p/"
@@ -5339,6 +6716,26 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"3,7 kW (5 hp)"
+],
+[
+"Deslocamento do cilindro",
+"196 cm³"
+],
+[
+"Peso",
+"28 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
 "Débito máximo",
 "54.000 l/h"
 ],
@@ -5363,24 +6760,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "80 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"3,7 kW"
-],
-[
 "Modelo do motor",
-"4-stroke air-cooled"
+"4 tempos, refrigerado a ar"
 ],
 [
-"Deslocamento do cilindro",
-"196 cm³"
+"Rotação do motor",
+"3.600 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"3,6 l"
-],
-[
-"Peso",
-"28 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w80p/"
@@ -5411,6 +6800,26 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"6,3 kW (8,6 hp)"
+],
+[
+"Deslocamento do cilindro",
+"418 cm³"
+],
+[
+"Peso",
+"64 kg"
+],
+[
+"Volume do tanque de combustível",
+"5,5 l"
+],
+[
+"Consumo de combustível",
+"280 g/kWh"
+],
+[
 "Débito máximo",
 "92.000 l/h"
 ],
@@ -5435,24 +6844,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "100 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"6,3 kW"
-],
-[
 "Modelo do motor",
-"4-stroke air-cooled"
+"4 tempos, refrigerado a ar"
 ],
 [
-"Deslocamento do cilindro",
-"418 cm³"
+"Rotação do motor",
+"3.600 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"5,5 l"
-],
-[
-"Peso",
-"64 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w100d/"
@@ -5483,6 +6884,30 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"0,75 kW (1 hp)"
+],
+[
+"Potência nominal",
+"750 W"
+],
+[
+"Deslocamento do cilindro",
+"25,4 cm³"
+],
+[
+"Peso",
+"9,44 kg"
+],
+[
+"Volume do tanque de combustível",
+"0,6 l"
+],
+[
+"Consumo de combustível",
+"0,89 L/h"
+],
+[
 "Débito máximo",
 "8.500 l/h"
 ],
@@ -5507,28 +6932,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "25 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"0,75 kW"
-],
-[
 "Modelo do motor",
-"2-stroke"
+"2 tempos"
 ],
 [
-"Deslocamento do cilindro",
-"25,4 cm³"
+"Rotação do motor",
+"7.000 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"0,6 l"
-],
-[
-"Potência nominal",
-"750 W"
-],
-[
-"Peso",
-"9,44 kg"
+"Uso indicado",
+"Frequente (comercial)"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-a-gasolina-w25p/"
@@ -5559,6 +6972,26 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"4,4 kW (6 hp)"
+],
+[
+"Potência nominal",
+"4.400 W"
+],
+[
+"Deslocamento do cilindro",
+"212 cm³"
+],
+[
+"Peso",
+"30 kg"
+],
+[
+"Volume do tanque de combustível",
+"4,2 l"
+],
+[
 "Débito máximo",
 "35.000 l/h"
 ],
@@ -5583,28 +7016,16 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "50 mm"
 ],
 [
-"Potência considerando o rpm no estágio presente  Energy",
-"4,4 kW"
-],
-[
 "Modelo do motor",
-"4-stroke air-cooled"
+"4 tempos, refrigerado a ar"
 ],
 [
-"Deslocamento do cilindro",
-"212 cm³"
+"Rotação do motor",
+"3.600 rpm"
 ],
 [
-"Volume do tanque de combustível",
-"4,2 l"
-],
-[
-"Potência nominal",
-"4.400 W"
-],
-[
-"Peso",
-"30 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w65p/"
@@ -5635,6 +7056,22 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência nominal",
+"8.000 W"
+],
+[
+"Deslocamento do cilindro",
+"498 cm³"
+],
+[
+"Peso",
+"87 kg"
+],
+[
+"Volume do tanque de combustível",
+"4,6 l"
+],
+[
 "Altura manométrica máxima",
 "80 m"
 ],
@@ -5659,20 +7096,8 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "HD-775"
 ],
 [
-"Deslocamento do cilindro",
-"498 cm³"
-],
-[
-"Volume do tanque de combustível",
-"4,6 l"
-],
-[
-"Potência nominal",
-"8.000 W"
-],
-[
-"Peso",
-"87 kg"
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/bombas-de-agua/motobomba-husqvarna-w80de/"
@@ -5703,16 +7128,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"5,5 hp"
+],
+[
 "Deslocamento do cilindro",
 "163 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"121,73 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "15 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh163mp/"
@@ -5743,16 +7188,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"6,4 hp"
+],
+[
 "Deslocamento do cilindro",
 "196 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"121,73 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "16 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh196mp/"
@@ -5783,16 +7248,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"6,5 hp"
+],
+[
 "Deslocamento do cilindro",
 "196 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"121,73 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "16 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh196ob/"
@@ -5823,16 +7308,32 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"7,5 hp"
+],
+[
 "Deslocamento do cilindro",
 "212 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"121,73 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "14,7 kg"
+],
+[
+"Volume do tanque de combustível",
+"3,6 l"
+],
+[
+"Consumo de combustível",
+"395 g/kWh"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh212ob/"
@@ -5863,16 +7364,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"8,9 hp"
+],
+[
 "Deslocamento do cilindro",
 "270 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"202,88 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "25 kg"
+],
+[
+"Volume do tanque de combustível",
+"6 l"
+],
+[
+"Consumo de combustível",
+"374 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh270mp/"
@@ -5903,16 +7424,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"8,9 hp"
+],
+[
 "Deslocamento do cilindro",
 "270 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"202,88 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "25 kg"
+],
+[
+"Volume do tanque de combustível",
+"6 l"
+],
+[
+"Consumo de combustível",
+"374 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh270ob/"
@@ -5943,16 +7484,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"12,7 hp"
+],
+[
 "Deslocamento do cilindro",
 "389 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"219,79 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "31 kg"
+],
+[
+"Volume do tanque de combustível",
+"6,5 l"
+],
+[
+"Consumo de combustível",
+"374 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh389mp/"
@@ -5983,16 +7544,36 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"12,7 hp"
+],
+[
 "Deslocamento do cilindro",
 "389 cm³"
 ],
 [
-"Volume do tanque de combustível",
-"219,79 onça fluida (EUA)"
+"Tipo de motor",
+"4 tempos, a gasolina"
 ],
 [
 "Peso",
 "31 kg"
+],
+[
+"Volume do tanque de combustível",
+"6,5 l"
+],
+[
+"Consumo de combustível",
+"374 g/kWh"
+],
+[
+"Rotação do motor",
+"3.600 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/motores-estacionarios/motor-estacionario-husqvarna-hh389ob/"
@@ -6035,6 +7616,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "73,5 cm³"
 ],
 [
+"Peso",
+"10,1 kg"
+],
+[
 "Profundidade de corte, máximo",
 "125 mm"
 ],
@@ -6065,10 +7650,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "415 mm"
-],
-[
-"Peso",
-"10,1 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6119,6 +7700,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "73,5 cm³"
 ],
 [
+"Peso",
+"10 kg"
+],
+[
 "Profundidade de corte, máximo",
 "100 mm"
 ],
@@ -6149,10 +7734,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "391 mm"
-],
-[
-"Peso",
-"10 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6203,6 +7784,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "93,6 cm³"
 ],
 [
+"Peso",
+"11,6 kg"
+],
+[
 "Profundidade de corte, máximo",
 "155 mm"
 ],
@@ -6233,10 +7818,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "481 mm"
-],
-[
-"Peso",
-"11,6 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6287,6 +7868,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "93,6 cm³"
 ],
 [
+"Peso",
+"13,8 kg"
+],
+[
 "Profundidade de corte, máximo",
 "270 mm"
 ],
@@ -6313,10 +7898,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "430,7 mm"
-],
-[
-"Peso",
-"13,8 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6367,6 +7948,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "118,8 cm³"
 ],
 [
+"Peso",
+"13,6 kg"
+],
+[
 "Profundidade de corte, máximo",
 "118 mm"
 ],
@@ -6397,10 +7982,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "434 mm"
-],
-[
-"Peso",
-"13,6 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6451,6 +8032,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "118,8 cm³"
 ],
 [
+"Peso",
+"16 kg"
+],
+[
 "Profundidade de corte, máximo",
 "145 mm"
 ],
@@ -6481,10 +8066,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "476 mm"
-],
-[
-"Peso",
-"16 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6527,6 +8108,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "5,5 kW"
 ],
 [
+"Peso",
+"9,1 kg"
+],
+[
 "Potência nominal de entrada",
 "3/ 5.5 kW"
 ],
@@ -6557,10 +8142,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "378 mm"
-],
-[
-"Peso",
-"9,1 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6607,6 +8188,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "5,5 kW"
 ],
 [
+"Peso",
+"9,8 kg"
+],
+[
 "Potência nominal de entrada",
 "3/ 5.5 kW"
 ],
@@ -6651,10 +8236,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "476 mm"
 ],
 [
-"Peso",
-"9,8 kg"
-],
-[
 "Vibrações de alça esquerda",
 "1,8 m/s²"
 ]
@@ -6686,6 +8267,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ]
 ],
 "specs": [
+[
+"Peso",
+"7,6 kg"
+],
 [
 "Potência nominal de entrada",
 "2,7 kW"
@@ -6731,10 +8316,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "313 mm"
 ],
 [
-"Peso",
-"7,6 kg"
-],
-[
 "Vibrações de alça esquerda",
 "3,5 m/s²"
 ],
@@ -6771,6 +8352,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Peso",
+"8,3 kg"
+],
+[
 "Profundidade de corte, máximo",
 "270 mm"
 ],
@@ -6797,10 +8382,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "410 mm"
-],
-[
-"Peso",
-"8,3 kg"
 ],
 [
 "Fluxo de óleo hidráulico, máx.",
@@ -6859,6 +8440,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "73,5 cm³"
 ],
 [
+"Peso",
+"9,6 kg"
+],
+[
 "Profundidade de corte, máximo",
 "400 mm"
 ],
@@ -6881,10 +8466,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "446 mm"
-],
-[
-"Peso",
-"9,6 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -6935,6 +8516,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "93,6 cm³"
 ],
 [
+"Peso",
+"9,6 kg"
+],
+[
 "Profundidade de corte, máximo",
 "550 mm"
 ],
@@ -6957,10 +8542,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "380 mm"
-],
-[
-"Peso",
-"9,6 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -7007,6 +8588,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "5,5 kW"
 ],
 [
+"Peso",
+"12,4 kg"
+],
+[
 "Potência nominal de entrada",
 "3/ 5.5 kW"
 ],
@@ -7045,10 +8630,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "472 mm"
-],
-[
-"Peso",
-"12,4 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -7095,6 +8676,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "5,5 kW"
 ],
 [
+"Peso",
+"12 kg"
+],
+[
 "Potência nominal de entrada",
 "3/ 5.5 kW"
 ],
@@ -7135,10 +8720,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "438 mm"
 ],
 [
-"Peso",
-"12 kg"
-],
-[
 "Vibrações de alça esquerda",
 "2,4 m/s²"
 ],
@@ -7175,6 +8756,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Peso",
+"7,4 kg"
+],
+[
 "Profundidade de corte, máximo",
 "145 mm"
 ],
@@ -7205,10 +8790,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "423 mm"
-],
-[
-"Peso",
-"7,4 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -7247,6 +8828,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Peso",
+"4,17 kg"
+],
+[
 "Profundidade de corte, máximo",
 "100 mm"
 ],
@@ -7277,10 +8862,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "330 mm"
-],
-[
-"Peso",
-"4,17 kg"
 ],
 [
 "Vibrações de alça esquerda",
@@ -7315,6 +8896,18 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ],
 "specs": [
 [
+"Potência",
+"10 kW (13 hp)"
+],
+[
+"Deslocamento do cilindro",
+"459 cm³"
+],
+[
+"Peso",
+"156 kg"
+],
+[
 "Diâmetro máximo de ramo recomendado",
 "100 mm"
 ],
@@ -7331,8 +8924,12 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 "560 mm"
 ],
 [
-"Peso",
-"156 kg"
+"Rotação do motor",
+"3.000 rpm"
+],
+[
+"Uso indicado",
+"Profissional"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/picadores-e-trituradores/triturador-de-galhos-gc5100pe/"
@@ -7358,6 +8955,10 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 ]
 ],
 "specs": [
+[
+"Peso",
+"69 kg"
+],
 [
 "Modelo do motor",
 "GXR 120"
@@ -7385,10 +8986,6 @@ window.PRODUTOS = (window.PRODUTOS || []).concat([
 [
 "Altura do tamanho do produto",
 "1.084 mm"
-],
-[
-"Peso",
-"69 kg"
 ]
 ],
 "fonte": "https://www.husqvarna.com/br/placas-vibratorias/compactador-de-solo-husqvarna-lt6005/"

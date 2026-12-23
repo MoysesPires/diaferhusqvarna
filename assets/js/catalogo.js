@@ -274,37 +274,62 @@
   window.ModalProduto = { abrir, fechar };
 
   /* --------------------------- qual máquina --------------------------- */
-  // Faixa de área (m²) em que cada modelo faz sentido. Todos os 17 aparecem
-  // em algum ponto da régua. É sugestão; o vendedor confirma na conversa.
-  const FAIXA = {
-    am305: [0, 600], am315: [200, 1500], am420: [500, 2000], am440: [1000, 4000],
-    am435x: [800, 3500], am550: [2000, 5000], am540: [3000, 8000], am580: [6000, 16000],
-    r316tx: [800, 4000], ts114: [1500, 6000], ts217tm: [2500, 10000], ts219tfm: [4000, 15000],
-    z248f: [4000, 15000], mz54: [8000, 30000], z460: [15000, 60000], z560x: [25000, Infinity], z560xs: [30000, Infinity]
-  };
+  // Tudo sai da ficha técnica (produtos.js):
+  //   robôs: areaMax (m² que o fabricante indica) e rampa (inclinação máxima, %)
+  //   tratores e giro zero: rende (m²/h) = largura de corte × velocidade, menos
+  //   20% de sobreposição e manobras, que é como a Husqvarna calcula no giro zero.
+  // É sugestão; o vendedor confirma na conversa.
   const ROTULO_CAT = { tratores: "Trator", "giro-zero": "Giro zero", robos: "Robô" };
-  const PORQUE = [
-    [700, "Gramado pequeno: o robô corta sozinho todo dia e você esquece da grama."],
-    [2500, "Aqui já dá para escolher: o robô faz sozinho, ou o trator compacto resolve em menos de uma hora."],
-    [6000, "O trator compensa: corta de 3 a 4 mil m² por hora, sentado e sem esforço."],
-    [16000, "Área grande: trator bicilíndrico ou giro zero, que contorna árvores sem manobra."],
-    [Infinity, "Para sítios, campos e prestadores de serviço: giro zero com plataforma de até 152 cm."]
-  ];
-  const TERRENO = {
-    plano: { filtro: () => true, porque: null },
-    obstaculos: { filtro: (p) => p.cat !== "tratores" || p.id === "r316tx", porque: "Com muitas árvores e canteiros, giro zero e rider contornam tudo sem deixar grama para trás." },
-    morro: { filtro: (p) => p.cat !== "giro-zero", porque: "Em terreno inclinado, prefira trator (mais estável) ou robô; o 435X AWD sobe até 70%." }
-  };
-  const REF = [[300, "Um quintal grande"], [1000, "Uns 4 lotes urbanos"], [3000, "Meio campo de futebol society"], [7000, "Um campo de futebol"], [15000, "Uma chácara de 1,5 hectare"], [40000, "Um sítio de 4 hectares"], [Infinity, "Áreas profissionais"]];
+  const HORA_IDEAL = 1.25, HORA_MAX = 2, HORA_MIN = 0.25;
+  const fmtArea = (n) => n.toLocaleString("pt-BR");
+  const horas = (p, a) => a / p.rende;
+  function tempo(p, a) {
+    const min = Math.max(5, Math.round((horas(p, a) * 60) / 5) * 5);
+    return min < 60 ? min + " min" : Math.floor(min / 60) + "h" + (min % 60 ? String(min % 60).padStart(2, "0") : "");
+  }
 
   function sugestoes(a, terreno) {
-    const cabe = P.filter((p) => FAIXA[p.id] && a >= FAIXA[p.id][0] && a <= FAIXA[p.id][1]);
-    const filtrado = cabe.filter(TERRENO[terreno].filtro);
-    const lista = (filtrado.length ? filtrado : cabe).slice();
-    // mais indicado primeiro: modelo cuja faixa tem o centro mais perto da área escolhida
-    const centro = (p) => { const f = FAIXA[p.id]; return f[1] === Infinity ? f[0] * 2 : Math.sqrt(Math.max(f[0], 100) * f[1]); };
-    lista.sort((x, y) => Math.abs(Math.log(a / centro(x))) - Math.abs(Math.log(a / centro(y))));
-    return lista;
+    const morro = terreno === "morro";
+    // robô: o menor que dá conta. O 435X AWD (tração nas quatro rodas) é o de morro:
+    // vem primeiro acima de 1.000 m², em segundo nos terrenos pequenos.
+    let robos = P.filter((p) => p.areaMax >= a && p.id !== "am435x").sort((x, y) => x.areaMax - y.areaMax);
+    const awd = P.find((p) => p.id === "am435x");
+    if (morro && awd && awd.areaMax >= a) robos.splice(a > 1000 ? 0 : 1, 0, awd);
+    robos = robos.slice(0, 2);
+    // máquina de pilotar: a que termina mais perto de 1h15, sem passar de 2h
+    const serve = P.filter((p) => p.rende && (
+      morro ? /^ts/.test(p.id) : terreno === "obstaculos" ? p.cat === "giro-zero" || p.id === "r316tx" : true));
+    const nota = (p) => Math.abs(Math.log(horas(p, a) / HORA_IDEAL)) + (terreno === "plano" && p.id === "r316tx" ? 0.3 : 0);
+    let pilotar = serve.filter((p) => horas(p, a) >= HORA_MIN && horas(p, a) <= HORA_MAX).sort((x, y) => nota(x) - nota(y));
+    // área maior que qualquer uma faz em 2h: as mais rápidas
+    if (!pilotar.length && serve.every((p) => horas(p, a) > HORA_MAX)) pilotar = serve.slice().sort((x, y) => y.rende - x.rende).slice(0, 2);
+    const conta = {};
+    pilotar = pilotar.filter((p) => (conta[p.cat] = (conta[p.cat] || 0) + 1) <= (a > 20000 ? 3 : 2));
+    return a <= 2500 || (morro && robos.length) ? robos.concat(pilotar) : pilotar.concat(robos);
+  }
+
+  function explicar(lista, a, terreno) {
+    const top = lista[0], outro = lista.find((p) => !p.rende !== !top.rende);
+    const nome = (p) => "O " + p.nome;
+    let t;
+    if (top.rende) {
+      t = `${nome(top)} corta ${fmtArea(a)} m² em cerca de ${tempo(top, a)}.`;
+      if (terreno === "morro") t += " Tratores trabalham em rampas de até 10° (cerca de 18%). Morro mais forte que isso, fale com o especialista.";
+      else if (terreno === "obstaculos") t += top.cat === "giro-zero" ? " Gira no próprio eixo e contorna árvores e canteiros." : " A plataforma na frente alcança embaixo de galhos e em volta de canteiros.";
+      else if (outro) t += ` Prefere não pilotar? ${nome(outro)} cuida de até ${fmtArea(outro.areaMax)} m² sozinho.`;
+    } else {
+      t = `${nome(top)} cuida de até ${fmtArea(top.areaMax)} m² sozinho, em rampas de até ${top.rampa}%.`;
+      if (terreno === "morro") { if (outro) t += " Os tratores vão só até 10° (cerca de 18%)."; }
+      else if (outro) t += ` Prefere pilotar? ${nome(outro)} corta em cerca de ${tempo(outro, a)}.`;
+    }
+    return t;
+  }
+
+  function comparar(a) {
+    if (a <= 2500) { const n = a / 250; return n < 0.9 ? `≈ ${Math.round(n * 10) * 10}% de um lote urbano de 250 m²` : `≈ ${n < 1.5 ? "1 lote urbano" : Math.round(n) + " lotes urbanos"} de 250 m²`; }
+    const campos = a / 7140; // campo oficial, 105 × 68 m
+    const c = campos < 0.95 ? `${Math.round(campos * 10) * 10}% de um campo de futebol` : `${campos.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} ${campos < 1.95 ? "campo" : "campos"} de futebol`;
+    return a >= 10000 ? `${(a / 10000).toLocaleString("pt-BR", { maximumFractionDigits: 1 })} ${a < 20000 ? "hectare" : "hectares"} ≈ ${c}` : "≈ " + c;
   }
 
   function montarQualMaquina(ctx) {
@@ -312,40 +337,54 @@
     if (!box) return;
     const r = $(".range", box), val = $("[data-area]", box), ref = $(".area-ref", box);
     const cat = $(".reco__cat", box), why = $(".reco__why", box), img = $(".reco__img img", box), mods = $(".reco__models", box);
-    let terreno = "plano", ultimaChave = "";
-    // escala logarítmica: 100 m² a 50.000 m²
-    const MIN = Math.log(100), MAX = Math.log(50000);
-    const area = () => { const v = Math.exp(MIN + (MAX - MIN) * (r.value / 1000)); return v < 1000 ? Math.round(v / 50) * 50 : v < 10000 ? Math.round(v / 250) * 250 : Math.round(v / 1000) * 1000; };
-    const fmt = (n) => n.toLocaleString("pt-BR");
+    let terreno = "plano", ultimaChave = "", atual = null;
+    // A régua tem três trechos iguais: 100 a 1 mil, 1 mil a 10 mil e 10 mil a 50 mil.
+    // Assim cada marco escrito embaixo fica exatamente no seu lugar.
+    const MARCOS = [100, 1000, 10000, 50000], TRECHO = 300;
+    const area = () => {
+      let v = +r.value;
+      const perto = Math.round(v / TRECHO) * TRECHO;
+      if (Math.abs(v - perto) <= 6) v = perto; // encaixa no marco
+      const i = Math.min(MARCOS.length - 2, Math.floor(v / TRECHO));
+      const n = MARCOS[i] * Math.pow(MARCOS[i + 1] / MARCOS[i], (v - i * TRECHO) / TRECHO);
+      const passo = n < 1000 ? 50 : n < 10000 ? 250 : 1000;
+      return Math.round(n / passo) * passo;
+    };
+
+    const pintar = () => {
+      const { lista, titulo, texto, a } = atual;
+      cat.textContent = titulo; why.textContent = texto;
+      if (img.getAttribute("src") !== lista[0].img) img.src = lista[0].img;
+      img.alt = lista[0].nome;
+      const empurrar = terreno !== "morro" && a <= 1000 ? (a <= 500 ? ["lc140p", "LC 140P"] : ["lc151", "LC 151"]) : null;
+      mods.innerHTML = lista.map((p, i) => `<button type="button" data-abrir="${p.id}"${i ? "" : ' class="is-top"'}>${p.nome}<small>${p.rende ? tempo(p, a) : "até " + fmtArea(p.areaMax) + " m²"}</small></button>`).join("")
+        + (empurrar ? `<a href="linha-completa.html?m=${empurrar[0]}">${empurrar[1]}<small>de empurrar</small></a>` : "");
+    };
 
     function atualizar() {
       const a = area();
-      r.style.setProperty("--p", r.value / 10 + "%");
-      val.textContent = fmt(a);
-      ref.textContent = "≈ " + REF.find((x) => a <= x[0])[1];
+      r.style.setProperty("--p", r.value / r.max);
+      r.setAttribute("aria-valuetext", fmtArea(a) + " metros quadrados");
+      val.textContent = fmtArea(a);
+      ref.textContent = comparar(a);
       const lista = sugestoes(a, terreno);
       // categorias na ordem do modelo mais indicado: "Trator, giro zero ou robô"
       const cats = [...new Set(lista.map((p) => p.cat))].map((c, i) => (i ? ROTULO_CAT[c].toLowerCase() : ROTULO_CAT[c]));
       const titulo = cats.length > 1 ? cats.slice(0, -1).join(", ") + " ou " + cats[cats.length - 1] : cats[0];
-      const texto = TERRENO[terreno].porque || PORQUE.find((x) => a <= x[0])[1];
-      const chave = titulo + lista.map((p) => p.id).join() + texto;
-      if (chave === ultimaChave) return;
+      atual = { lista, titulo, a, texto: explicar(lista, a, terreno) };
+      const chave = lista.map((p) => p.id).join();
+      if (chave === ultimaChave || !window.gsap || ctx.REDUZ) { ultimaChave = chave; pintar(); return; }
       ultimaChave = chave;
-      const aplicar = () => {
-        cat.textContent = titulo; why.textContent = texto;
-        img.src = lista[0].img; img.alt = lista[0].nome;
-        mods.innerHTML = lista.map((p, i) => `<button type="button" data-abrir="${p.id}"${i ? "" : ' class="is-top"'}>${p.nome}</button>`).join("");
-      };
-      if (window.gsap && !ctx.REDUZ) {
-        gsap.timeline()
-          .to([cat, why, mods], { opacity: 0, y: -10, duration: 0.15 })
-          .to(img, { opacity: 0, x: -40, duration: 0.2 }, 0)
-          .add(aplicar)
-          .fromTo([cat, why, mods], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.05, ease: "expo.out" })
-          .fromTo(img, { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, "<");
-      } else aplicar();
+      gsap.killTweensOf([cat, why, mods, img]);
+      gsap.timeline()
+        .to([cat, why, mods], { opacity: 0, y: -10, duration: 0.15 })
+        .to(img, { opacity: 0, x: -40, duration: 0.2 }, 0)
+        .add(pintar)
+        .fromTo([cat, why, mods], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.05, ease: "expo.out" })
+        .fromTo(img, { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, "<");
     }
     r.addEventListener("input", atualizar);
+    $$("[data-marco]", box).forEach((b) => b.addEventListener("click", () => { r.value = b.dataset.marco; atualizar(); }));
     $$(".terrain button", box).forEach((b) => b.addEventListener("click", () => {
       terreno = b.dataset.t;
       $$(".terrain button", box).forEach((x) => x.classList.toggle("is-on", x === b));
@@ -353,9 +392,8 @@
     }));
     $("[data-reco-contato]", box).addEventListener("click", (e) => {
       // vai o modelo mais indicado e a área escolhida
-      const top = sugestoes(area(), terreno)[0];
-      e.currentTarget.dataset.produto = top ? top.id : "";
-      e.currentTarget.dataset.area = fmt(area());
+      e.currentTarget.dataset.produto = atual.lista[0].id;
+      e.currentTarget.dataset.area = fmtArea(atual.a);
     });
     atualizar();
   }

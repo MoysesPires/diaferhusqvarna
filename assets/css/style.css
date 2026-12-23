@@ -469,10 +469,13 @@ section { position: relative; }
 .area-val { font: 800 clamp(64px, 9vw, 140px)/.9 var(--f-display); margin: 18px 0 4px; }
 .area-val small { font-size: .32em; color: var(--muted); margin-left: 6px; }
 .area-ref { color: var(--muted); font-size: 15px; min-height: 1.6em; }
-.range { -webkit-appearance: none; appearance: none; width: 100%; height: 8px; border-radius: 99px; margin: 30px 0 12px; background: linear-gradient(90deg, var(--yellow) var(--p, 20%), rgba(255,255,255,.1) var(--p, 20%)); outline: none; }
+.range { -webkit-appearance: none; appearance: none; width: 100%; height: 8px; border-radius: 99px; margin: 30px 0 12px; background: linear-gradient(90deg, var(--yellow) calc(17px + var(--p, .2) * (100% - 34px)), rgba(255,255,255,.1) calc(17px + var(--p, .2) * (100% - 34px))); outline: none; }
 .range::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; border-radius: 50%; background: var(--yellow); border: 6px solid var(--bg); box-shadow: 0 0 0 2px var(--yellow); cursor: grab; }
 .range::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--yellow); border: 6px solid var(--bg); box-shadow: 0 0 0 2px var(--yellow); cursor: grab; }
-.range-scale { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.range-scale { position: relative; height: 34px; font-size: 12px; color: var(--muted); }
+.range-scale button { position: absolute; top: 0; left: calc(17px + var(--k) * (100% - 34px)); transform: translateX(-50%); padding: 12px 6px 4px; color: inherit; font-size: inherit; white-space: nowrap; }
+.range-scale button::before { content: ""; position: absolute; left: 50%; top: 0; width: 2px; height: 8px; margin-left: -1px; background: currentColor; opacity: .6; }
+.range-scale button:hover { color: var(--yellow); }
 .terrain { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 26px; }
 .terrain button { padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 14px; font-weight: 600; transition: all .3s; }
 .terrain button.is-on { background: var(--text); color: var(--ink); border-color: var(--text); }
@@ -482,8 +485,8 @@ section { position: relative; }
 .reco__img { position: relative; flex: 1; min-height: 220px; display: grid; place-items: center; }
 .reco__img img { max-height: 260px; width: auto; filter: drop-shadow(0 30px 30px rgba(0,0,0,.5)); }
 .reco__models { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 22px; }
-.reco__models button { padding: 9px 14px; border-radius: 999px; background: rgba(255,204,0,.1); border: 1px solid rgba(255,204,0,.35); color: var(--yellow); font-weight: 700; font-size: 14px; transition: background .3s, color .3s; }
-.reco__models button:hover { background: var(--yellow); color: var(--ink); }
+.reco__models button, .reco__models a { padding: 9px 14px; border-radius: 999px; background: rgba(255,204,0,.1); border: 1px solid rgba(255,204,0,.35); color: var(--yellow); font-weight: 700; font-size: 14px; transition: background .3s, color .3s; }
+.reco__models button:hover, .reco__models a:hover { background: var(--yellow); color: var(--ink); }
 .reco small { color: var(--muted); font-size: 13px; }
 @media (max-width: 960px) { .chooser { grid-template-columns: 1fr; } }
 
@@ -1052,3 +1055,5 @@ button.prod__img { width: calc(100% + 12px); cursor: pointer; }
 /* celular: o X flutua sobre a ficha sem estreitar o texto */
 @media (max-width: 900px) { .modal__close { margin-bottom: -68px; } }
 .prod h3 { cursor: pointer; }
+.reco__models small { color: inherit; font-weight: 500; font-size: 12px; margin-left: 7px; }
+.reco__why { min-height: 4.8em; }

@@ -62,7 +62,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=26`. Ao mudar qualquer CSS ou JS, troque para `?v=27` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=27`. Ao mudar qualquer CSS ou JS, troque para `?v=28` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Funções do catálogo (`assets/js/ferramentas.js`)
 
@@ -73,6 +73,10 @@ Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técni
 - **Fotos ou Lista:** troca o catálogo para uma visão compacta.
 
 **Incluiu, tirou ou renomeou um modelo?** Rode `node ferramentas/gerar-links.mjs` para refazer a pasta `m/`. A pasta `ferramentas/` não precisa ir para a Hostgator; a pasta `m/` precisa.
+
+## Régua "Qual o tamanho da sua área?"
+
+As sugestões saem da ficha em `assets/js/produtos.js`: `rende` (m² por hora, já com 20% de folga) nos tratores e giro zero; `areaMax` (m²) e `rampa` (%) nos robôs. Mudou a ficha, mudou a sugestão. O limite de 10° dos tratores TS vem do manual do operador da Husqvarna.
 
 ## Rastreamento de anúncios
 

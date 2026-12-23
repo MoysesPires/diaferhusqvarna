@@ -216,7 +216,7 @@
   // tenta caber em uma página: se passar, refaz mais compacto
   async function pdfFicha(p) {
     let r = await desenharFicha(p, false);
-    if (r.doc.getNumberOfPages() > 1) { const c = await desenharFicha(p, true); if (c.doc.getNumberOfPages() === 1) r = c; }
+    for (const nivel of [1, 2]) { if (r.doc.getNumberOfPages() === 1) break; r = await desenharFicha(p, nivel); }
     return r;
   }
   async function desenharFicha(p, compacto) {
@@ -230,7 +230,7 @@
     d.caber("Husqvarna " + p.nome, 130).forEach((l, i) => { if (i) d.y += 10; doc.text(l, M, d.y); });
     d.y += 7;
     // foto à esquerda, resumo e números à direita
-    const topo = d.y, cx = 88, ch = compacto ? 50 : 66;
+    const topo = d.y, cx = 88, ch = compacto === 2 ? 36 : compacto ? 50 : 66;
     doc.setDrawColor(...LINHA); doc.setLineWidth(0.3); doc.roundedRect(M, topo, cx, ch, 3, 3, "S");
     if (foto) {
       const k = Math.min((cx - 8) / foto.w, (ch - 8) / foto.h), w = foto.w * k, h = foto.h * k;
@@ -257,7 +257,7 @@
         const par = p.specs.slice(i, i + 2).map((s) => {
           d.fonte(9.5, CINZA); const a = d.caber(s[0], rot - 3);
           d.fonte(9.5, PRETO, "bold"); const b = d.caber(s[1], larg - rot);
-          return { a, b, h: Math.max(a.length, b.length) * 4.2 + (compacto ? 2.2 : 3.4) };
+          return { a, b, h: Math.max(a.length, b.length) * 4.2 + (compacto === 2 ? 1.1 : compacto ? 2.2 : 3.4) };
         });
         const h = Math.max(...par.map((c) => c.h));
         d.espaco(h);
@@ -278,12 +278,12 @@
         d.espaco(ls.length * 5);
         doc.setFillColor(...VERMELHO); doc.circle(M + 1.2, d.y - 1.2, 0.9, "F");
         d.fonte(10, PRETO); doc.text(ls, M + 5, d.y, { lineHeightFactor: 1.3 });
-        d.y += ls.length * 4.6 + (compacto ? 0.4 : 1.2);
+        d.y += ls.length * 4.6 + (compacto === 2 ? 0 : compacto ? 0.4 : 1.2);
       });
       d.y += compacto ? 3 : 6;
     }
     d.secao("Sobre a máquina", 14);
-    d.paragrafo(p.descricao.replace(/: as fotos desta página são de lá/, ""), M, L - 2 * M, compacto ? 9 : 10, PRETO);
+    d.paragrafo(p.descricao.replace(/: as fotos desta página são de lá/, ""), M, L - 2 * M, compacto === 2 ? 8.5 : compacto ? 9 : 10, PRETO);
     d.y += compacto ? 1 : 4;
     d.paragrafo("Dados técnicos: Husqvarna Brasil. Itens de série e disponibilidade podem variar. Preço, condição e estoque: consulte a loja DIAFER.", M, L - 2 * M, 8, CINZA);
     d.rodape("Veja fotos e fale com a DIAFER", url, p.cat === "robos" ? CFG.automower.whatsapp : CFG.vendaOnline.whatsapp);

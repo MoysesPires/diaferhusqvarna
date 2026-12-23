@@ -284,10 +284,8 @@
   const HORA_IDEAL = 1.25, HORA_MAX = 2, HORA_MIN = 0.25;
   const fmtArea = (n) => n.toLocaleString("pt-BR");
   const horas = (p, a) => a / p.rende;
-  function tempo(p, a) {
-    const min = Math.max(5, Math.round((horas(p, a) * 60) / 5) * 5);
-    return min < 60 ? min + " min" : Math.floor(min / 60) + "h" + (min % 60 ? String(min % 60).padStart(2, "0") : "");
-  }
+  // O tempo só ordena as máquinas por dentro. Não mostrar prazo na tela: na prática varia muito.
+  const largura = (p) => { const s = (p.specs || []).find((x) => x[0] === "Largura de corte"); return s ? "corte de " + s[1].split(" (")[0] : ROTULO_CAT[p.cat]; };
 
   function sugestoes(a, terreno) {
     const morro = terreno === "morro";
@@ -314,14 +312,14 @@
     const nome = (p) => "O " + p.nome;
     let t;
     if (top.rende) {
-      t = `${nome(top)} corta ${fmtArea(a)} m² em cerca de ${tempo(top, a)}.`;
+      t = `${nome(top)} é o mais indicado para uma área de ${fmtArea(a)} m².`;
       if (terreno === "morro") t += " Tratores trabalham em rampas de até 10° (cerca de 18%). Morro mais forte que isso, fale com o especialista.";
       else if (terreno === "obstaculos") t += top.cat === "giro-zero" ? " Gira no próprio eixo e contorna árvores e canteiros." : " A plataforma na frente alcança embaixo de galhos e em volta de canteiros.";
       else if (outro) t += ` Prefere não pilotar? ${nome(outro)} cuida de até ${fmtArea(outro.areaMax)} m² sozinho.`;
     } else {
       t = `${nome(top)} cuida de até ${fmtArea(top.areaMax)} m² sozinho, em rampas de até ${top.rampa}%.`;
       if (terreno === "morro") { if (outro) t += " Os tratores vão só até 10° (cerca de 18%)."; }
-      else if (outro) t += ` Prefere pilotar? ${nome(outro)} corta em cerca de ${tempo(outro, a)}.`;
+      else if (outro) t += ` Prefere pilotar? ${nome(outro)} também atende essa área.`;
     }
     return t;
   }
@@ -358,7 +356,7 @@
       if (img.getAttribute("src") !== lista[0].img) img.src = lista[0].img;
       img.alt = lista[0].nome;
       const empurrar = terreno !== "morro" && a <= 1000 ? (a <= 500 ? ["lc140p", "LC 140P"] : ["lc151", "LC 151"]) : null;
-      mods.innerHTML = lista.map((p, i) => `<button type="button" data-abrir="${p.id}"${i ? "" : ' class="is-top"'}>${p.nome}<small>${p.rende ? tempo(p, a) : "até " + fmtArea(p.areaMax) + " m²"}</small></button>`).join("")
+      mods.innerHTML = lista.map((p, i) => `<button type="button" data-abrir="${p.id}"${i ? "" : ' class="is-top"'}>${p.nome}<small>${p.rende ? largura(p) : "até " + fmtArea(p.areaMax) + " m²"}</small></button>`).join("")
         + (empurrar ? `<a href="linha-completa.html?m=${empurrar[0]}">${empurrar[1]}<small>de empurrar</small></a>` : "");
     };
 

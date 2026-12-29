@@ -126,10 +126,10 @@ window.SITE_CONFIG = {
   siteDiafer: "https://www.diafer.com.br",
 
   /* ---------------------------------------------------------------
-     Google Analytics. Só conta no endereço oficial e só depois do
+     Google Analytics (ga4) e Pixel da Meta (pixel). Só contam no endereço oficial e só depois do
      aceite no aviso de cookies. Apague o código para desligar tudo.
      --------------------------------------------------------------- */
-  medicao: { ga4: "G-4NPYLBLLWV", dominio: "husqvarna.diafer.com.br" },
+  medicao: { ga4: "G-4NPYLBLLWV", pixel: "1751944119778396", dominio: "husqvarna.diafer.com.br" },
 
   /* Oferta */
   oferta: {

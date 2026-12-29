@@ -32,6 +32,7 @@ Tudo fica em **`assets/js/config.js`**. Para editar, abra o arquivo no Gerenciad
 
 | O quê | Onde no `config.js` |
 | --- | --- |
+| **Número único que recebe todos os atendimentos** (hoje (15) 99653-0956) | `whatsappUnico` (vazio = volta a dividir por loja) |
 | WhatsApp de cada unidade | `whatsapp:` dentro de cada loja (55 + DDD + número, só números) |
 | WhatsApp do atendimento do site | `vendaOnline.whatsapp` |
 | Raio máximo das lojas (hoje 150 km) | `atendimento.raioKm` |
@@ -40,6 +41,8 @@ Tudo fica em **`assets/js/config.js`**. Para editar, abra o arquivo no Gerenciad
 | Vídeo do player e link do episódio | `videoYoutubeId` e `episodioUrl` |
 
 ### Como o contato decide quem atende
+
+**Hoje todos os atendimentos por WhatsApp caem no (15) 99653-0956** (`whatsappUnico` no `config.js`), inclusive Automower e os PDFs. O número também está escrito em `privacidade.html`. As regras abaixo continuam definindo só o nome da loja da região nos relatórios (campo `atendimento`), e voltam a definir o número se `whatsappUnico` ficar vazio.
 
 A pessoa digita só a cidade; o estado vem junto (a busca cobre SP e PR). Quem mora em outro estado clica em "Moro fora de SP e PR". O visitante não vê qual unidade vai atender: o cartão diz só "Especialista DIAFER".
 
@@ -65,7 +68,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos cinco HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica, Privacidade), os arquivos CSS e JS terminam em `?v=31`. Ao mudar qualquer CSS ou JS, troque para `?v=32` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos cinco HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica, Privacidade), os arquivos CSS e JS terminam em `?v=32`. Ao mudar qualquer CSS ou JS, troque para `?v=33` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Funções do catálogo (`assets/js/ferramentas.js`)
 

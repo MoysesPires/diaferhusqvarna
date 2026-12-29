@@ -363,7 +363,7 @@
     q("[data-r-small]").textContent = "Seu atendimento";
     q("[data-r-nome]").textContent = "Especialista DIAFER";
     q("[data-r-end]").textContent = r.motivo === "robo"
-      ? "Um especialista DIAFER em robôs Automower® vai falar com você pelo WhatsApp e indicar o modelo certo para o seu terreno."
+      ? "Um especialista DIAFER vai falar com você pelo WhatsApp e indicar o robô Automower® certo para o seu terreno."
       : r.motivo === "loja"
       ? "Um especialista DIAFER que atende a sua região vai falar com você pelo WhatsApp."
       : "Um especialista DIAFER vai falar com você pelo WhatsApp e tirar todas as suas dúvidas.";

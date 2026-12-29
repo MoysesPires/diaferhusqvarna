@@ -5,6 +5,14 @@
 window.SITE_CONFIG = {
 
   /* ---------------------------------------------------------------
+     NÚMERO ÚNICO: todos os atendimentos por WhatsApp do site caem aqui
+     (todas as cidades, todos os produtos, robôs e PDFs).
+     Para voltar a dividir por loja, deixe vazio: whatsappUnico: ""
+     e valem os números de cada loja, abaixo.
+     --------------------------------------------------------------- */
+  whatsappUnico: "5515996530956",      // (15) 99653-0956
+
+  /* ---------------------------------------------------------------
      Lojas DIAFER. Só as que têm WhatsApp recebem leads.
      WhatsApp no formato 55 + DDD + número, só números.
      O visitante NÃO vê para qual unidade está falando.
@@ -139,3 +147,10 @@ window.SITE_CONFIG = {
     aviso: "Condição válida para tratores e cortadores giro zero Husqvarna. 20% de desconto no pagamento à vista ou parcelamento em até 18x sem juros no cartão de crédito. Consulte validade, modelos e disponibilidade na loja."
   }
 };
+
+/* Aplica o número único (não precisa mexer aqui) */
+(function (C) {
+  if (!C.whatsappUnico) return;
+  C.lojas.forEach((l) => { if (l.whatsapp) l.whatsapp = C.whatsappUnico; });
+  C.vendaOnline.whatsapp = C.automower.whatsapp = C.whatsappUnico;
+})(window.SITE_CONFIG);

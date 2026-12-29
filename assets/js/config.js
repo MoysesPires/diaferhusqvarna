@@ -125,6 +125,12 @@ window.SITE_CONFIG = {
   instagramUrl: "https://www.instagram.com/diaferonline/",
   siteDiafer: "https://www.diafer.com.br",
 
+  /* ---------------------------------------------------------------
+     Google Analytics. Só conta no endereço oficial e só depois do
+     aceite no aviso de cookies. Apague o código para desligar tudo.
+     --------------------------------------------------------------- */
+  medicao: { ga4: "G-4NPYLBLLWV", dominio: "husqvarna.diafer.com.br" },
+
   /* Oferta */
   oferta: {
     desconto: 20,

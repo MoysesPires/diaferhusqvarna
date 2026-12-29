@@ -1073,3 +1073,22 @@ button.prod__img { width: calc(100% + 12px); cursor: pointer; }
 .prod h3 { cursor: pointer; }
 .reco__models small { color: inherit; font-weight: 500; font-size: 12px; margin-left: 7px; }
 .reco__why { min-height: 4.8em; }
+
+/* aviso de cookies e página de privacidade */
+.cookies { position: fixed; z-index: 850; left: 22px; bottom: 22px; width: min(440px, calc(100vw - 130px)); padding: 18px 20px; border-radius: 20px; background: var(--bg-3); border: 1px solid var(--line-2); box-shadow: 0 18px 50px rgba(0,0,0,.5); }
+.cookies p { margin: 0; font-size: 15px; line-height: 1.45; }
+.cookies a, .legal a { color: var(--yellow); text-decoration: underline; text-underline-offset: 3px; }
+.cookies div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.cookies button { min-height: 46px; border-radius: 999px; border: 1.5px solid var(--text); font-weight: 700; font-size: 15px; transition: background .3s, color .3s; }
+.cookies button:hover { background: var(--text); color: var(--ink); }
+.footer__bottom button { text-decoration: underline; text-underline-offset: 3px; }
+.footer__bottom a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .cookies { left: 10px; right: 10px; bottom: 84px; width: auto; padding: 14px 16px; } .cookies p { font-size: 14px; } }
+.legal { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.legal__topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 44px; }
+.legal__topo img { width: 130px; border-radius: 10px; }
+.legal h2 { font-size: 21px; margin: 34px 0 8px; }
+.legal p, .legal li { color: var(--muted); font-size: 17px; line-height: 1.6; }
+.legal b { color: var(--text); }
+.legal li { margin-bottom: 8px; }
+.legal ul { padding-left: 20px; list-style: disc; }

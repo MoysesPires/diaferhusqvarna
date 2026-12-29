@@ -116,7 +116,17 @@
       if (e.target.closest("[data-geo]")) usarLocalizacao();
       const s = e.target.closest("[data-sug]");
       if (s) escolherCidade(sugestoes[+s.dataset.sug]);
-      if (e.target.closest("[data-wa]")) rastrear();
+      const wa = e.target.closest("[data-wa]");
+      if (wa) {
+        rastrear();
+        // O nome da pessoa não fica no link, porque o Analytics lê o endereço dos links
+        // clicados. Ele entra só aqui, na hora de abrir o WhatsApp.
+        if (lojaSel && el.querySelector("#c-nome").value.trim()) {
+          e.preventDefault();
+          const u = linkWa(mensagem()), w = window.open(u, "_blank");
+          if (w) { try { w.opener = null; } catch (x) {} } else location.href = u;
+        }
+      }
       const ib = e.target.closest("[data-int]");
       if (ib) {
         interesse = Object.assign({}, interesse, { escolha: ib.dataset.int });
@@ -375,9 +385,10 @@
   }
 
   // mensagem pronta do WhatsApp: cita o modelo quando a pessoa já escolheu um
-  function mensagem() {
+  const linkWa = (msg) => `https://wa.me/${lojaSel.whatsapp}?text=${encodeURIComponent(msg)}`;
+  function mensagem(semNome) {
     if (!cidadeSel) return "";
-    const nome = el.querySelector("#c-nome").value.trim();
+    const nome = semNome ? "" : el.querySelector("#c-nome").value.trim();
     const onde = cidadeSel.soEstado ? `do estado de ${cidadeSel.nome}` : `de ${cidadeSel.nome}/${cidadeSel.uf}`;
     const p = acharProduto(interesse && interesse.produto);
     const ESC = { maquina: "tratores e cortadores giro zero Husqvarna", robo: "robôs cortadores de grama Husqvarna", outra: "máquinas Husqvarna" };
@@ -404,11 +415,11 @@
     if (!lojaSel || !cidadeSel) return;
     const msg = mensagem();
     el.querySelector("[data-msg]").textContent = msg;
-    el.querySelector("[data-wa]").href = `https://wa.me/${lojaSel.whatsapp}?text=${encodeURIComponent(msg)}`;
+    el.querySelector("[data-wa]").href = linkWa(mensagem(true));
   }
 
   function rastrear() {
-    const dados = { atendimento: lojaSel && lojaSel.id, cidade: cidadeSel && cidadeSel.nome, uf: cidadeSel && cidadeSel.uf, produto: interesse && (listaDe(interesse) ? interesse.lista.map((i) => i.nome).join(", ") : interesse.produto || interesse.categoria) };
+    const dados = { atendimento: lojaSel && lojaSel.id, cidade: cidadeSel && cidadeSel.nome, uf: cidadeSel && cidadeSel.uf, produto: interesse && (listaDe(interesse) ? interesse.lista.map((i) => i.nome).join(", ").slice(0, 100) : interesse.produto || interesse.categoria) };
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(Object.assign({ event: "lead_whatsapp" }, dados));
     if (typeof window.fbq === "function") window.fbq("track", "Contact", dados);

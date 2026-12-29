@@ -65,7 +65,7 @@ Os vídeos só carregam quando a pessoa clica, para o site continuar leve.
 
 ## Depois de editar algum arquivo
 
-Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica), os arquivos CSS e JS terminam em `?v=29`. Ao mudar qualquer CSS ou JS, troque para `?v=30` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
+Nos cinco HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técnica, Privacidade), os arquivos CSS e JS terminam em `?v=30`. Ao mudar qualquer CSS ou JS, troque para `?v=31` (e assim por diante) em todos eles, para o navegador de quem já visitou baixar a versão nova. Mudar só o `config.js` também pede essa troca.
 
 ## Funções do catálogo (`assets/js/ferramentas.js`)
 
@@ -81,17 +81,16 @@ Nos quatro HTML (Home, Tratores e Giro Zero, Linha completa, Assistência Técni
 
 As sugestões saem da ficha em `assets/js/produtos.js`: `rende` (m² por hora, já com 20% de folga) nos tratores e giro zero; `areaMax` (m²) e `rampa` (%) nos robôs. Mudou a ficha, mudou a sugestão. O site mostra só a máquina indicada, sem tempo de corte, de propósito. O limite de 10° dos tratores TS vem do manual do operador da Husqvarna.
 
-## Rastreamento de anúncios
+## Medição (Google Analytics)
 
-Cole o código do Pixel da Meta e da tag do Google (GA4 ou Google Ads) no `<head>` dos dois HTML, onde está o comentário "Cole aqui".
+O código do Analytics fica em `assets/js/config.js`, em `medicao`. O Google só carrega depois que a pessoa toca em "Aceitar" no aviso de cookies, e só no endereço oficial. O site de teste mostra o aviso, mas não envia nada.
 
-Quando alguém clica em "Chamar no WhatsApp", o site envia sozinho:
+- `generate_lead`: clique em "Chamar no WhatsApp", com o atendimento, a cidade e o produto. O nome da pessoa nunca vai para o Google.
+- `clique_ligar`: toque em um telefone.
 
-- `lead_whatsapp` no `dataLayer` (Google Tag Manager);
-- `Contact` no Pixel da Meta;
-- `generate_lead` no GA4.
+Para o Google Ads: marque `generate_lead` como evento principal no GA4 e importe em Metas > Conversões. Não é preciso código `AW-`.
 
-Cada evento vai com o atendimento escolhido (id da unidade ou `site`), a cidade e o produto.
+O texto da página `privacidade.html` precisa ser aprovado pela empresa. Ao incluir outra ferramenta (ex.: Pixel da Meta), atualize também essa página e o aviso.
 
 ## Imagens e créditos
 
